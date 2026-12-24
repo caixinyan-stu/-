@@ -1,0 +1,17 @@
+{
+  "background": "primary-tested proteins with Reactome human annotation",
+  "background_size": 5622,
+  "primary_tested": 7997,
+  "human_pathways_tested_per_direction": 1349,
+  "pathway_size_limits": [
+    10,
+    500
+  ],
+  "test": "one-sided hypergeometric over-representation",
+  "adjustment": "BH across all eligible human pathways, separately in each direction",
+  "scope": "exploratory, added after primary differential analysis; not independent validation",
+  "up_annotated_candidates": 100,
+  "up_significant_pathways": 38,
+  "down_annotated_candidates": 188,
+  "down_significant_pathways": 41
+}

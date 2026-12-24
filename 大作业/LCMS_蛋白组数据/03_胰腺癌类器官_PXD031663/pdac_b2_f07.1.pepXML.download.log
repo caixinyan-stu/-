@@ -1,0 +1,2 @@
+curl: (22) The requested URL returned error: 403
+curl: (56) schannel: server closed abruptly (missing close_notify)

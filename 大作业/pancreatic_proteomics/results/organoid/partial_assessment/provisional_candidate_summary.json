@@ -1,0 +1,6 @@
+{
+  "completed_fractions_in_snapshot": 42,
+  "provisional_candidate_matches": 189,
+  "unmapped_accessions": 17312,
+  "limitations": "Rank1,>=7aa,abs mass error<=3ppm only; NO target-decoy FDR or protein inference. No reporter quantification. Not detection/coverage proof, no reversal claim."
+}

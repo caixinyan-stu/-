@@ -1,0 +1,2084 @@
+[
+  {
+    "file": "pdac_b2_f01.1.pepXML",
+    "bytes": 123645076,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f03.1.pepXML",
+    "bytes": 124994930,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f33.raw",
+    "bytes": 327781464,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f45.1.pepXML",
+    "bytes": 122980664,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f36.1.pepXML",
+    "bytes": 125230438,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f04.raw",
+    "bytes": 316784564,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f46.1.pepXML",
+    "bytes": 123398718,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f40.raw",
+    "bytes": 289018680,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f17.raw",
+    "bytes": 317357174,
+    "embedded_error_markers": [
+      {
+        "offset": 232653350,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 232653363,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 232653404,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "pdac_b2_f27.1.pepXML",
+    "bytes": 124088769,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f15.raw",
+    "bytes": 312164494,
+    "embedded_error_markers": [
+      {
+        "offset": 52678160,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 52678173,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 52678214,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "pdac_b2_f11.raw",
+    "bytes": 255399888,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f40.raw",
+    "bytes": 324574078,
+    "embedded_error_markers": [
+      {
+        "offset": 298904032,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 298904045,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 298904086,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "pdac_b2_f27.raw",
+    "bytes": 288286972,
+    "embedded_error_markers": [
+      {
+        "offset": 204510720,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 204510733,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 204510774,
+        "marker": "Premature end of Content-Length"
+      },
+      {
+        "offset": 228591991,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 228592004,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 228592045,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "Chen_PDAC_f14.raw",
+    "bytes": 314638540,
+    "embedded_error_markers": [
+      {
+        "offset": 214582064,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 214582077,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 214582118,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "Chen_PDAC_f09.1.pepXML",
+    "bytes": 124655475,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f28.1.pepXML",
+    "bytes": 123173851,
+    "embedded_error_markers": [
+      {
+        "offset": 60772240,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 60772253,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 60772294,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "pdac_b2_f17.1.pepXML",
+    "bytes": 119267116,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f19.raw",
+    "bytes": 318663142,
+    "embedded_error_markers": [
+      {
+        "offset": 206946141,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 206946154,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 206946195,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "pdac_b2_f12.1.pepXML",
+    "bytes": 121154746,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f18.raw",
+    "bytes": 254922485,
+    "embedded_error_markers": [
+      {
+        "offset": 219138450,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 219138463,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 219138504,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "pdac_b2_f47.raw",
+    "bytes": 284336867,
+    "embedded_error_markers": [
+      {
+        "offset": 48121987,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 48122000,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 48122041,
+        "marker": "Premature end of Content-Length"
+      },
+      {
+        "offset": 136043759,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 136043772,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 136043813,
+        "marker": "Premature end of Content-Length"
+      },
+      {
+        "offset": 159746637,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 159746650,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 159746691,
+        "marker": "Premature end of Content-Length"
+      },
+      {
+        "offset": 180749749,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 180749762,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 180749803,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "Chen_PDAC_f40.1.pepXML",
+    "bytes": 124006313,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f35.1.pepXML",
+    "bytes": 124698320,
+    "embedded_error_markers": [
+      {
+        "offset": 115921079,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 115921092,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 115921133,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "Chen_PDAC_f20.1.pepXML",
+    "bytes": 124055103,
+    "embedded_error_markers": [
+      {
+        "offset": 55797942,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 55797955,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 55797996,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "Chen_PDAC_f35.1.pepXML",
+    "bytes": 125438664,
+    "embedded_error_markers": [
+      {
+        "offset": 41737610,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 41737623,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 41737664,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "Chen_PDAC_f45.raw",
+    "bytes": 316005645,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f42.raw",
+    "bytes": 323720728,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f28.raw",
+    "bytes": 320799459,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f07.1.pepXML",
+    "bytes": 125104416,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f33.raw",
+    "bytes": 279549687,
+    "embedded_error_markers": [
+      {
+        "offset": 159577033,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 159577046,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 159577087,
+        "marker": "Premature end of Content-Length"
+      },
+      {
+        "offset": 189043807,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 189043820,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 189043861,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "pdac_b2_f05.raw",
+    "bytes": 263355521,
+    "embedded_error_markers": [
+      {
+        "offset": 160140295,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 160140308,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 160140349,
+        "marker": "Premature end of Content-Length"
+      },
+      {
+        "offset": 229869697,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 229869710,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 229869751,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "Chen_PDAC_f43.raw",
+    "bytes": 312943742,
+    "embedded_error_markers": [
+      {
+        "offset": 71961685,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 71961698,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 71961739,
+        "marker": "Premature end of Content-Length"
+      },
+      {
+        "offset": 165093021,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 165093034,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 165093075,
+        "marker": "Premature end of Content-Length"
+      },
+      {
+        "offset": 303329269,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 303329282,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 303329323,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "Chen_PDAC_f12.raw",
+    "bytes": 324595929,
+    "embedded_error_markers": [
+      {
+        "offset": 190714863,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 190714876,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 190714917,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "pdac_b2_f08.1.pepXML",
+    "bytes": 121269366,
+    "embedded_error_markers": [
+      {
+        "offset": 79850962,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 79850975,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 79851016,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "pdac_b2_f04.1.pepXML",
+    "bytes": 122543074,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f06.raw",
+    "bytes": 260252193,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f08.raw",
+    "bytes": 262917704,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f42.1.pepXML",
+    "bytes": 123744473,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f44.1.pepXML",
+    "bytes": 122358970,
+    "embedded_error_markers": [
+      {
+        "offset": 81165909,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 81165922,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 81165963,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "pdac_b2_f09.1.pepXML",
+    "bytes": 120149605,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f10.raw",
+    "bytes": 324123813,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f07.1.pepXML",
+    "bytes": 121949876,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f25.raw",
+    "bytes": 314701244,
+    "embedded_error_markers": [
+      {
+        "offset": 233197481,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 233197494,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 233197535,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "pdac_b2_f02.raw",
+    "bytes": 268563515,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f09.raw",
+    "bytes": 322791657,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f37.raw",
+    "bytes": 333568738,
+    "embedded_error_markers": [
+      {
+        "offset": 198490031,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 198490044,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 198490085,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "Chen_PDAC_f41.raw",
+    "bytes": 324413264,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f48.raw",
+    "bytes": 313848567,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f32.raw",
+    "bytes": 280122887,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f35.raw",
+    "bytes": 292618138,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f38.1.pepXML",
+    "bytes": 124528299,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f37.1.pepXML",
+    "bytes": 124752709,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f33.1.pepXML",
+    "bytes": 124274611,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f16.raw",
+    "bytes": 248105086,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f40.1.pepXML",
+    "bytes": 124139971,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f41.1.pepXML",
+    "bytes": 123404667,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f26.1.pepXML",
+    "bytes": 124153619,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f43.raw",
+    "bytes": 278470194,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f25.raw",
+    "bytes": 319212314,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f13.raw",
+    "bytes": 316647419,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f32.1.pepXML",
+    "bytes": 125084362,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f20.raw",
+    "bytes": 254893056,
+    "embedded_error_markers": [
+      {
+        "offset": 233669679,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 233669692,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 233669733,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "Chen_PDAC_f44.raw",
+    "bytes": 318214460,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f29.1.pepXML",
+    "bytes": 124813714,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f10.1.pepXML",
+    "bytes": 124558988,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f15.raw",
+    "bytes": 265207940,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f12.raw",
+    "bytes": 254045543,
+    "embedded_error_markers": [
+      {
+        "offset": 87336379,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 87336392,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 87336433,
+        "marker": "Premature end of Content-Length"
+      },
+      {
+        "offset": 162110736,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 162110749,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 162110790,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "pdac_b2_f22.raw",
+    "bytes": 256104503,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f34.raw",
+    "bytes": 319116888,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f38.raw",
+    "bytes": 327277973,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f31.1.pepXML",
+    "bytes": 125553610,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f09.raw",
+    "bytes": 259021467,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f20.raw",
+    "bytes": 312096549,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f02.1.pepXML",
+    "bytes": 124198228,
+    "embedded_error_markers": [
+      {
+        "offset": 108467003,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 108467016,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 108467057,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "Chen_PDAC_f28.1.pepXML",
+    "bytes": 123621152,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f29.1.pepXML",
+    "bytes": 122649287,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f06.raw",
+    "bytes": 325702892,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f06.1.pepXML",
+    "bytes": 118688633,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f39.1.pepXML",
+    "bytes": 124847354,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f05.raw",
+    "bytes": 318017674,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f18.1.pepXML",
+    "bytes": 120599362,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f21.1.pepXML",
+    "bytes": 122505333,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f45.raw",
+    "bytes": 284648139,
+    "embedded_error_markers": [
+      {
+        "offset": 261091432,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 261091445,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 261091486,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "PRIDE_sample_information.xlsx",
+    "bytes": 10393,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f06.1.pepXML",
+    "bytes": 124868748,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f20.1.pepXML",
+    "bytes": 121627915,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f01.1.pepXML",
+    "bytes": 125531289,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f48.1.pepXML",
+    "bytes": 124218519,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f31.raw",
+    "bytes": 277494670,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f10.raw",
+    "bytes": 258771200,
+    "embedded_error_markers": [
+      {
+        "offset": 204765214,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 204765227,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 204765268,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "Chen_PDAC_f08.raw",
+    "bytes": 333697955,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f30.raw",
+    "bytes": 277819150,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f37.1.pepXML",
+    "bytes": 124819620,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f14.1.pepXML",
+    "bytes": 120497885,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f23.1.pepXML",
+    "bytes": 122085166,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f10.1.pepXML",
+    "bytes": 119558263,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f15.1.pepXML",
+    "bytes": 124956308,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f23.raw",
+    "bytes": 254685773,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f03.raw",
+    "bytes": 311021858,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f24.raw",
+    "bytes": 317818324,
+    "embedded_error_markers": [
+      {
+        "offset": 236070532,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 236070545,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 236070586,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "Chen_PDAC_f46.1.pepXML",
+    "bytes": 123270052,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f24.raw",
+    "bytes": 257966759,
+    "embedded_error_markers": [
+      {
+        "offset": 55348443,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 55348456,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 55348497,
+        "marker": "Premature end of Content-Length"
+      },
+      {
+        "offset": 179002983,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 179002996,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 179003037,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "Chen_PDAC_f44.1.pepXML",
+    "bytes": 124445681,
+    "embedded_error_markers": [
+      {
+        "offset": 59198301,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 59198314,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 59198355,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "Chen_PDAC_f47.1.pepXML",
+    "bytes": 125275711,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f07.raw",
+    "bytes": 272681682,
+    "embedded_error_markers": [
+      {
+        "offset": 23882423,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 23882436,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 23882477,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "Chen_PDAC_f31.raw",
+    "bytes": 327640866,
+    "embedded_error_markers": [
+      {
+        "offset": 232615484,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 232615497,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 232615538,
+        "marker": "Premature end of Content-Length"
+      },
+      {
+        "offset": 304052879,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 304052892,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 304052933,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "pdac_b2_f05.1.pepXML",
+    "bytes": 118341259,
+    "embedded_error_markers": [
+      {
+        "offset": 20754395,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 20754408,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 20754449,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "Chen_PDAC_f30.raw",
+    "bytes": 327552739,
+    "embedded_error_markers": [
+      {
+        "offset": 115616509,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 115616522,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 115616563,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "Chen_PDAC_f25.1.pepXML",
+    "bytes": 123048975,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f39.raw",
+    "bytes": 320432114,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f11.1.pepXML",
+    "bytes": 123510845,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f35.raw",
+    "bytes": 326776605,
+    "embedded_error_markers": [
+      {
+        "offset": 177270479,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 177270492,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 177270533,
+        "marker": "Premature end of Content-Length"
+      },
+      {
+        "offset": 291063749,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 291063762,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 291063803,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "pdac_b2_f47.1.pepXML",
+    "bytes": 123738413,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f16.1.pepXML",
+    "bytes": 125312443,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f32.1.pepXML",
+    "bytes": 123660151,
+    "embedded_error_markers": [
+      {
+        "offset": 64896251,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 64896264,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 64896305,
+        "marker": "Premature end of Content-Length"
+      },
+      {
+        "offset": 110376199,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 110376212,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 110376253,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "Chen_PDAC_f18.1.pepXML",
+    "bytes": 123557941,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f18.raw",
+    "bytes": 309274095,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f01.raw",
+    "bytes": 271342529,
+    "embedded_error_markers": [
+      {
+        "offset": 131620235,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 131620248,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 131620289,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "pdac_b2_f29.raw",
+    "bytes": 282132948,
+    "embedded_error_markers": [
+      {
+        "offset": 137314189,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 137314202,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 137314243,
+        "marker": "Premature end of Content-Length"
+      },
+      {
+        "offset": 161947399,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 161947412,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 161947453,
+        "marker": "Premature end of Content-Length"
+      },
+      {
+        "offset": 224842519,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 224842532,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 224842573,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "pdac_b2_f37.raw",
+    "bytes": 288167580,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f22.1.pepXML",
+    "bytes": 122383903,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f36.raw",
+    "bytes": 290252632,
+    "embedded_error_markers": [
+      {
+        "offset": 150483847,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 150483860,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 150483901,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "Chen_PDAC_f33.1.pepXML",
+    "bytes": 124871739,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f03.raw",
+    "bytes": 271990149,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f30.1.pepXML",
+    "bytes": 125157268,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f21.raw",
+    "bytes": 321771955,
+    "embedded_error_markers": [
+      {
+        "offset": 321257859,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 321257872,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 321257913,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "pdac_b2_f38.raw",
+    "bytes": 286183904,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f46.raw",
+    "bytes": 317825196,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f13.1.pepXML",
+    "bytes": 121024867,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f17.raw",
+    "bytes": 249329618,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f26.raw",
+    "bytes": 318575327,
+    "embedded_error_markers": [
+      {
+        "offset": 241784350,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 241784363,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 241784404,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "pdac_b2_f11.1.pepXML",
+    "bytes": 121427007,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f43.1.pepXML",
+    "bytes": 123758966,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f14.1.pepXML",
+    "bytes": 123859731,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f17.1.pepXML",
+    "bytes": 124732420,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f27.1.pepXML",
+    "bytes": 123458930,
+    "embedded_error_markers": [
+      {
+        "offset": 95156239,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 95156252,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 95156293,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "pdac_b2_f30.1.pepXML",
+    "bytes": 124118028,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f44.raw",
+    "bytes": 280110189,
+    "embedded_error_markers": [
+      {
+        "offset": 96383462,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 96383475,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 96383516,
+        "marker": "Premature end of Content-Length"
+      },
+      {
+        "offset": 184383856,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 184383869,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 184383910,
+        "marker": "Premature end of Content-Length"
+      },
+      {
+        "offset": 223715057,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 223715070,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 223715111,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "pdac_b2_f03.1.pepXML",
+    "bytes": 123975327,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f26.1.pepXML",
+    "bytes": 123705218,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f19.1.pepXML",
+    "bytes": 120709811,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f01.raw",
+    "bytes": 312409917,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f21.raw",
+    "bytes": 258923121,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f45.1.pepXML",
+    "bytes": 121462232,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f25.1.pepXML",
+    "bytes": 123985201,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f02.raw",
+    "bytes": 312096783,
+    "embedded_error_markers": [
+      {
+        "offset": 196798644,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 196798657,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 196798698,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "pdac_b2_f38.1.pepXML",
+    "bytes": 124695331,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f21.1.pepXML",
+    "bytes": 121600029,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f26.raw",
+    "bytes": 293808539,
+    "embedded_error_markers": [
+      {
+        "offset": 190683469,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 190683482,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 190683523,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "Chen_PDAC_f23.1.pepXML",
+    "bytes": 123145002,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f19.1.pepXML",
+    "bytes": 124382759,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f48.1.pepXML",
+    "bytes": 125040984,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f39.1.pepXML",
+    "bytes": 123832735,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f28.raw",
+    "bytes": 280462360,
+    "embedded_error_markers": [
+      {
+        "offset": 46960023,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 46960036,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 46960077,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "pdac_b2_f16.1.pepXML",
+    "bytes": 118896543,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f29.raw",
+    "bytes": 323033170,
+    "embedded_error_markers": [
+      {
+        "offset": 65513447,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 65513460,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 65513501,
+        "marker": "Premature end of Content-Length"
+      },
+      {
+        "offset": 174225358,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 174225371,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 174225412,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "pdac_b2_f41.raw",
+    "bytes": 288202902,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f14.raw",
+    "bytes": 253858885,
+    "embedded_error_markers": [
+      {
+        "offset": 198541533,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 198541546,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 198541587,
+        "marker": "Premature end of Content-Length"
+      },
+      {
+        "offset": 249389454,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 249389467,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 249389508,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "pdac_b2_f15.1.pepXML",
+    "bytes": 122436825,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f34.1.pepXML",
+    "bytes": 125046584,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f05.1.pepXML",
+    "bytes": 124679925,
+    "embedded_error_markers": [
+      {
+        "offset": 59295597,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 59295610,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 59295651,
+        "marker": "Premature end of Content-Length"
+      },
+      {
+        "offset": 119515951,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 119515964,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 119516005,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "Chen_PDAC_f23.raw",
+    "bytes": 324703250,
+    "embedded_error_markers": [
+      {
+        "offset": 31721918,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 31721931,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 31721972,
+        "marker": "Premature end of Content-Length"
+      },
+      {
+        "offset": 306295651,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 306295664,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 306295705,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "Chen_PDAC_f47.raw",
+    "bytes": 319977481,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f22.raw",
+    "bytes": 320026365,
+    "embedded_error_markers": [
+      {
+        "offset": 22077172,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 22077185,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 22077226,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "Chen_PDAC_f11.raw",
+    "bytes": 318632991,
+    "embedded_error_markers": [
+      {
+        "offset": 253319392,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 253319405,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 253319446,
+        "marker": "Premature end of Content-Length"
+      },
+      {
+        "offset": 273066582,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 273066595,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 273066636,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "Chen_PDAC_f08.1.pepXML",
+    "bytes": 125315196,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f42.raw",
+    "bytes": 283986964,
+    "embedded_error_markers": [
+      {
+        "offset": 63593818,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 63593831,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 63593872,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "pdac_b2_f43.1.pepXML",
+    "bytes": 121863588,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f48.raw",
+    "bytes": 278519742,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f12.1.pepXML",
+    "bytes": 123643943,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f13.1.pepXML",
+    "bytes": 124054859,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f34.1.pepXML",
+    "bytes": 124592374,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f13.raw",
+    "bytes": 257297489,
+    "embedded_error_markers": [
+      {
+        "offset": 199808541,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 199808554,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 199808595,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "Chen_PDAC_f24.1.pepXML",
+    "bytes": 122634961,
+    "embedded_error_markers": [
+      {
+        "offset": 102097628,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 102097641,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 102097682,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "Chen_PDAC_f32.raw",
+    "bytes": 322212359,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f04.1.pepXML",
+    "bytes": 124674769,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f04.raw",
+    "bytes": 269712064,
+    "embedded_error_markers": [
+      {
+        "offset": 186958551,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 186958564,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 186958605,
+        "marker": "Premature end of Content-Length"
+      },
+      {
+        "offset": 229485586,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 229485599,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 229485640,
+        "marker": "Premature end of Content-Length"
+      },
+      {
+        "offset": 251413362,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 251413375,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 251413416,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "pdac_b2_f34.raw",
+    "bytes": 283642205,
+    "embedded_error_markers": [
+      {
+        "offset": 67033064,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 67033077,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 67033118,
+        "marker": "Premature end of Content-Length"
+      },
+      {
+        "offset": 231028505,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 231028518,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 231028559,
+        "marker": "Premature end of Content-Length"
+      },
+      {
+        "offset": 260205893,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 260205906,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 260205947,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "pdac_b2_f42.1.pepXML",
+    "bytes": 123074397,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f41.1.pepXML",
+    "bytes": 122737483,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f16.raw",
+    "bytes": 318742295,
+    "embedded_error_markers": [
+      {
+        "offset": 293254085,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 293254098,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 293254139,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "pdac_b2_f31.1.pepXML",
+    "bytes": 123733107,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f24.1.pepXML",
+    "bytes": 122633353,
+    "embedded_error_markers": [
+      {
+        "offset": 70844489,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 70844502,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 70844543,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "Chen_PDAC_f07.raw",
+    "bytes": 329431614,
+    "embedded_error_markers": [
+      {
+        "offset": 55367074,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 55367087,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 55367128,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "Chen_PDAC_f02.1.pepXML",
+    "bytes": 125647333,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f39.raw",
+    "bytes": 291519849,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f46.raw",
+    "bytes": 287079926,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "pdac_b2_f36.1.pepXML",
+    "bytes": 125367724,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f36.raw",
+    "bytes": 329108877,
+    "embedded_error_markers": [
+      {
+        "offset": 270828529,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 270828542,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 270828583,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "pdac_b2_f22.1.pepXML",
+    "bytes": 122583806,
+    "embedded_error_markers": []
+  },
+  {
+    "file": "Chen_PDAC_f27.raw",
+    "bytes": 317287004,
+    "embedded_error_markers": [
+      {
+        "offset": 239742451,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 239742464,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 239742505,
+        "marker": "Premature end of Content-Length"
+      },
+      {
+        "offset": 278405269,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 278405282,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 278405323,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  },
+  {
+    "file": "pdac_b2_f19.raw",
+    "bytes": 253111666,
+    "embedded_error_markers": [
+      {
+        "offset": 84721962,
+        "marker": "<Error><Code>"
+      },
+      {
+        "offset": 84721975,
+        "marker": "ConnectionClosedException"
+      },
+      {
+        "offset": 84722016,
+        "marker": "Premature end of Content-Length"
+      }
+    ]
+  }
+]

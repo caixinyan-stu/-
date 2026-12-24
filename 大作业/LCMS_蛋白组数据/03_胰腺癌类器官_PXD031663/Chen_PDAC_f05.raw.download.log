@@ -1,0 +1,20 @@
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (28) Failed to connect to ftp.pride.ebi.ac.uk:443 after 16377 ms: Could not connect to server
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (7) Failed to connect to ftp.pride.ebi.ac.uk:443 after 3097 ms: Could not connect to server
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (7) Failed to connect to ftp.pride.ebi.ac.uk:443 after 3160 ms: Could not connect to server
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (28) Failed to connect to ftp.pride.ebi.ac.uk:443 after 21033 ms: Could not connect to server

@@ -1,0 +1,36 @@
+{
+  "python": "3.12.10",
+  "numpy": "2.2.3",
+  "pandas": "2.2.3",
+  "paired_patients": 64,
+  "high_cellularity_pairs": 11,
+  "features": 11662,
+  "tumor_columns": 140,
+  "normal_columns": 75,
+  "unclassified_non_tumor": [
+    "C3L-03513",
+    "C3L-03514",
+    "C3L-03515",
+    "C3L-07032",
+    "C3L-07033",
+    "C3L-07034",
+    "C3L-07035",
+    "C3L-07036"
+  ],
+  "input_files": [
+    {
+      "path": "LCMS_蛋白组数据\\01_02_非肿瘤对照与胰腺癌组织_CPTAC\\proteomics_gene_level_MD_abundance_tumor.tsv",
+      "sha256": "9abe5e5504cdc52614c18b2d238e99ed842511f58af3f7c86f264d2654cefeb4"
+    },
+    {
+      "path": "LCMS_蛋白组数据\\01_02_非肿瘤对照与胰腺癌组织_CPTAC\\proteomics_gene_level_MD_abundance_normal.tsv",
+      "sha256": "9c82c0074d6cfacc70749bb5002f50f7cf440dda046889a70e8ec59811c6c29a"
+    },
+    {
+      "path": "LCMS_蛋白组数据\\01_02_非肿瘤对照与胰腺癌组织_CPTAC\\clinical_table_140.tsv",
+      "sha256": "f313d026b50d55adefb327e4f953a8e32c43e7a7f99b0e3575a7464878276223"
+    }
+  ],
+  "scale": "log2 abundance; already normalized by source pipeline; no additional transform",
+  "cellularity_rule": "Mean of all available semicolon-separated pathology estimates; percentage >=50."
+}

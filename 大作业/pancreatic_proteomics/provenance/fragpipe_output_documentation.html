@@ -1,0 +1,1724 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script>
+      // Set the color theme before the page is drawn, so it does not flash.
+      (function () {
+        try {
+          var t = localStorage.getItem('fp-theme');
+          if (t !== 'light' && t !== 'dark') t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', t);
+        } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+        document.documentElement.classList.add('js');
+      })();
+    </script>
+<!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>Guide to FragPipe results | FragPipe</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="Guide to FragPipe results" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="A complete proteomics pipeline with the MSFragger search engine at heart" />
+<meta property="og:description" content="A complete proteomics pipeline with the MSFragger search engine at heart" />
+<link rel="canonical" href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html" />
+<meta property="og:url" content="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html" />
+<meta property="og:site_name" content="FragPipe" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="Guide to FragPipe results" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","description":"A complete proteomics pipeline with the MSFragger search engine at heart","headline":"Guide to FragPipe results","url":"https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html"}</script>
+<!-- End Jekyll SEO tag -->
+
+    <meta name="theme-color" content="#a3202a">
+    <link rel="icon" type="image/png" href="/assets/img/favicon-32.png">
+    <link rel="apple-touch-icon" href="/assets/img/fragpipe-128.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
+    <link rel="stylesheet" href="/assets/css/fragpipe.css?v=9eb4b61d0f7a82c4983f9451d0b4b8e77486ab5a">
+    <script defer src="/assets/js/fragpipe.js?v=9eb4b61d0f7a82c4983f9451d0b4b8e77486ab5a"></script>
+  </head>
+  <body class="is-doc" data-baseurl="">
+    <a class="skip-link" href="#content">Skip to the content</a>
+    <header class="topbar">
+  <button class="icon-btn nav-toggle" type="button" aria-label="Show the navigation" aria-controls="sidebar" aria-expanded="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+  <a class="brand" href="/">
+    <img class="logo-light" src="/assets/img/fragpipe-logo.png" alt="FragPipe" width="84" height="36">
+    <img class="logo-dark" src="/assets/img/fragpipe-logo-dark.png" alt="FragPipe" width="84" height="36">
+    <span class="brand-sub">Documentation</span>
+  </a>
+  <button class="search-trigger" type="button" data-search-open aria-label="Search the documentation">
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span class="search-trigger-text">Search the docs…</span><kbd class="search-kbd">Ctrl K</kbd>
+  </button>
+  <div class="top-actions">
+    <a class="btn btn-primary btn-sm top-download" href="https://fragpipe.info/fragpipe/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg><span>Download</span></a>
+    <a class="icon-btn" href="https://github.com/Nesvilab/FragPipe" aria-label="FragPipe on GitHub" title="FragPipe on GitHub"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
+    <button class="icon-btn theme-toggle" type="button" aria-label="Switch between light and dark mode" title="Switch between light and dark mode">
+      <span class="when-light"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span><span class="when-dark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg></span>
+    </button>
+  </div>
+</header>
+
+    <div class="shell">
+      <aside class="sidebar" id="sidebar" aria-label="Navigation">
+        <nav class="nav" aria-label="Documentation">
+  <details class="nav-section" data-section="getting-started" open data-current>
+    <summary><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg><span>Getting started</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></summary>
+    <ul>
+      <li>
+        <a href="/" title="The FragPipe homepage">Overview</a>
+      </li>
+      <li>
+        <a href="/docs/tutorial_setup_fragpipe.html" title="Download, install, and update FragPipe">Setting up FragPipe</a>
+      </li>
+      <li>
+        <a href="/docs/tutorial_fragpipe.html" title="The general tutorial, covering every tab of FragPipe">Using FragPipe</a>
+      </li>
+      <li>
+        <a href="/docs/tutorial_fragpipe_workflows.html" title="The workflows that come with FragPipe, and what each one does">Built-in workflows</a>
+      </li>
+      <li>
+        <a href="/docs/tutorial_fragpipe_outputs.html" title="The output folder, and the columns of every report" class="active" aria-current="page">Output files</a>
+      </li>
+      <li>
+        <a href="/docs/tutorial_fragviz.html" title="Browse proteins, peptides, spectra, and chromatograms">Viewing results with FragViz</a>
+      </li>
+      <li>
+        <a href="/docs/tutorial_convert.html" title="Convert spectral files with MSConvert">Converting files to mzML</a>
+      </li>
+    </ul>
+  </details>
+  <details class="nav-section" data-section="running-fragpipe">
+    <summary><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg><span>Running FragPipe</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></summary>
+    <ul>
+      <li>
+        <a href="/docs/tutorial_headless.html" title="Run FragPipe without its graphical interface">Command line (headless)</a>
+      </li>
+      <li>
+        <a href="/docs/tutorial_batch.html" title="Run several analyses one after another">Run queue and jobs</a>
+      </li>
+      <li>
+        <a href="/docs/tutorial_docker.html" title="Pull and run the FragPipe container image">Docker and Singularity</a>
+      </li>
+      <li>
+        <a href="/docs/tutorial_linux.html" title="Install and run FragPipe on Linux">Linux</a>
+      </li>
+      <li>
+        <a href="/docs/tutorial_setup_x_forwarding.html" title="Use the FragPipe window of a remote Linux server">Remote server (X forwarding)</a>
+      </li>
+    </ul>
+  </details>
+  <details class="nav-section" data-section="dia">
+    <summary><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg><span>DIA</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></summary>
+    <ul>
+      <li>
+        <a href="/docs/tutorial_DIA.html" title="Choose a DIA workflow and run it on an example dataset">DIA analysis</a>
+      </li>
+      <li>
+        <a href="/docs/tutorial_fragdia.html" title="Library search and quantification of DIA data">FragDIA</a>
+      </li>
+      <li>
+        <a href="/docs/tutorial_fragcast.html" title="Prediction of spectra, retention times, and ion mobilities">FragCast</a>
+      </li>
+      <li>
+        <a href="/docs/tutorial_transfer_learning.html" title="Fine-tune FragCast on your own data">Transfer learning</a>
+        <ul>
+          <li><a href="/docs/transfer_learning_QCfigures.html" title="Quality control figures of transfer learning">QC figures</a></li>
+        </ul>
+      </li>
+    </ul>
+  </details>
+  <details class="nav-section" data-section="quantification">
+    <summary><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg><span>Quantification</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></summary>
+    <ul>
+      <li>
+        <a href="/docs/tutorial_lfq.html" title="Label-free quantification with match-between-runs">Label-free (LFQ)</a>
+      </li>
+      <li>
+        <a href="/docs/tutorial_tmt.html" title="Quantification of one TMT plex">TMT, single plex</a>
+      </li>
+      <li>
+        <a href="/docs/tutorial_tmt-2plexes.html" title="Several TMT plexes with a pooled reference sample">TMT, multiple plexes</a>
+      </li>
+      <li>
+        <a href="/docs/tutorial_abpp.html" title="Activity-based profiling of reactive cysteines">SLC-ABPP</a>
+      </li>
+      <li>
+        <a href="/docs/tutorial_silac.html" title="MS1-labeled quantification">SILAC and dimethyl</a>
+      </li>
+      <li>
+        <a href="/docs/tutorial_fragpipe_pasef.html" title="Analyze timsTOF ddaPASEF data">timsTOF ddaPASEF</a>
+      </li>
+    </ul>
+  </details>
+  <details class="nav-section" data-section="ptm-and-modification-searches">
+    <summary><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg><span>PTM and modification searches</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></summary>
+    <ul>
+      <li>
+        <a href="/docs/tutorial_open.html" title="Find unexpected modifications with a wide precursor window">Open search</a>
+      </li>
+      <li>
+        <a href="/docs/tutorial_offset.html" title="Search a list of modification masses">Mass offset search</a>
+        <ul>
+          <li><a href="/docs/common_mass_offsets.html" title="The mass offsets of the Mass-Offset-CommonPTMs workflow">Common mass offsets</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="/docs/tutorial_DMO_histones_example.html" title="Detailed mass offset search for histone modifications">Histone PTMs (HiP-Frag)</a>
+      </li>
+      <li>
+        <a href="/docs/tutorial_labile.html" title="Labile search mode of MSFragger">Labile PTMs</a>
+      </li>
+      <li>
+        <a href="/docs/tutorial_glyco.html" title="N- and O-glycoproteomics with FragPipe">Glycoproteomics</a>
+        <ul>
+          <li><a href="/docs/tutorial_glyco_example.html" title="A complete N-glycoproteomics example">Example glyco analysis</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="/docs/tutorial_custom_mass_offset.html" title="A custom mass offset workflow, for RNA crosslinking">Custom mass offsets</a>
+      </li>
+      <li>
+        <a href="/docs/tutorial_diagnostic_mining.html" title="Find diagnostic ions of modifications with PTM-Shepherd">Diagnostic ion mining</a>
+      </li>
+      <li>
+        <a href="/docs/tutorial_fpop.html" title="Fast photochemical oxidation of proteins">FPOP</a>
+      </li>
+    </ul>
+  </details>
+  <details class="nav-section" data-section="advanced-searches">
+    <summary><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg><span>Advanced searches</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></summary>
+    <ul>
+      <li>
+        <a href="/docs/tutorial_two_pass_search.html" title="Find novel and variant peptides with a second search">Two-pass search</a>
+      </li>
+      <li>
+        <a href="/docs/tutorial_group_fdr.html" title="FDR estimated separately for groups of peptides">Group FDR</a>
+      </li>
+      <li>
+        <a href="/docs/tutorial_denovo.html" title="Read peptides from their spectra with FragNovo">De novo sequencing</a>
+      </li>
+      <li>
+        <a href="/docs/tutorial_koina.html" title="Use prediction models from Koina for rescoring">Koina models in MSBooster</a>
+      </li>
+      <li>
+        <a href="/docs/how_philosopher_parst_portein_headers.html" title="How Philosopher reads the headers of a FASTA database">Protein headers</a>
+      </li>
+    </ul>
+  </details>
+  <details class="nav-section" data-section="other-tools">
+    <summary><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg><span>Other tools</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></summary>
+    <ul>
+      <li>
+        <a href="/docs/tutorial_msstats.html" title="Statistical analysis of IonQuant and FragDIA results">MSstats</a>
+      </li>
+      <li>
+        <a href="/docs/tutorial_skyline.html" title="Export the results to Skyline">Skyline</a>
+      </li>
+      <li>
+        <a href="/docs/tutorial_perseus.html" title="Import the results into Perseus">Perseus</a>
+      </li>
+    </ul>
+  </details>
+  <details class="nav-section" data-section="papers-using-fragpipe">
+    <summary><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg><span>Papers using FragPipe</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></summary>
+    <ul>
+      <li>
+        <a href="/docs/fragpipe_chemoproteomics_collection.html" title="Chemoproteomics papers that used FragPipe">Chemoproteomics</a>
+      </li>
+      <li>
+        <a href="/docs/fragpipe_immunopeptidomics_collection.html" title="Immunopeptidomics papers that used FragPipe">Immunopeptidomics</a>
+      </li>
+      <li>
+        <a href="/docs/fragpipe_glycoproteomics_collection.html" title="Glycoproteomics papers that used FragPipe">Glycoproteomics</a>
+      </li>
+    </ul>
+  </details>
+</nav>
+<div class="nav-footer">
+  <a href="https://github.com/Nesvilab/FragPipe/issues"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg><span>Questions and bug reports</span></a>
+  <a href="https://github.com/Nesvilab/FragPipe/releases"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg><span>Releases</span></a>
+  <a href="https://www.nesvilab.org"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg><span>nesvilab.org</span></a>
+</div>
+
+      </aside>
+      <div class="sidebar-scrim" data-nav-close hidden></div>
+      <main class="main" id="content">
+        <div class="doc">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="/">Docs</a><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg><span>Getting started</span>
+          </nav>
+          <article class="content" id="article">
+            <h1 id="guide-to-fragpipe-results">Guide to FragPipe results</h1>
+
+<p>FragPipe writes all the results of an analysis to the output folder chosen on the <strong>Run</strong> tab. Which files are written depends on the <a href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_workflows.html">workflow</a>, and the reports are organized by the experiments set on the <strong>Workflow</strong> tab.
+This page describes the output files and the contents of each column of the main reports. The reports are tab-separated (.tsv) or comma-separated (.csv) text files, which can be opened in Excel, R, Python, or any text editor.</p>
+
+<p>Also see the <a href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe.html">guide to using FragPipe</a>.</p>
+
+<blockquote>
+  <p><strong>What’s new in FragPipe 25.0</strong> (for users of earlier versions)</p>
+
+  <ul>
+    <li><strong>PDF summary</strong>: every run writes <code class="language-plaintext highlighter-rouge">fragpipe-report.pdf</code>, a summary of the identifications, the settings, and quality metrics. It replaces the <em>Generate summary report</em> button of the Run tab, which needed Python. See <a href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#summary-logs-and-settings">Summary, logs, and settings</a>.</li>
+    <li><strong>Resuming a run</strong>: <code class="language-plaintext highlighter-rouge">fragpipe-progress.tsv</code> records which steps of the run have finished, so that a run that failed or was stopped can be resumed from the first step that did not finish.</li>
+    <li><strong>One site report</strong>: <code class="language-plaintext highlighter-rouge">combined_site.tsv</code> lists the modified sites of all modifications, instead of one <code class="language-plaintext highlighter-rouge">combined_site_&lt;modification&gt;.tsv</code> file per modification. See <a href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#combined_sitetsv">combined_site.tsv</a>.</li>
+    <li><strong>Whole site masses</strong>: a site with both a fixed and a variable modification is listed once in <em>Assigned Modifications</em>, with the sum of their masses. See <a href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#psmtsv">psm.tsv</a>.</li>
+    <li><strong>Combined reports filtered across experiments</strong>: in label-free and MS1 labeling (SILAC) analyses, the combined reports keep only the peptides that pass the peptide-level FDR (set on the Validation tab) computed across all experiments together.</li>
+  </ul>
+</blockquote>
+
+<h2 id="where-to-start">Where to start</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>To…</th>
+      <th>Open</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Get an overview of the run: the numbers of identifications, the settings, and quality metrics</td>
+      <td><code class="language-plaintext highlighter-rouge">fragpipe-report.pdf</code></td>
+    </tr>
+    <tr>
+      <td>Browse the identified proteins, peptides, and spectra</td>
+      <td>The output folder in <strong>FragViz</strong>, from the <strong>Downstream</strong> tab (see <a href="https://fragpipe.nesvilab.org/docs/tutorial_fragviz.html">Viewing results with FragViz</a>)</td>
+    </tr>
+    <tr>
+      <td>Compare protein abundances between samples (label-free)</td>
+      <td><a href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#combined_proteintsv">combined_protein.tsv</a></td>
+    </tr>
+    <tr>
+      <td>Compare protein abundances between samples (TMT)</td>
+      <td>The gene or protein reports in the <a href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#isobaric-labeling-tmt-and-itraq-reports">tmt-report</a> folder</td>
+    </tr>
+    <tr>
+      <td>Compare modified sites between samples</td>
+      <td><a href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#combined_sitetsv">combined_site.tsv</a> (label-free), or the single-site reports in the tmt-report folder (TMT)</td>
+    </tr>
+    <tr>
+      <td>Run a statistical analysis</td>
+      <td><a href="http://fragpipe-analyst.nesvilab.org/">FragPipe-Analyst</a>, or <a href="https://fragpipe.nesvilab.org/docs/tutorial_msstats.html">MSstats</a> with <a href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#msstatscsv">msstats.csv</a></td>
+    </tr>
+    <tr>
+      <td>See all the identifications of one experiment</td>
+      <td>psm.tsv, ion.tsv, peptide.tsv, and protein.tsv in the folder of the experiment</td>
+    </tr>
+    <tr>
+      <td>Explore the mass shifts of an open or mass-offset search</td>
+      <td><a href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#globalprofiletsv">global.profile.tsv</a> in the ptm-shepherd-output folder</td>
+    </tr>
+    <tr>
+      <td>Find out why a run failed</td>
+      <td>The log of the run, <code class="language-plaintext highlighter-rouge">log_&lt;date&gt;_&lt;time&gt;.txt</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="the-output-folder">The output folder</h2>
+<p>This is the output folder of a label-free analysis of two experiments, <em>IDHmut_1</em> and <em>IDHwt_4</em>, with the folders that other workflows add:</p>
+
+<div class="file-tree" role="group" aria-label="Output folder of a label-free analysis">
+<ul>
+<li class="ft-folder"><details open=""><summary><span class="ft-name">my-results</span><span class="ft-desc">The output folder chosen on the Run tab</span></summary>
+<ul>
+<li><a class="ft-file" href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#summary-logs-and-settings"><span class="ft-name">fragpipe-report.pdf</span><span class="ft-desc">Summary of the run: identifications, settings, and quality metrics</span></a></li>
+<li><a class="ft-file" href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#summary-logs-and-settings"><span class="ft-name">log_2026-12-04_12-14-17.txt</span><span class="ft-desc">Log of the run</span></a></li>
+<li class="ft-group"><a class="ft-group-label" href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#label-free-quantification-reports">Reports that combine all the experiments (label-free quantification)</a>
+<ul>
+<li><a class="ft-file" href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#combined_proteintsv"><span class="ft-name">combined_protein.tsv</span><span class="ft-desc">Proteins: the report to start with</span></a></li>
+<li><a class="ft-file" href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#combined_peptidetsv"><span class="ft-name">combined_peptide.tsv</span><span class="ft-desc">Peptide sequences</span></a></li>
+<li><a class="ft-file" href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#combined_modified_peptidetsv"><span class="ft-name">combined_modified_peptide.tsv</span><span class="ft-desc">Peptides with a given set of modifications</span></a></li>
+<li><a class="ft-file" href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#combined_iontsv"><span class="ft-name">combined_ion.tsv</span><span class="ft-desc">Peptide ions</span></a></li>
+<li><a class="ft-file" href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#combined_sitetsv"><span class="ft-name">combined_site.tsv</span><span class="ft-desc">Modified sites</span></a></li>
+<li><a class="ft-file" href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#msstatscsv"><span class="ft-name">msstats.csv</span><span class="ft-desc">Input for MSstats</span></a></li>
+</ul></li>
+<li><a class="ft-file" href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#summary-logs-and-settings"><span class="ft-name">experiment_annotation.tsv</span><span class="ft-desc">Sample annotation for FragPipe-Analyst</span></a></li>
+<li><a class="ft-file" href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#summary-logs-and-settings"><span class="ft-name">fragpipe.workflow</span><span class="ft-desc">Settings of the run</span></a></li>
+<li><a class="ft-file" href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#summary-logs-and-settings"><span class="ft-name">fragpipe-files.fp-manifest</span><span class="ft-desc">Input files of the run</span></a></li>
+<li class="ft-folder"><details open=""><summary><span class="ft-name">IDHmut_1</span><span class="ft-desc">Reports of this experiment</span></summary>
+<ul>
+<li><a class="ft-file" href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#psmtsv"><span class="ft-name">psm.tsv</span><span class="ft-desc">Peptide-spectrum matches: each spectrum and its peptide</span></a></li>
+<li><a class="ft-file" href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#iontsv"><span class="ft-name">ion.tsv</span><span class="ft-desc">Peptide ions: sequence, modifications, and charge</span></a></li>
+<li><a class="ft-file" href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#peptidetsv"><span class="ft-name">peptide.tsv</span><span class="ft-desc">Peptide sequences</span></a></li>
+<li><a class="ft-file" href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#proteintsv"><span class="ft-name">protein.tsv</span><span class="ft-desc">Proteins and protein groups</span></a></li>
+</ul>
+</details></li>
+<li class="ft-folder"><details><summary><span class="ft-name">IDHwt_4</span><span class="ft-desc">Reports of this experiment</span></summary>
+<ul>
+<li><a class="ft-file" href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#psmtsv"><span class="ft-name">psm.tsv</span><span class="ft-desc">Peptide-spectrum matches: each spectrum and its peptide</span></a></li>
+<li><a class="ft-file" href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#iontsv"><span class="ft-name">ion.tsv</span><span class="ft-desc">Peptide ions: sequence, modifications, and charge</span></a></li>
+<li><a class="ft-file" href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#peptidetsv"><span class="ft-name">peptide.tsv</span><span class="ft-desc">Peptide sequences</span></a></li>
+<li><a class="ft-file" href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#proteintsv"><span class="ft-name">protein.tsv</span><span class="ft-desc">Proteins and protein groups</span></a></li>
+</ul>
+</details></li>
+<li class="ft-folder ft-other"><details><summary><span class="ft-name">dia-quant-output</span><span class="ft-tag">DIA</span><span class="ft-desc">FragDIA reports</span></summary>
+<ul>
+<li><a class="ft-file" href="https://fragpipe.nesvilab.org/docs/tutorial_fragdia.html#output-files"><span class="ft-name">combined_protein.tsv</span><span class="ft-desc">Proteins, with the combined gene, peptide, and precursor reports next to it</span></a></li>
+</ul>
+</details></li>
+<li class="ft-folder ft-other"><details><summary><span class="ft-name">tmt-report</span><span class="ft-tag">TMT and iTRAQ</span><span class="ft-desc">TMT-Integrator reports</span></summary>
+<ul>
+<li><a class="ft-file" href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#isobaric-labeling-tmt-and-itraq-reports"><span class="ft-name">&lt;type&gt;_&lt;level&gt;_&lt;normalization&gt;.tsv</span><span class="ft-desc">For example abundance_gene_MD.tsv</span></a></li>
+</ul>
+</details></li>
+<li class="ft-folder ft-other"><details><summary><span class="ft-name">ptm-shepherd-output</span><span class="ft-tag">Open and mass-offset searches</span><span class="ft-desc">PTM-Shepherd reports</span></summary>
+<ul>
+<li><a class="ft-file" href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#globalprofiletsv"><span class="ft-name">global.profile.tsv</span><span class="ft-desc">Mass shifts found in the search</span></a></li>
+<li><a class="ft-file" href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#globaldiagminetsv"><span class="ft-name">global.diagmine.tsv</span><span class="ft-desc">Diagnostic features of the mass shifts</span></a></li>
+<li><a class="ft-file" href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#globalmodsummarytsv"><span class="ft-name">global.modsummary.tsv</span><span class="ft-desc">PSMs of each modification</span></a></li>
+</ul>
+</details></li>
+<li class="ft-folder ft-other"><details><summary><span class="ft-name">FragNovo</span><span class="ft-tag">De novo sequencing</span><span class="ft-desc">FragNovo results</span></summary>
+<ul>
+<li><a class="ft-file" href="https://fragpipe.nesvilab.org/docs/tutorial_denovo.html#the-fragnovo-folder"><span class="ft-name">&lt;run&gt;.denovo.tsv</span><span class="ft-desc">Candidate peptides of each spectrum</span></a></li>
+<li><a class="ft-file" href="https://fragpipe.nesvilab.org/docs/tutorial_denovo.html#searching-the-new-peptides"><span class="ft-name">&lt;database&gt;_fragnovo.fasta</span><span class="ft-desc">The database plus the new peptides</span></a></li>
+</ul>
+</details></li>
+<li class="ft-folder ft-other"><details><summary><span class="ft-name">skyline_files</span><span class="ft-tag">Skyline</span><span class="ft-desc">Skyline document</span></summary>
+<ul>
+<li><a class="ft-file" href="https://fragpipe.nesvilab.org/docs/tutorial_skyline.html"><span class="ft-name">fragpipe.sky</span><span class="ft-desc">Open it in Skyline</span></a></li>
+</ul>
+</details></li>
+<li class="ft-more"><a class="ft-file" href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#intermediate-files"><span class="ft-name">…</span><span class="ft-desc">Configuration and intermediate files</span></a></li>
+</ul>
+</details></li>
+</ul>
+<p class="ft-legend">Click a file to read about its contents. Folders marked with a tag are written only by those workflows.</p>
+</div>
+
+<ul>
+  <li>Each experiment set on the Workflow tab has a folder of its own, with its psm.tsv, ion.tsv, peptide.tsv, and protein.tsv reports. If neither experiments nor bioreplicates were set, these reports are written directly to the output folder, and label-free and MS1 labeling analyses write no combined reports.</li>
+  <li>DIA workflows write the FragDIA reports to the <code class="language-plaintext highlighter-rouge">dia-quant-output</code> folder (see <a href="https://fragpipe.nesvilab.org/docs/tutorial_fragdia.html#output-files">FragDIA</a>), isobaric labeling workflows write the TMT-Integrator reports to the <code class="language-plaintext highlighter-rouge">tmt-report</code> folder, PTM-Shepherd writes its reports to the <code class="language-plaintext highlighter-rouge">ptm-shepherd-output</code> folder, de novo sequencing writes its results to the <code class="language-plaintext highlighter-rouge">FragNovo</code> folder, and the Skyline step writes <code class="language-plaintext highlighter-rouge">skyline_files/fragpipe.sky</code>.</li>
+</ul>
+
+<h2 id="reports-of-each-experiment">Reports of each experiment</h2>
+<p>The four reports of each experiment are filtered to the FDR set on the <strong>Validation</strong> tab (1% by default). They are written by Philosopher, and IonQuant adds the quantification.</p>
+
+<h3 id="psmtsv">psm.tsv</h3>
+<p>Each row of <code class="language-plaintext highlighter-rouge">psm.tsv</code> is a peptide-spectrum match (PSM): an MS/MS spectrum and the peptide identified from it.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Column</th>
+      <th>Contents</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Spectrum</td>
+      <td>Identifier of the spectrum: the name of the spectral file, the scan number (twice), and the charge, separated by periods</td>
+    </tr>
+    <tr>
+      <td>Spectrum File</td>
+      <td>The pepXML file the PSM was read from</td>
+    </tr>
+    <tr>
+      <td>Peptide</td>
+      <td>Sequence of the peptide, without modifications</td>
+    </tr>
+    <tr>
+      <td>Modified Peptide</td>
+      <td>Sequence of the peptide with its variable modifications. Each modified residue is followed by the mass of the residue plus the modification, rounded to an integer, in brackets: <code class="language-plaintext highlighter-rouge">M[147]</code> for an oxidized methionine. Empty if the peptide has no variable modifications</td>
+    </tr>
+    <tr>
+      <td>Extended Peptide</td>
+      <td>The peptide with up to 8 residues before and after it in the protein, separated by periods: <code class="language-plaintext highlighter-rouge">GEVIKESK.QEHKDVM.-</code> (<code class="language-plaintext highlighter-rouge">-</code> marks the end of the protein)</td>
+    </tr>
+    <tr>
+      <td>Prev AA, Next AA</td>
+      <td>Residues before and after the peptide in the protein (<code class="language-plaintext highlighter-rouge">-</code> at the end of the protein)</td>
+    </tr>
+    <tr>
+      <td>Peptide Length</td>
+      <td>Number of residues of the peptide</td>
+    </tr>
+    <tr>
+      <td>Charge</td>
+      <td>Charge of the precursor ion</td>
+    </tr>
+    <tr>
+      <td>Retention</td>
+      <td>Retention time of the MS/MS spectrum, in seconds</td>
+    </tr>
+    <tr>
+      <td>Observed Mass, Observed M/Z</td>
+      <td>Mass (Da) and m/z of the precursor ion</td>
+    </tr>
+    <tr>
+      <td>Calibrated Observed Mass, Calibrated Observed M/Z</td>
+      <td>The same, after mass calibration by MSFragger</td>
+    </tr>
+    <tr>
+      <td>Calculated Peptide Mass, Calculated M/Z</td>
+      <td>Theoretical mass and m/z of the peptide with its modifications</td>
+    </tr>
+    <tr>
+      <td>Delta Mass</td>
+      <td>Calibrated observed mass minus calculated mass (Da). In open and mass-offset searches, it is the mass of the unknown modification</td>
+    </tr>
+    <tr>
+      <td>SpectralSim</td>
+      <td>Similarity of the spectrum to the spectrum predicted by MSBooster for the peptide, from 0 to 1 (higher is better). Only if MSBooster was run</td>
+    </tr>
+    <tr>
+      <td>RTScore</td>
+      <td>Difference between the observed retention time and the retention time predicted by MSBooster (lower is better). Only if MSBooster was run</td>
+    </tr>
+    <tr>
+      <td>Expectation</td>
+      <td>Expectation value (E-value) of the match from MSFragger (lower is better)</td>
+    </tr>
+    <tr>
+      <td>Hyperscore</td>
+      <td>Score of the match from MSFragger (higher is better)</td>
+    </tr>
+    <tr>
+      <td>Nextscore</td>
+      <td>Hyperscore of the second-best match of the spectrum</td>
+    </tr>
+    <tr>
+      <td>BCS</td>
+      <td>Backbone cleavage score: the number of peptide bonds broken by at least one of the matched fragment ions</td>
+    </tr>
+    <tr>
+      <td>fI_nterm</td>
+      <td>Share of the matched fragment ion intensity that comes from N-terminal fragment ions</td>
+    </tr>
+    <tr>
+      <td>Probability</td>
+      <td>Probability that the PSM is correct, from PSM validation (Percolator or PeptideProphet)</td>
+    </tr>
+    <tr>
+      <td>Qvalue</td>
+      <td>q-value of the PSM</td>
+    </tr>
+    <tr>
+      <td>Number of Enzymatic Termini</td>
+      <td>2 for a fully enzymatic peptide, 1 for a semi-enzymatic peptide, 0 for a non-enzymatic peptide</td>
+    </tr>
+    <tr>
+      <td>Number of Missed Cleavages</td>
+      <td>Number of enzymatic cleavage sites within the peptide</td>
+    </tr>
+    <tr>
+      <td>Protein Start, Protein End</td>
+      <td>Positions of the first and last residues of the peptide in the protein</td>
+    </tr>
+    <tr>
+      <td>Intensity</td>
+      <td>MS1 intensity of the precursor, from IonQuant</td>
+    </tr>
+    <tr>
+      <td>Assigned Modifications</td>
+      <td>Modifications of the peptide (fixed and variable), with their positions and masses: <code class="language-plaintext highlighter-rouge">7M(15.9949)</code>, <code class="language-plaintext highlighter-rouge">N-term(42.0106)</code>. A site with both a fixed and a variable modification is listed once, with the sum of their masses: <code class="language-plaintext highlighter-rouge">K(343.2059)</code> for a GlyGly (114.0429) on a TMT-labeled lysine (229.1629)</td>
+    </tr>
+    <tr>
+      <td>Observed Modifications</td>
+      <td>In open and mass-offset searches, the <a href="https://www.unimod.org/modifications_list.php">Unimod</a> modifications that match the delta mass. In glycoproteomics workflows, the assigned glycan composition</td>
+    </tr>
+    <tr>
+      <td>Purity</td>
+      <td>In isobaric labeling workflows, the share of the ion intensity in the isolation window that comes from the precursor (from 0 to 1)</td>
+    </tr>
+    <tr>
+      <td>Is Decoy</td>
+      <td>Whether the matched protein is a decoy</td>
+    </tr>
+    <tr>
+      <td>Is Contaminant</td>
+      <td>Whether the matched protein is a common contaminant</td>
+    </tr>
+    <tr>
+      <td>Is In-Source Fragmented Peptide, Parent Peptide</td>
+      <td>Whether the precursor is a fragment, formed in the ion source, of a longer peptide that elutes at the same time, and that longer peptide. Only if such PSMs were found</td>
+    </tr>
+    <tr>
+      <td>Is Unique</td>
+      <td>Whether the peptide maps to a single protein</td>
+    </tr>
+    <tr>
+      <td>Protein</td>
+      <td>Header of the protein of the peptide. If the peptide maps to several proteins, this is the protein the peptide was assigned to by protein inference (its razor protein), and the others are listed under <em>Mapped Proteins</em></td>
+    </tr>
+    <tr>
+      <td>Protein ID, Entry Name, Gene, Protein Description</td>
+      <td>Accession number, entry name, gene name, and name of the protein, taken from the FASTA header</td>
+    </tr>
+    <tr>
+      <td>Protein Evidence Class</td>
+      <td>Lowest protein evidence level (the <code class="language-plaintext highlighter-rouge">PE=</code> number of the FASTA headers) of the proteins the peptide maps to, or NA if none has one</td>
+    </tr>
+    <tr>
+      <td>Mapped Genes, Mapped Proteins</td>
+      <td>Other genes and proteins the peptide maps to (including through I/L substitutions)</td>
+    </tr>
+    <tr>
+      <td>Parent Scan Number</td>
+      <td>Scan number of the MS1 spectrum the precursor was selected from</td>
+    </tr>
+    <tr>
+      <td>Apex Retention Time, Apex Scan Number</td>
+      <td>Retention time (seconds) and MS1 scan of the apex of the precursor’s MS1 peak, from IonQuant</td>
+    </tr>
+    <tr>
+      <td>Retention Time Start, Retention Time End, Retention Time FWHM</td>
+      <td>Start, end, and full width at half maximum of the precursor’s MS1 peak (seconds)</td>
+    </tr>
+    <tr>
+      <td>Traced Scans</td>
+      <td>Number of MS1 scans in which the precursor’s peak was traced</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Some workflows and data add columns:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Columns</th>
+      <th>Added by</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Ion Mobility, and ion mobility columns of the MS1 peak (1/K<sub>0</sub>)</td>
+      <td>timsTOF data</td>
+    </tr>
+    <tr>
+      <td>Compensation Voltage</td>
+      <td>FAIMS data</td>
+    </tr>
+    <tr>
+      <td>IMScore</td>
+      <td>MSBooster’s ion mobility prediction (timsTOF data)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">&lt;residues&gt;:&lt;mass&gt;</code> and <code class="language-plaintext highlighter-rouge">&lt;residues&gt;:&lt;mass&gt; Best Localization</code>, for example <code class="language-plaintext highlighter-rouge">STY:79.9663</code></td>
+      <td>PTM site localization with PTMProphet-rs. The first column lists each possible site of the modification with its localization probability in parentheses: in <code class="language-plaintext highlighter-rouge">GS(0.101)DRT(0.899)PER</code>, the phosphorylation is more likely on T5 than on S2. The probabilities of a peptide add up to its number of modifications. The second column is the highest localization probability in the peptide</td>
+    </tr>
+    <tr>
+      <td>MSFragger Localization, and the scores of the localization of the delta mass</td>
+      <td>Open and mass-offset searches with localization of the delta mass. In <em>MSFragger Localization</em>, the residues the delta mass was localized to are in lowercase</td>
+    </tr>
+    <tr>
+      <td>Assigned Mass Shift</td>
+      <td>Open and mass-offset searches with <strong>Prepare PSM tables for IonQuant</strong> checked: the delta mass that PTM-Shepherd moved to <em>Assigned Modifications</em>, so that IonQuant quantifies the peptide at its modified mass. It is placed on the residue MSFragger localized it to, or on the N-terminus if it was not localized</td>
+    </tr>
+    <tr>
+      <td>Glycan Score, Glycan q-value, and other glycan columns</td>
+      <td>Glycan assignment. See the <a href="https://fragpipe.nesvilab.org/docs/tutorial_glyco.html">glycoproteomics tutorial</a></td>
+    </tr>
+    <tr>
+      <td>Class</td>
+      <td><a href="https://fragpipe.nesvilab.org/docs/tutorial_group_fdr.html#results">Group FDR</a>: the group of the PSM, such as <code class="language-plaintext highlighter-rouge">Mods=rare</code> or <code class="language-plaintext highlighter-rouge">PE=1</code></td>
+    </tr>
+    <tr>
+      <td>FragNovo Peptide, FragNovo Score, FragNovo BCS, FragNovo AA Scores, DB vs FragNovo</td>
+      <td><a href="https://fragpipe.nesvilab.org/docs/tutorial_denovo.html#fragnovo-columns-in-psmtsv">De novo sequencing with FragNovo</a>, which can also add rows for spectra without a PSM</td>
+    </tr>
+    <tr>
+      <td>Intensity <code class="language-plaintext highlighter-rouge">&lt;sample&gt;</code>, Resolution <code class="language-plaintext highlighter-rouge">&lt;sample&gt;</code>, SNR <code class="language-plaintext highlighter-rouge">&lt;sample&gt;</code></td>
+      <td>Isobaric labeling: the intensity of the reporter ion of each sample, named as in the annotation file, and (from Thermo .raw files) the resolution and signal-to-noise ratio of the reporter ion peak</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="iontsv">ion.tsv</h3>
+<p>Each row of <code class="language-plaintext highlighter-rouge">ion.tsv</code> is a peptide ion: a peptide sequence with a given set of modifications and a given charge. All the PSMs of an ion are combined in one row.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Column</th>
+      <th>Contents</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Peptide Sequence</td>
+      <td>Sequence of the peptide, without modifications</td>
+    </tr>
+    <tr>
+      <td>Modified Sequence</td>
+      <td>Sequence of the peptide with its modifications, each followed by its mass in brackets: <code class="language-plaintext highlighter-rouge">AAADLMAYC[57.0215]EAHAK</code></td>
+    </tr>
+    <tr>
+      <td>Prev AA, Next AA</td>
+      <td>Residues before and after the peptide in the protein</td>
+    </tr>
+    <tr>
+      <td>Start, End</td>
+      <td>Positions of the first and last residues of the peptide in the protein</td>
+    </tr>
+    <tr>
+      <td>Peptide Length</td>
+      <td>Number of residues of the peptide</td>
+    </tr>
+    <tr>
+      <td>M/Z</td>
+      <td>Theoretical m/z of the ion</td>
+    </tr>
+    <tr>
+      <td>Charge</td>
+      <td>Charge of the ion</td>
+    </tr>
+    <tr>
+      <td>Observed Mass</td>
+      <td>Mass of the ion (Da)</td>
+    </tr>
+    <tr>
+      <td>Compensation Voltage</td>
+      <td>FAIMS compensation voltage (0 for data without FAIMS). Each compensation voltage of an ion has its own row</td>
+    </tr>
+    <tr>
+      <td>Probability</td>
+      <td>Highest probability of the PSMs of the ion</td>
+    </tr>
+    <tr>
+      <td>Expectation</td>
+      <td>Lowest expectation value of the PSMs of the ion</td>
+    </tr>
+    <tr>
+      <td>Spectral Count</td>
+      <td>Number of PSMs of the ion</td>
+    </tr>
+    <tr>
+      <td>Apex Retention Time, Apex Scan Number, Retention Time Start, Retention Time End, Retention Time FWHM, Traced Scans</td>
+      <td>MS1 peak of the ion, as in psm.tsv</td>
+    </tr>
+    <tr>
+      <td>Intensity</td>
+      <td>MS1 intensity of the ion, from IonQuant</td>
+    </tr>
+    <tr>
+      <td>Match Type</td>
+      <td>How the ion was found in this experiment: <strong>MS/MS</strong> (identified from an MS/MS spectrum), <strong>MBC</strong> (match-between-charges: the same peptide was identified with another charge in the same run), or <strong>MBR</strong> (match-between-runs: transferred from another run). MBC and MBR ions have no probability, and a spectral count of 0</td>
+    </tr>
+    <tr>
+      <td>Assigned Modifications, Observed Modifications</td>
+      <td>As in psm.tsv</td>
+    </tr>
+    <tr>
+      <td>Protein, Protein ID, Entry Name, Gene, Protein Description, Mapped Genes, Mapped Proteins</td>
+      <td>As in psm.tsv</td>
+    </tr>
+    <tr>
+      <td>Localization</td>
+      <td>Localization of each modification of the ion, as the modification followed by the peptide with the localization probability of each possible site: <code class="language-plaintext highlighter-rouge">M:15.9949@AAADLM(1)AYCEAHAK;</code>. From PTMProphet-rs if it was run, otherwise each modification of a residue has a probability of 1</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="peptidetsv">peptide.tsv</h3>
+<p>Each row of <code class="language-plaintext highlighter-rouge">peptide.tsv</code> is a peptide sequence. All the ions of a peptide, with any modifications and charges, are combined in one row.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Column</th>
+      <th>Contents</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Peptide</td>
+      <td>Sequence of the peptide, without modifications</td>
+    </tr>
+    <tr>
+      <td>Prev AA, Next AA, Start, End, Peptide Length</td>
+      <td>As in ion.tsv</td>
+    </tr>
+    <tr>
+      <td>Charges</td>
+      <td>Charges of the ions of the peptide</td>
+    </tr>
+    <tr>
+      <td>Probability</td>
+      <td>Highest probability of the PSMs of the peptide</td>
+    </tr>
+    <tr>
+      <td>Spectral Count</td>
+      <td>Number of PSMs of the peptide</td>
+    </tr>
+    <tr>
+      <td>Intensity</td>
+      <td>Sum of the intensities of the three most intense ions of the peptide</td>
+    </tr>
+    <tr>
+      <td>Match Type</td>
+      <td><strong>MS/MS</strong> or <strong>MBR</strong>, as in ion.tsv</td>
+    </tr>
+    <tr>
+      <td>Assigned Modifications, Observed Modifications</td>
+      <td>Modifications of all the ions of the peptide</td>
+    </tr>
+    <tr>
+      <td>Protein, Protein ID, Entry Name, Gene, Protein Description, Mapped Genes, Mapped Proteins</td>
+      <td>As in psm.tsv</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The tables above are ion.tsv and peptide.tsv as IonQuant writes them. In analyses without IonQuant, such as DIA workflows, both files are as Philosopher writes them: they have <em>Qvalue</em>, <em>Class</em>, <em>Is Decoy</em>, and <em>Is Contaminant</em> columns, and no <em>Match Type</em>, <em>Localization</em>, or MS1 peak columns.</p>
+
+<h3 id="proteintsv">protein.tsv</h3>
+<p>Each row of <code class="language-plaintext highlighter-rouge">protein.tsv</code> is a protein (or a group of proteins that cannot be told apart).</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Column</th>
+      <th>Contents</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Protein</td>
+      <td>Header of the protein</td>
+    </tr>
+    <tr>
+      <td>Protein ID, Entry Name, Gene</td>
+      <td>Accession number, entry name, and gene name of the protein</td>
+    </tr>
+    <tr>
+      <td>Length</td>
+      <td>Number of residues of the protein</td>
+    </tr>
+    <tr>
+      <td>Is Decoy, Is Contaminant</td>
+      <td>Whether the protein is a decoy, and whether it is a common contaminant</td>
+    </tr>
+    <tr>
+      <td>Organism</td>
+      <td>Species of the protein</td>
+    </tr>
+    <tr>
+      <td>Protein Description</td>
+      <td>Name of the protein</td>
+    </tr>
+    <tr>
+      <td>Protein Existence</td>
+      <td><a href="https://www.uniprot.org/help/protein_existence">Evidence</a> for the existence of the protein, from the FASTA header</td>
+    </tr>
+    <tr>
+      <td>Coverage</td>
+      <td>Percentage of the protein sequence covered by the identified peptides</td>
+    </tr>
+    <tr>
+      <td>Protein Probability</td>
+      <td>Probability of the protein, from ProteinProphet</td>
+    </tr>
+    <tr>
+      <td>Top Peptide Probability</td>
+      <td>Highest probability of the peptides of the protein</td>
+    </tr>
+    <tr>
+      <td>Protein Qvalue</td>
+      <td>q-value of the protein</td>
+    </tr>
+    <tr>
+      <td>Total Peptides</td>
+      <td>Number of peptides (sequences) that map to the protein, including peptides that protein inference assigned to another protein</td>
+    </tr>
+    <tr>
+      <td>Unique Peptides</td>
+      <td>Number of peptides that map only to this protein</td>
+    </tr>
+    <tr>
+      <td>Razor Peptides</td>
+      <td>Number of peptides that support the protein: the unique peptides, and the shared peptides that protein inference assigned to this protein</td>
+    </tr>
+    <tr>
+      <td>Total Spectral Count, Unique Spectral Count, Razor Spectral Count</td>
+      <td>Number of PSMs of the total, unique, and razor peptides</td>
+    </tr>
+    <tr>
+      <td>Total Intensity, Unique Intensity, Razor Intensity</td>
+      <td>Intensity of the protein, from the total, unique, and razor peptides</td>
+    </tr>
+    <tr>
+      <td>Razor Assigned Modifications, Razor Observed Modifications</td>
+      <td>Modifications of the razor peptides</td>
+    </tr>
+    <tr>
+      <td>Indistinguishable Proteins</td>
+      <td>Other proteins that are supported by the same peptides, and cannot be told apart from the protein</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="label-free-quantification-reports">Label-free quantification reports</h2>
+<p>IonQuant combines the experiments of a label-free analysis in the reports below, which are written to the output folder. Each report has a set of columns for each experiment, named after the experiment: for an experiment named <em>IDHmut_1</em>, the columns <em>IDHmut_1 Spectral Count</em>, <em>IDHmut_1 Intensity</em>, and so on. The intensities are normalized between the runs, unless <em>Normalize intensity across runs</em> is unchecked on the Quant tab.</p>
+
+<h3 id="combined_iontsv">combined_ion.tsv</h3>
+<p>Each row is a peptide ion (a peptide sequence with a given set of modifications and a given charge).</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Column</th>
+      <th>Contents</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Peptide Sequence, Modified Sequence, Prev AA, Next AA, Start, End, Peptide Length, M/Z, Charge, Compensation Voltage</td>
+      <td>As in <a href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#iontsv">ion.tsv</a></td>
+    </tr>
+    <tr>
+      <td>Assigned Modifications</td>
+      <td>Modifications of the ion</td>
+    </tr>
+    <tr>
+      <td>Protein, Protein ID, Entry Name, Gene, Protein Description, Mapped Genes, Mapped Proteins</td>
+      <td>As in psm.tsv</td>
+    </tr>
+    <tr>
+      <td>[experiment] Spectral Count</td>
+      <td>Number of PSMs of the ion in the experiment</td>
+    </tr>
+    <tr>
+      <td>[experiment] Apex Retention Time, Apex Scan Number, Retention Time Start, Retention Time End, Retention Time FWHM, Traced Scans</td>
+      <td>MS1 peak of the ion in the experiment</td>
+    </tr>
+    <tr>
+      <td>[experiment] Intensity</td>
+      <td>Intensity of the ion in the experiment</td>
+    </tr>
+    <tr>
+      <td>[experiment] Match Type</td>
+      <td><strong>MS/MS</strong>, <strong>MBC</strong>, or <strong>MBR</strong> as in ion.tsv, or <strong>unmatched</strong> if the ion was not found in the experiment</td>
+    </tr>
+    <tr>
+      <td>[experiment] Localization</td>
+      <td>Localization of the modifications of the ion in the experiment, as in ion.tsv</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="combined_modified_peptidetsv">combined_modified_peptide.tsv</h3>
+<p>Each row is a peptide with a given set of modifications. The ions of the peptide with different charges are combined.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Column</th>
+      <th>Contents</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Peptide Sequence, Modified Sequence, Prev AA, Next AA, Start, End, Peptide Length</td>
+      <td>As in ion.tsv</td>
+    </tr>
+    <tr>
+      <td>Charges</td>
+      <td>Charges of the ions of the modified peptide</td>
+    </tr>
+    <tr>
+      <td>Assigned Modifications</td>
+      <td>Modifications of the peptide</td>
+    </tr>
+    <tr>
+      <td>Protein, Protein ID, Entry Name, Gene, Protein Description, Mapped Genes, Mapped Proteins</td>
+      <td>As in psm.tsv</td>
+    </tr>
+    <tr>
+      <td>[experiment] Spectral Count</td>
+      <td>Number of PSMs of the modified peptide in the experiment</td>
+    </tr>
+    <tr>
+      <td>[experiment] Intensity</td>
+      <td>Intensity of the modified peptide in the experiment</td>
+    </tr>
+    <tr>
+      <td>[experiment] MaxLFQ Intensity</td>
+      <td>Intensity of the modified peptide from the MaxLFQ algorithm. Only if <em>Add MaxLFQ</em> is checked on the Quant tab</td>
+    </tr>
+    <tr>
+      <td>[experiment] Match Type</td>
+      <td><strong>MS/MS</strong>, <strong>MBR</strong>, or <strong>unmatched</strong></td>
+    </tr>
+    <tr>
+      <td>[experiment] Localization</td>
+      <td>Best localization of the modifications among the ions of the peptide in the experiment</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="combined_peptidetsv">combined_peptide.tsv</h3>
+<p>Each row is a peptide sequence. All the forms of the peptide, with any modifications and charges, are combined.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Column</th>
+      <th>Contents</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Peptide Sequence, Prev AA, Next AA, Start, End, Peptide Length</td>
+      <td>As in ion.tsv</td>
+    </tr>
+    <tr>
+      <td>Charges</td>
+      <td>Charges of the ions of the peptide</td>
+    </tr>
+    <tr>
+      <td>Protein, Protein ID, Entry Name, Gene, Protein Description, Mapped Genes, Mapped Proteins</td>
+      <td>As in psm.tsv</td>
+    </tr>
+    <tr>
+      <td>[experiment] Spectral Count</td>
+      <td>Number of PSMs of the peptide in the experiment</td>
+    </tr>
+    <tr>
+      <td>[experiment] Intensity</td>
+      <td>Intensity of the peptide in the experiment</td>
+    </tr>
+    <tr>
+      <td>[experiment] MaxLFQ Intensity</td>
+      <td>Intensity of the peptide from the MaxLFQ algorithm. Only if <em>Add MaxLFQ</em> is checked</td>
+    </tr>
+    <tr>
+      <td>[experiment] Match Type</td>
+      <td><strong>MS/MS</strong>, <strong>MBR</strong>, or <strong>unmatched</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="combined_proteintsv">combined_protein.tsv</h3>
+<p>Each row is a protein (or a group of proteins that cannot be told apart). For most analyses, this is the report to start with: open it in <a href="http://fragpipe-analyst.nesvilab.org/">FragPipe-Analyst</a>, together with experiment_annotation.tsv, for a statistical comparison of the samples.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Column</th>
+      <th>Contents</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Protein, Protein ID, Entry Name, Gene</td>
+      <td>As in protein.tsv</td>
+    </tr>
+    <tr>
+      <td>Protein Length</td>
+      <td>Number of residues of the protein</td>
+    </tr>
+    <tr>
+      <td>Organism, Protein Existence</td>
+      <td>As in protein.tsv</td>
+    </tr>
+    <tr>
+      <td>Description</td>
+      <td>Name of the protein</td>
+    </tr>
+    <tr>
+      <td>Protein Probability</td>
+      <td>Probability of the protein, from ProteinProphet, with the evidence of all the experiments combined</td>
+    </tr>
+    <tr>
+      <td>Top Peptide Probability</td>
+      <td>Highest probability of the peptides of the protein</td>
+    </tr>
+    <tr>
+      <td>Combined Total Peptides</td>
+      <td>Number of peptides (sequences) that map to the protein, in all experiments</td>
+    </tr>
+    <tr>
+      <td>Combined Spectral Count, Combined Unique Spectral Count, Combined Total Spectral Count</td>
+      <td>Number of PSMs of the razor, unique, and total peptides of the protein, in all experiments (see <a href="https://fragpipe.nesvilab.org/docs/tutorial_fragpipe_outputs.html#proteintsv">protein.tsv</a> for razor, unique, and total peptides)</td>
+    </tr>
+    <tr>
+      <td>[experiment] Spectral Count, [experiment] Unique Spectral Count, [experiment] Total Spectral Count</td>
+      <td>The same, in the experiment</td>
+    </tr>
+    <tr>
+      <td>[experiment] Intensity</td>
+      <td>Intensity of the protein in the experiment, from the intensities of its ions. Which peptides are used is set by <em>Peptide-protein uniqueness</em> on the Quant tab (unique and razor peptides by default)</td>
+    </tr>
+    <tr>
+      <td>[experiment] MaxLFQ Intensity</td>
+      <td>Intensity of the protein from the MaxLFQ algorithm, from the same ions. Only if <em>Add MaxLFQ</em> is checked</td>
+    </tr>
+    <tr>
+      <td>Indistinguishable Proteins</td>
+      <td>Other proteins that are supported by the same peptides</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="combined_sitetsv">combined_site.tsv</h3>
+<p>Each row is a modified site: a residue of a protein that carries a given modification. The report covers the modifications localized by PTMProphet-rs if it was run, otherwise all the modifications of residues. Sites with a localization probability below the <em>Min site probability</em> of the Quant tab are left out.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Column</th>
+      <th>Contents</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Index</td>
+      <td>The protein accession number, the residue, and its position in the protein: <code class="language-plaintext highlighter-rouge">A0A0C4DH31_C115</code> (<code class="language-plaintext highlighter-rouge">_n</code> and <code class="language-plaintext highlighter-rouge">_c</code> mark protein termini). Sites with different modifications can have the same index</td>
+    </tr>
+    <tr>
+      <td>Modification</td>
+      <td>The modification of the site, as residues and mass: <code class="language-plaintext highlighter-rouge">C:57.0215</code></td>
+    </tr>
+    <tr>
+      <td>Gene, Protein, Protein ID</td>
+      <td>As in psm.tsv</td>
+    </tr>
+    <tr>
+      <td>Peptide</td>
+      <td>The peptides that carry the site, separated by semicolons, with the site in lowercase: <code class="language-plaintext highlighter-rouge">SDDTAVYYcAR</code></td>
+    </tr>
+    <tr>
+      <td>Best Localization Probability</td>
+      <td>Highest localization probability of the site in any experiment</td>
+    </tr>
+    <tr>
+      <td>[experiment] Localization Probability</td>
+      <td>Highest localization probability of the site in the experiment (0 if it was not found there)</td>
+    </tr>
+    <tr>
+      <td>[experiment] Intensity</td>
+      <td>Intensity of the site in the experiment</td>
+    </tr>
+    <tr>
+      <td>[experiment] MaxLFQ Intensity</td>
+      <td>Intensity of the site from the MaxLFQ algorithm. Only if <em>Add MaxLFQ</em> is checked</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="msstatscsv">msstats.csv</h3>
+<p><code class="language-plaintext highlighter-rouge">msstats.csv</code> is the input file for statistical analysis with <a href="https://msstats.org/">MSstats</a> (see the <a href="https://fragpipe.nesvilab.org/docs/tutorial_msstats.html">MSstats tutorial</a>). Each row is the intensity of a peptide ion in a run.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Column</th>
+      <th>Contents</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ProteinName</td>
+      <td>Header of the protein of the peptide</td>
+    </tr>
+    <tr>
+      <td>PeptideSequence</td>
+      <td>Sequence of the peptide with its modifications</td>
+    </tr>
+    <tr>
+      <td>Protein.Start, Protein.End</td>
+      <td>Positions of the peptide in the protein</td>
+    </tr>
+    <tr>
+      <td>PrecursorCharge</td>
+      <td>Charge of the ion</td>
+    </tr>
+    <tr>
+      <td>FragmentIon, ProductCharge</td>
+      <td>NA (precursor-level data)</td>
+    </tr>
+    <tr>
+      <td>IsotopeLabelType</td>
+      <td>L</td>
+    </tr>
+    <tr>
+      <td>Condition, BioReplicate</td>
+      <td>Condition and replicate of the run, from the name of its experiment, if it has the form <code class="language-plaintext highlighter-rouge">&lt;condition&gt;_&lt;replicate&gt;</code> (for example, <em>IDHwt_4</em>)</td>
+    </tr>
+    <tr>
+      <td>Run</td>
+      <td>Name of the run (spectral file)</td>
+    </tr>
+    <tr>
+      <td>Intensity</td>
+      <td>Intensity of the ion in the run (NA if it was not found)</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>When the peptides carry modifications, IonQuant also writes <code class="language-plaintext highlighter-rouge">msstats_ptm.csv</code>, the input for <a href="https://www.bioconductor.org/packages/release/bioc/html/MSstatsPTM.html">MSstatsPTM</a>, which adds a column for each modification with the localized peptide.</p>
+
+<h2 id="isobaric-labeling-tmt-and-itraq-reports">Isobaric labeling (TMT and iTRAQ) reports</h2>
+<p>TMT-Integrator combines the reporter ion intensities of all the plexes and writes its reports to the <code class="language-plaintext highlighter-rouge">tmt-report</code> folder. The name of each report gives its type, its level, and its normalization: <code class="language-plaintext highlighter-rouge">&lt;type&gt;_&lt;level&gt;_&lt;normalization&gt;.tsv</code>, for example <code class="language-plaintext highlighter-rouge">abundance_gene_MD.tsv</code>. See the <a href="https://fragpipe.nesvilab.org/docs/tutorial_tmt.html">TMT tutorial</a> for the settings.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Part of the name</th>
+      <th>Values</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Type</td>
+      <td><strong>ratio</strong>: log2 ratio of each sample to the reference of its plex (the reference sample, or the average of all the channels of the plex with a virtual reference). <strong>abundance</strong>: the ratio plus the log2 intensity of the reference (the <em>ReferenceIntensity</em> column), an estimate of the log2 abundance in each sample</td>
+    </tr>
+    <tr>
+      <td>Level</td>
+      <td><strong>gene</strong>, <strong>protein</strong>, <strong>peptide</strong>, and <strong>modified-peptide</strong>, or, for modified sites, <strong>multi-site</strong> and <strong>single-site</strong> (see below)</td>
+    </tr>
+    <tr>
+      <td>Normalization</td>
+      <td><strong>None</strong>, <strong>MD</strong> (median centering), or <strong>GN</strong> (median centering and variance scaling), as set by <em>Normalization</em> on the Quant tab (<em>All</em> writes all three)</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The levels that are written are set by <em>Group by</em> on the Quant tab. <em>All</em> writes the gene, protein, and peptide reports, and:</p>
+<ul>
+  <li>without a <em>Mod tag</em> (<em>none</em>, with <em>Min site probability</em> -1): the modified-peptide report;</li>
+  <li>with a <em>Mod tag</em>, such as <code class="language-plaintext highlighter-rouge">S(79.9663),T(79.9663),Y(79.9663)</code> for phosphorylation: the multi-site and single-site reports of that modification.</li>
+</ul>
+
+<p>Each report has a column for each sample, named as in the annotation files, with the normalized log2 ratio or abundance of the sample. The reference channels are not listed. The other columns are:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Column</th>
+      <th>Reports</th>
+      <th>Contents</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Index</td>
+      <td>All</td>
+      <td>Identifier of the row: the gene name (gene), the protein accession number (protein), the protein accession number and the peptide (peptide and modified-peptide), or the protein accession number and the sites (multi-site and single-site, see below)</td>
+    </tr>
+    <tr>
+      <td>NumberPSM</td>
+      <td>gene, protein</td>
+      <td>Number of PSMs used for the quantification</td>
+    </tr>
+    <tr>
+      <td>Gene, ProteinID</td>
+      <td>Gene (all but gene), ProteinID (all but protein)</td>
+      <td>Gene and accession number of the protein</td>
+    </tr>
+    <tr>
+      <td>Protein, Protein ID, Entry Name, Protein Description, Organism, Indistinguishable Proteins</td>
+      <td>protein</td>
+      <td>As in protein.tsv</td>
+    </tr>
+    <tr>
+      <td>Peptide</td>
+      <td>peptide, modified-peptide, sites</td>
+      <td>Sequence of the peptide. In the site reports, the localized sites are in lowercase, and the peptides of the row are separated by semicolons</td>
+    </tr>
+    <tr>
+      <td>Assigned Modification</td>
+      <td>modified-peptide</td>
+      <td>Modifications of the peptide</td>
+    </tr>
+    <tr>
+      <td>SequenceWindow</td>
+      <td>peptide, modified-peptide, sites</td>
+      <td>The peptide with the 7 residues before and after it, separated by periods. In the single-site report, the 15 residues centered on the site</td>
+    </tr>
+    <tr>
+      <td>Start, End</td>
+      <td>peptide, modified-peptide, sites</td>
+      <td>Positions in the protein</td>
+    </tr>
+    <tr>
+      <td>MaxPepProb</td>
+      <td>All</td>
+      <td>Highest probability of the PSMs used for the quantification</td>
+    </tr>
+    <tr>
+      <td>Spectrum Number</td>
+      <td>peptide, modified-peptide, sites</td>
+      <td>Number of PSMs used for the quantification of the row</td>
+    </tr>
+    <tr>
+      <td>Mapped Genes, Mapped Proteins</td>
+      <td>peptide, modified-peptide, sites</td>
+      <td>As in psm.tsv</td>
+    </tr>
+    <tr>
+      <td>ReferenceIntensity</td>
+      <td>All</td>
+      <td>log2 intensity of the reference: the reference sample if one was defined, otherwise the average of all the channels of the plex. With several plexes, the average over the plexes</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>In the <strong>multi-site</strong> report, each row is a peptide region with a given number of modifications. Its index gives the positions of the first and last residues that could carry the modification, the number of modifications, the number of those that were localized, and the localized sites: <code class="language-plaintext highlighter-rouge">P07910_253_260_2_2_S253S260</code> is the region from S253 to S260 of HNRNPC with two phosphorylations, both localized, at S253 and S260. In the <strong>single-site</strong> report, each row is a localized site (<code class="language-plaintext highlighter-rouge">P07910_S253</code>). In workflows with a <em>Mod tag</em>, the index, <em>Start</em>, and <em>End</em> of the peptide report also give the region of the residues that could carry the modification. See <a href="https://fragpipe.nesvilab.org/docs/tutorial_tmt-2plexes.html#multi-site-and-single-site-reports">Multi-site and single-site reports</a> in the multiple-plex TMT tutorial for an example.</p>
+
+<h2 id="ms1-labeling-silac-and-dimethyl-reports">MS1 labeling (SILAC and dimethyl) reports</h2>
+<p>In MS1 labeling workflows, psm.tsv, ion.tsv, peptide.tsv, and protein.tsv treat each labeled form of a peptide as a separate peptide, with the labels as modifications. IonQuant pairs the labeled forms and writes their intensities and ratios to the reports below. See the <a href="https://fragpipe.nesvilab.org/docs/tutorial_silac.html">SILAC tutorial</a>.</p>
+
+<p>Each run has its own reports, in the folder of its experiment: <code class="language-plaintext highlighter-rouge">&lt;run&gt;_ion_label_quant.tsv</code>, <code class="language-plaintext highlighter-rouge">&lt;run&gt;_modified_peptide_label_quant.tsv</code>, and <code class="language-plaintext highlighter-rouge">&lt;run&gt;_protein_label_quant.tsv</code>. When experiments are set on the Workflow tab, the output folder also has <code class="language-plaintext highlighter-rouge">combined_ion_label_quant.tsv</code>, <code class="language-plaintext highlighter-rouge">combined_modified_peptide_label_quant.tsv</code>, and <code class="language-plaintext highlighter-rouge">combined_protein_label_quant.tsv</code>, which combine all the experiments, with the intensity, ratio, and match type columns repeated for each experiment.</p>
+
+<p>The label columns are named after the labels used: <em>Light</em> (L), <em>Medium</em> (M), and <em>Heavy</em> (H). With only light and heavy labels, there are no medium columns.</p>
+
+<h3 id="ion_label_quanttsv">ion_label_quant.tsv</h3>
+<p>Each row is a peptide ion, with its labeled forms.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Column</th>
+      <th>Contents</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Peptide Sequence, Modified Peptide, Prev AA, Next AA, Start, End, Peptide Length, Charge, Compensation Voltage</td>
+      <td>As in ion.tsv</td>
+    </tr>
+    <tr>
+      <td>Label Count</td>
+      <td>Number of labeled sites of the peptide</td>
+    </tr>
+    <tr>
+      <td>[label] Modified Peptide</td>
+      <td>The peptide with its modifications and labels. Empty if the labeled form was not found</td>
+    </tr>
+    <tr>
+      <td>[label] Intensity</td>
+      <td>Intensity of the labeled form</td>
+    </tr>
+    <tr>
+      <td>Log2 Ratio ML, Log2 Ratio HL, Log2 Ratio HM</td>
+      <td>log2 ratios between the labeled forms (medium to light, heavy to light, heavy to medium), median-centered</td>
+    </tr>
+    <tr>
+      <td>Pearson Correlation LM, Pearson Correlation LH, Pearson Correlation MH</td>
+      <td>Similarity of the elution profiles of the labeled forms</td>
+    </tr>
+    <tr>
+      <td>[label] Apex Retention Time</td>
+      <td>Retention time of the apex of the labeled form’s MS1 peak</td>
+    </tr>
+    <tr>
+      <td>[label] Apex Ion Mobility</td>
+      <td>Ion mobility of the apex (timsTOF data)</td>
+    </tr>
+    <tr>
+      <td>[label] Match Type</td>
+      <td>How the labeled form was found: as in ion.tsv, or <strong>requantify</strong> if it was not identified, but quantified at the mass expected from the identified form with another label</td>
+    </tr>
+    <tr>
+      <td>Protein, Protein ID, Entry Name, Gene, Protein Description, Mapped Genes, Mapped Proteins</td>
+      <td>As in psm.tsv</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="modified_peptide_label_quanttsv">modified_peptide_label_quant.tsv</h3>
+<p>Each row is a peptide with a given set of modifications (other than the labels), with its labeled forms. The ions of the peptide with different charges are combined.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Column</th>
+      <th>Contents</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Peptide Sequence, Modified Peptide, Prev AA, Next AA, Start, End, Peptide Length</td>
+      <td>As in ion.tsv</td>
+    </tr>
+    <tr>
+      <td>Charges, Compensation Voltages</td>
+      <td>Charges and FAIMS compensation voltages of the ions of the peptide</td>
+    </tr>
+    <tr>
+      <td>Label Count, [label] Modified Peptide</td>
+      <td>As in ion_label_quant.tsv</td>
+    </tr>
+    <tr>
+      <td>Log2 Ratio ML, Log2 Ratio HL, Log2 Ratio HM</td>
+      <td>log2 ratios between the labeled forms, median-centered</td>
+    </tr>
+    <tr>
+      <td>Best Pearson Correlation LM, LH, MH</td>
+      <td>Highest similarity of the elution profiles of the labeled forms among the ions of the peptide</td>
+    </tr>
+    <tr>
+      <td>[label] Match Type</td>
+      <td>As in ion_label_quant.tsv</td>
+    </tr>
+    <tr>
+      <td>Protein, Protein ID, Entry Name, Gene, Protein Description, Mapped Genes, Mapped Proteins</td>
+      <td>As in psm.tsv</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="protein_label_quanttsv">protein_label_quant.tsv</h3>
+<p>Each row is a protein.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Column</th>
+      <th>Contents</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Protein, Protein ID, Entry Name, Gene, Protein Description</td>
+      <td>As in protein.tsv</td>
+    </tr>
+    <tr>
+      <td>Ratios ML, Ratios HL, Ratios HM</td>
+      <td>Number of ratios used for the protein</td>
+    </tr>
+    <tr>
+      <td>Median Log2 Ratios ML, Median Log2 Ratios HL, Median Log2 Ratios HM</td>
+      <td>Median of the log2 ratios of the ions of the protein</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="ptm-shepherd-reports">PTM-Shepherd reports</h2>
+<p>In open and mass-offset searches, <a href="https://github.com/Nesvilab/PTM-Shepherd">PTM-Shepherd</a> summarizes the mass shifts (delta masses) of the PSMs, and writes its reports to the <code class="language-plaintext highlighter-rouge">ptm-shepherd-output</code> folder. The mass shifts are annotated with the <a href="https://www.unimod.org/modifications_list.php">Unimod</a> modifications of the same mass. These annotations are not definitive chemical identities: use them as a starting point, together with the localization and amino acid enrichment information. Unless stated otherwise, values are summed over all the experiments. In glycoproteomics workflows, PTM-Shepherd writes the assigned glycans to psm.tsv instead.</p>
+
+<h3 id="globalprofiletsv">global.profile.tsv</h3>
+<p>Each row of <code class="language-plaintext highlighter-rouge">global.profile.tsv</code> is a mass shift detected as a peak in the delta mass histogram. Not all PSMs are in this table.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Column</th>
+      <th>Contents</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>peak_apex</td>
+      <td>Apex of the mass shift peak (Da)</td>
+    </tr>
+    <tr>
+      <td>peak_lower, peak_upper</td>
+      <td>Lower and upper bounds of the peak (Da), from the precursor tolerance or an adjacent peak</td>
+    </tr>
+    <tr>
+      <td>PSMs</td>
+      <td>Number of PSMs in the peak</td>
+    </tr>
+    <tr>
+      <td>peak_signal</td>
+      <td>Prominence of the peak. Peaks in noisy regions of the histogram get lower values</td>
+    </tr>
+    <tr>
+      <td>percent_also_in_unmodified</td>
+      <td>Percentage of the PSMs of the peak whose peptide was also found unmodified (with a mass shift of 0)</td>
+    </tr>
+    <tr>
+      <td>mapped_mass_1</td>
+      <td>Unimod modifications of this mass, separated by “/”</td>
+    </tr>
+    <tr>
+      <td>mapped_mass_2</td>
+      <td>If the mass shift is the sum of two modifications, the Unimod modifications of the second</td>
+    </tr>
+    <tr>
+      <td>similarity</td>
+      <td>Average similarity of the spectra of the modified peptides to the spectra of the same peptides unmodified (same charge)</td>
+    </tr>
+    <tr>
+      <td>rt_shift</td>
+      <td>Average retention time shift of the modified peptides relative to the same peptides unmodified (in the same run). Usually in seconds</td>
+    </tr>
+    <tr>
+      <td>int_log2fc</td>
+      <td>log2 fold change of the intensity of the modified peptides relative to the same peptides unmodified. Artifacts of sample preparation tend to have low values</td>
+    </tr>
+    <tr>
+      <td>localized_PSMs</td>
+      <td>Number of PSMs whose mass shift could be localized to a residue (at least one more matched fragment ion)</td>
+    </tr>
+    <tr>
+      <td>n-term_localization_rate</td>
+      <td>Percentage of the PSMs with the mass shift localized at the N-terminus</td>
+    </tr>
+    <tr>
+      <td>AA1, AA1_enrichment_score, AA1_psm_count</td>
+      <td>The residue most enriched in localizations of the mass shift, its enrichment score (the odds of the mass shift being localized to it rather than to other residues), and the estimated number of PSMs with the mass shift on it</td>
+    </tr>
+    <tr>
+      <td>AA2…, AA3…</td>
+      <td>The same, for the second and third most enriched residues</td>
+    </tr>
+    <tr>
+      <td>[experiment]_PSMs</td>
+      <td>Number of PSMs in the peak, in the experiment</td>
+    </tr>
+    <tr>
+      <td>[experiment]_percent_PSMs</td>
+      <td>The same, as a percentage of all the PSMs of the experiment</td>
+    </tr>
+    <tr>
+      <td>[experiment]_peptides</td>
+      <td>Number of peptide sequences in the peak, in the experiment</td>
+    </tr>
+    <tr>
+      <td>[experiment]_percent_also_in_unmodified</td>
+      <td>Percentage of the peptides of the peak that were also found unmodified, in the experiment</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="globaldiagminetsv">global.diagmine.tsv</h3>
+<p>If diagnostic feature mining is turned on, each row of <code class="language-plaintext highlighter-rouge">global.diagmine.tsv</code> is a diagnostic feature of a mass shift. Only mass shifts with diagnostic features are listed. See the <a href="https://fragpipe.nesvilab.org/docs/tutorial_diagnostic_mining.html">diagnostic feature discovery tutorial</a>.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Column</th>
+      <th>Contents</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>peak_apex</td>
+      <td>Apex of the mass shift peak (Da), as in global.profile.tsv</td>
+    </tr>
+    <tr>
+      <td>mod_annotation</td>
+      <td>Unimod annotation of the mass shift. If it is the sum of two modifications, both are listed, separated by a semicolon</td>
+    </tr>
+    <tr>
+      <td>ion_type</td>
+      <td><strong>diagnostic</strong> (a diagnostic ion, found at a fixed m/z in the spectra), <strong>peptide</strong> (a peptide remainder mass: the peptide plus part of the mass shift), or an ion series (such as <strong>b</strong> or <strong>y</strong>: fragment remainder masses, fragment ions shifted by part of the mass shift)</td>
+    </tr>
+    <tr>
+      <td>mass</td>
+      <td>m/z of a diagnostic ion, or the remainder mass of a peptide or fragment remainder</td>
+    </tr>
+    <tr>
+      <td>delta_mod_mass</td>
+      <td>Mass lost from the mass shift to give the remainder mass (remainder masses only)</td>
+    </tr>
+    <tr>
+      <td>remainder_propensity</td>
+      <td>Average percentage of the ions of the series that carry the remainder mass (fragment remainder masses only)</td>
+    </tr>
+    <tr>
+      <td>percent_mod, percent_unmod</td>
+      <td>Percentage of the spectra of modified and unmodified peptides in which the feature is found</td>
+    </tr>
+    <tr>
+      <td>avg_charge</td>
+      <td>Average charge of the modified peptides</td>
+    </tr>
+    <tr>
+      <td>avg_intensity_mod, avg_intensity_unmod</td>
+      <td>Average intensity of the feature in the spectra of modified and unmodified peptides in which it is found</td>
+    </tr>
+    <tr>
+      <td>intensity_fold_change</td>
+      <td>Fold change of the intensity of the feature in modified relative to unmodified peptides, over all spectra</td>
+    </tr>
+    <tr>
+      <td>auc</td>
+      <td>Area under the ROC curve of the feature’s intensity as a classifier of modified and unmodified spectra</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="globalmodsummarytsv">global.modsummary.tsv</h3>
+<p>Each row of <code class="language-plaintext highlighter-rouge">global.modsummary.tsv</code> is a modification (Unimod annotation), with the PSMs of all the mass shifts annotated with it.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Column</th>
+      <th>Contents</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Modification</td>
+      <td>Name of the modification, as in global.profile.tsv</td>
+    </tr>
+    <tr>
+      <td>Mass Shift</td>
+      <td>Mass of the modification (Da) from Unimod, or the peak apex of an unannotated mass shift</td>
+    </tr>
+    <tr>
+      <td>[experiment]_PSMs</td>
+      <td>Number of PSMs with the modification in the experiment, from all the rows of global.profile.tsv where it appears (for example, <em>Methylation</em> includes the PSMs of <em>Methylation</em> and of <em>Methylation + First isotopic peak</em>)</td>
+    </tr>
+    <tr>
+      <td>[experiment]_percent_PSMs</td>
+      <td>The same, as a percentage of all the PSMs of the experiment</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="summary-logs-and-settings">Summary, logs, and settings</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>File</th>
+      <th>Contents</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>fragpipe-report.pdf</td>
+      <td>Summary of the run, written by FragViz when the run has finished: the numbers of identifications, the experiment design, the settings, the time taken by each step, the distributions of the PSM scores and errors, mass calibration, PSM validation, and a page for each run</td>
+    </tr>
+    <tr>
+      <td>log_&lt;date&gt;_&lt;time&gt;.txt</td>
+      <td>Log of the run, with every command and its output. Saved when the run ends (a <a href="https://fragpipe.nesvilab.org/docs/tutorial_headless.html">headless run</a> writes it as the run goes); use <strong>Export log</strong> on the Run tab to save it at any other time, for example to report a problem</td>
+    </tr>
+    <tr>
+      <td>filter.log</td>
+      <td>Numbers of PSMs, ions, peptides, and proteins that passed the FDR filter, in each experiment folder</td>
+    </tr>
+    <tr>
+      <td>fragpipe.workflow</td>
+      <td>All the settings of the run. Load it on the Workflow tab to repeat the analysis</td>
+    </tr>
+    <tr>
+      <td>fragpipe-files.fp-manifest</td>
+      <td>The input files of the run, with their experiments, bioreplicates, and data types. Load it on the Workflow tab with <strong>Load manifest</strong></td>
+    </tr>
+    <tr>
+      <td>fragpipe.job</td>
+      <td>The run as a job of the Run tab’s queue, or for a <a href="https://fragpipe.nesvilab.org/docs/tutorial_batch.html">batch run</a></td>
+    </tr>
+    <tr>
+      <td>fragpipe-progress.tsv</td>
+      <td>The steps of the run, and whether each has finished. A run that failed or was stopped can be resumed from its first unfinished step (<code class="language-plaintext highlighter-rouge">--resume</code> in <a href="https://fragpipe.nesvilab.org/docs/tutorial_headless.html">headless mode</a>, or <strong>Resume</strong> in the Run tab’s queue)</td>
+    </tr>
+    <tr>
+      <td>experiment_annotation.tsv</td>
+      <td>The samples and conditions of the experiments, for <a href="http://fragpipe-analyst.nesvilab.org/">FragPipe-Analyst</a></td>
+    </tr>
+    <tr>
+      <td>sdrf.tsv</td>
+      <td>The experiment design in the <a href="https://github.com/bigbio/proteomics-sample-metadata">SDRF</a> format</td>
+    </tr>
+    <tr>
+      <td>annotation.txt</td>
+      <td>Sample of each channel of a plex, in isobaric labeling workflows (in the folder of the plex’s spectral files)</td>
+    </tr>
+    <tr>
+      <td>fragger.params, tmt-integrator-conf.yml, shepherd.config, msbooster_params.txt</td>
+      <td>Parameter files of MSFragger, TMT-Integrator, PTM-Shepherd, and MSBooster</td>
+    </tr>
+    <tr>
+      <td>protein.fas</td>
+      <td>Sequences of the identified proteins, in FASTA format</td>
+    </tr>
+    <tr>
+      <td>reprint.int.tsv, reprint.spc.tsv</td>
+      <td>Protein intensities and spectral counts for <a href="https://reprint-apms.org/">REPRINT</a> (affinity purification data)</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="intermediate-files">Intermediate files</h2>
+<p>When a run has finished, FragPipe deletes the files that nothing else needs, such as the calibrated spectra. Check <strong>Delete temp files</strong> on the Run tab to delete the .pepXML and .pin files as well.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>File</th>
+      <th>Contents</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>&lt;run&gt;.pepXML</td>
+      <td>PSMs from the MSFragger search</td>
+    </tr>
+    <tr>
+      <td>&lt;run&gt;.pin, &lt;run&gt;_edited.pin</td>
+      <td>PSMs from the MSFragger search for Percolator, and with the MSBooster features added</td>
+    </tr>
+    <tr>
+      <td>&lt;run&gt;_uncalibrated.mzML</td>
+      <td>Spectra of a Thermo .raw file, converted by MSFragger for the other tools (next to the .raw file)</td>
+    </tr>
+    <tr>
+      <td>MSBooster folder</td>
+      <td>Spectra and retention times predicted by MSBooster</td>
+    </tr>
+    <tr>
+      <td>interact-&lt;run&gt;.pep.xml, interact-&lt;run&gt;.mod.pep.xml</td>
+      <td>PSMs with the probabilities from PSM validation, and with the PTMProphet-rs localization (.mod.pep.xml)</td>
+    </tr>
+    <tr>
+      <td>combined.prot.xml</td>
+      <td>Proteins inferred by ProteinProphet</td>
+    </tr>
+    <tr>
+      <td>peptide_target_decoy.parquet</td>
+      <td>Target and decoy peptides of an experiment, used by IonQuant for the peptide-level FDR across experiments</td>
+    </tr>
+    <tr>
+      <td>filelist_proteinprophet.txt, filelist_ionquant.txt, filelist_ptmprophet-rs.txt, modmasses_ionquant.txt</td>
+      <td>Lists of input files and modification masses passed to ProteinProphet, IonQuant, and PTMProphet-rs</td>
+    </tr>
+  </tbody>
+</table>
+
+          </article>
+          <div class="doc-meta">
+            <a href="https://github.com/Nesvilab/FragPipe/edit/gh-pages/docs/tutorial_fragpipe_outputs.md"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>Edit this page on GitHub</a>
+            <a href="https://github.com/Nesvilab/FragPipe/issues"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>Ask a question or report a problem</a>
+          </div>
+          <nav class="pagenav" aria-label="Previous and next pages">
+  <a class="pagenav-link prev" href="/docs/tutorial_fragpipe_workflows.html">
+    <span class="pagenav-dir"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>Previous</span>
+    <span class="pagenav-title">Built-in workflows</span>
+  </a>
+  <a class="pagenav-link next" href="/docs/tutorial_fragviz.html">
+    <span class="pagenav-dir">Next<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></span>
+    <span class="pagenav-title">Viewing results with FragViz</span>
+  </a>
+</nav>
+        </div>
+        <aside class="toc" aria-label="On this page">
+          <div class="toc-inner">
+            <p class="toc-title">On this page</p>
+            <nav class="toc-list" id="toc"></nav>
+            <a class="toc-top" href="#top" data-scroll-top>Back to top</a>
+          </div>
+        </aside>
+      </main>
+    </div>
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <div class="site-footer-brand">
+          <img class="logo-light" src="/assets/img/fragpipe-logo.png" alt="" width="70" height="30">
+          <img class="logo-dark" src="/assets/img/fragpipe-logo-dark.png" alt="" width="70" height="30">
+          <p>FragPipe is developed by the <a href="https://www.nesvilab.org">Nesvizhskii Lab</a> at the University of Michigan.</p>
+        </div>
+        <ul class="site-footer-links">
+          <li><a href="https://github.com/Nesvilab/FragPipe">GitHub</a></li>
+          <li><a href="https://github.com/Nesvilab/FragPipe/releases">Releases</a></li>
+          <li><a href="https://hub.docker.com/r/fcyucn/fragpipe">Docker image</a></li>
+          <li><a href="https://github.com/Nesvilab/FragPipe/issues">Issues</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>

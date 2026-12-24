@@ -1,0 +1,21 @@
+[
+  {
+    "file": "supplementaryFiles.zip",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11269815/supplementaryFiles",
+    "bytes": 7887415
+  },
+  {
+    "file": "jump_manual.md",
+    "error": "404 Client Error: Not Found for url: https://raw.githubusercontent.com/JUMPSuite/JUMP/master/manual.md"
+  },
+  {
+    "file": "parser_releases.json",
+    "url": "https://api.github.com/repos/CompOmics/ThermoRawFileParser/releases",
+    "bytes": 83655
+  },
+  {
+    "file": "parser_readme.md",
+    "url": "https://raw.githubusercontent.com/CompOmics/ThermoRawFileParser/master/README.md",
+    "bytes": 14332
+  }
+]

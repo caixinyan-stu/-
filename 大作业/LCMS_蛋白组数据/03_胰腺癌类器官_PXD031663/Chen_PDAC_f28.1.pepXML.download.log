@@ -1,0 +1,23 @@
+curl: (28) Failed to connect to ftp.pride.ebi.ac.uk:443 after 20779 ms: Could not connect to server
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (28) Failed to connect to ftp.pride.ebi.ac.uk:443 after 21034 ms: Could not connect to server
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (7) Failed to connect to ftp.pride.ebi.ac.uk:443 after 3429 ms: Could not connect to server
+curl: (7) Failed to connect to ftp.pride.ebi.ac.uk:443 after 2985 ms: Could not connect to server
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (28) Failed to connect to ftp.pride.ebi.ac.uk:443 after 16136 ms: Could not connect to server
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (7) Failed to connect to ftp.pride.ebi.ac.uk:443 after 3132 ms: Could not connect to server
+curl: (56) Recv failure: Connection was reset
+curl: (28) Failed to connect to ftp.pride.ebi.ac.uk:443 after 21025 ms: Could not connect to server
+curl: (28) Failed to connect to ftp.pride.ebi.ac.uk:443 after 21021 ms: Could not connect to server
+curl: (7) Failed to connect to ftp.pride.ebi.ac.uk:443 after 3115 ms: Could not connect to server
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (28) Failed to connect to ftp.pride.ebi.ac.uk:443 after 16217 ms: Could not connect to server
+curl: (56) schannel: server closed abruptly (missing close_notify)

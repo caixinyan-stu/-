@@ -1,0 +1,11 @@
+*.raw
+*.mzML
+*.pepXML
+*.part
+node_modules/
+**/ppt_build/
+**/ppt_original_based_build/
+**/论文排版检查/
+**/PDM30论文排版检查/
+~$*
+*.inspect.ndjson

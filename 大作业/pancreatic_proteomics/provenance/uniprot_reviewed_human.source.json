@@ -1,0 +1,4 @@
+{
+  "url": "https://rest.uniprot.org/uniprotkb/stream?query=%28organism_id%3A9606%29+AND+%28reviewed%3Atrue%29&format=tsv&fields=accession%2Cgene_primary",
+  "note": "Current reviewed human primary-gene mapping; historical/unreviewed entries may be unmapped"
+}

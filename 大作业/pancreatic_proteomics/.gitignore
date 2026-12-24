@@ -1,0 +1,12 @@
+r_library/
+.matplotlib/
+__pycache__/
+rendered/
+drafts/
+tools/
+python_dependencies/
+results/organoid/pilot_mzml/
+results/organoid/partial_mzml/
+*.part
+*.raw
+*.pepXML

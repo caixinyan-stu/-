@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "checks": [
+    "64 unique PDAC patient pairs",
+    "coverage and finite statistics",
+    "effect equals observed-pair mean",
+    "independent BH recalculation",
+    "143 up and 273 down match predeclared thresholds",
+    "Reactome FDR and assay-specific background",
+    "6 embedded report figures"
+  ]
+}

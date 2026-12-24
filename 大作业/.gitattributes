@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.pdf -text -diff
+*.docx -text -diff
+*.pptx -text -diff
+*.png -text -diff
+*.jpg -text -diff
+*.jpeg -text -diff
+*.zip -text -diff
+*.gz -text -diff
+*.npz -text -diff
+*.xlsx -text -diff

@@ -1,0 +1,28 @@
+{
+  "status": "interim_tissue_only",
+  "paired_patients": 64,
+  "tested_proteins": 7997,
+  "up_candidates": 143,
+  "down_candidates": 273,
+  "strict_coverage_up": 136,
+  "primary_up_surviving_coverage80": 136,
+  "primary_up_wilcoxon_FDR_lt05": 143,
+  "primary_up_bootstrap_lower_gt0": 143,
+  "primary_up_bootstrap_lower_ge1": 41,
+  "primary_up_high_cellularity_positive": 140,
+  "primary_up_high_cellularity_tested": 140,
+  "primary_up_high_cellularity_up": 113,
+  "high_cellularity_patients": 11,
+  "bootstrap_iterations": 1000,
+  "bootstrap_seed": 20261221,
+  "max_mean_effect_error": 6.217248937900877e-15,
+  "python": "3.12.10",
+  "scipy": "1.16.3",
+  "sklearn": "1.8.0",
+  "matplotlib": "3.10.8",
+  "pca_proteins": 7471,
+  "pca_explained_variance": [
+    0.31412931991984283,
+    0.06596575984450564
+  ]
+}

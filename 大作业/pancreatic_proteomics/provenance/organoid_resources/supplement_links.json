@@ -1,0 +1,104 @@
+[
+  {
+    "tag": "supplementary-material",
+    "attributes": {
+      "id": "mmc1",
+      "position": "float"
+    },
+    "text": "Document S1. Figures S1–S8 and Tables S1 and S2"
+  },
+  {
+    "tag": "media",
+    "attributes": {
+      "{http://www.w3.org/1999/xlink}href": "mmc1.pdf",
+      "mimetype": "application",
+      "mime-subtype": "pdf"
+    },
+    "text": ""
+  },
+  {
+    "tag": "supplementary-material",
+    "attributes": {
+      "id": "mmc2",
+      "position": "float"
+    },
+    "text": "Table S3. Somatic mutations in PDACO lines"
+  },
+  {
+    "tag": "media",
+    "attributes": {
+      "{http://www.w3.org/1999/xlink}href": "mmc2.xlsx",
+      "mimetype": "application",
+      "mime-subtype": "vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    },
+    "text": ""
+  },
+  {
+    "tag": "supplementary-material",
+    "attributes": {
+      "id": "mmc3",
+      "position": "float"
+    },
+    "text": "Table S4. Wnt pathways genes all PDACO"
+  },
+  {
+    "tag": "media",
+    "attributes": {
+      "{http://www.w3.org/1999/xlink}href": "mmc3.xlsx",
+      "mimetype": "application",
+      "mime-subtype": "vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    },
+    "text": ""
+  },
+  {
+    "tag": "supplementary-material",
+    "attributes": {
+      "id": "db_ds_supplementary-material1_reqid_",
+      "position": "float"
+    },
+    "text": "Document S1. Figures S1–S8 and Tables S1 and S2"
+  },
+  {
+    "tag": "media",
+    "attributes": {
+      "{http://www.w3.org/1999/xlink}href": "mmc1.pdf",
+      "mimetype": "application",
+      "mime-subtype": "pdf"
+    },
+    "text": ""
+  },
+  {
+    "tag": "supplementary-material",
+    "attributes": {
+      "id": "db_ds_supplementary-material2_reqid_",
+      "position": "float"
+    },
+    "text": "Table S3. Somatic mutations in PDACO lines"
+  },
+  {
+    "tag": "media",
+    "attributes": {
+      "{http://www.w3.org/1999/xlink}href": "mmc2.xlsx",
+      "mimetype": "application",
+      "mime-subtype": "vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    },
+    "text": ""
+  },
+  {
+    "tag": "supplementary-material",
+    "attributes": {
+      "id": "db_ds_supplementary-material3_reqid_",
+      "position": "float"
+    },
+    "text": "Table S4. Wnt pathways genes all PDACO"
+  },
+  {
+    "tag": "media",
+    "attributes": {
+      "{http://www.w3.org/1999/xlink}href": "mmc3.xlsx",
+      "mimetype": "application",
+      "mime-subtype": "vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    },
+    "text": ""
+  }
+]

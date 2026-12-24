@@ -1,0 +1,216 @@
+﻿sample_id	group	source_file	clinical_case_matched	normal_included_for_the_study	case_histology_diagnosis	note
+C3L-03394	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-03428	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3L-02112	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-01719	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-03670	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-02998	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-03211	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3L-01052	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3N-00512	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3N-02295	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3N-01012	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-01502	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3L-01053	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3L-03632	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3L-00401	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3L-01054	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3N-00517	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3N-03440	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3L-04495	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3N-04284	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-00957	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3L-03395	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3N-00303	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-00513	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3N-01166	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-01382	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-01011	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3L-04473	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3N-01997	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3L-00640	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3L-00189	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3N-01998	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3L-01036	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3N-03069	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3L-00881	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3N-01715	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-03426	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3N-00198	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-01380	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-01388	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3L-03388	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3N-02589	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3L-03356	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3N-02944	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3N-00436	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3L-00928	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3L-01124	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3N-02592	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3N-01383	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-03439	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-03006	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-01165	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-03173	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3L-04475	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3L-04853	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3L-02115	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3L-02701	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3L-00102	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3N-01375	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-03884	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3N-01168	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3L-00622	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-01381	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3L-01703	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3L-02118	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3L-03628	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-03780	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3L-01637	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3N-04119	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3L-02899	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3N-02971	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-02573	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3L-00819	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3N-01714	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3L-02890	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3L-02116	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3L-01453	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	Adenosquamous carcinoma	
+C3L-03635	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-00518	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3N-03840	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3L-02606	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	Adenosquamous carcinoma	
+C3N-03061	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3L-04848	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3N-00514	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	Adenosquamous carcinoma	
+C3L-02897	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3L-01687	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-02940	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3L-04080	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-03853	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-04283	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3L-02109	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3L-03630	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3L-01662	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-00709	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3N-03007	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-03665	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3L-01598	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3L-00599	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3L-01051	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3N-01716	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-03839	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3L-04479	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3L-00625	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-03754	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3L-01037	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3N-03666	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-04126	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3L-00017	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3L-01689	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3L-04027	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-02585	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3N-03039	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-03086	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3L-02463	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-00249	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3L-00589	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-00302	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3L-03743	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-00511	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-03190	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-00516	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3L-02610	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3N-02579	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-03000	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3L-00598	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3N-03430	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3L-02809	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3N-02768	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	Adenosquamous carcinoma	
+C3L-03123	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3N-02010	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3L-01031	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3N-01167	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3L-01971	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3L-02604	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3L-00277	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3L-01328	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	PDAC	
+C3L-03639	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3N-04282	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3L-04072	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	yes	PDAC	
+C3L-02613	Tumor	proteomics_gene_level_MD_abundance_tumor.cct	yes	no	Adenosquamous carcinoma	
+C3L-03123	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3N-03884	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-03630	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-03356	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-01054	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-04495	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-02610	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-03388	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3N-02768	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	Adenosquamous carcinoma	Control subtype not resolved by this table
+C3N-01998	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-01971	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3N-00249	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-01637	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-01598	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-02809	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-02606	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	Adenosquamous carcinoma	Control subtype not resolved by this table
+C3N-01997	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3N-02589	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-04479	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-01051	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3N-03211	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-04473	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3N-00436	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3N-00513	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-00277	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-00881	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-04848	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-01037	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-01036	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-03395	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3N-03780	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3N-00957	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3N-04282	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-00819	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3N-03440	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3N-03061	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-00189	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-01124	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-03632	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3N-02010	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-04072	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3N-00518	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-00102	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-00928	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3N-03840	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3N-00517	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3N-02585	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3N-03426	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3N-02944	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3N-02592	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3N-04119	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-04853	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-03639	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3N-00514	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	Adenosquamous carcinoma	Control subtype not resolved by this table
+C3L-00640	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-01052	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3N-02573	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3N-02295	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3N-00709	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-01031	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-01053	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-00401	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3N-03839	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3N-01011	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3N-03069	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3N-00512	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-02899	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	yes	yes	PDAC	Control subtype not resolved by this table
+C3L-03513	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	no			Control subtype not resolved by this table
+C3L-03514	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	no			Control subtype not resolved by this table
+C3L-03515	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	no			Control subtype not resolved by this table
+C3L-07032	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	no			Control subtype not resolved by this table
+C3L-07033	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	no			Control subtype not resolved by this table
+C3L-07034	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	no			Control subtype not resolved by this table
+C3L-07035	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	no			Control subtype not resolved by this table
+C3L-07036	Non-tumor control	proteomics_gene_level_MD_abundance_normal.cct	no			Control subtype not resolved by this table

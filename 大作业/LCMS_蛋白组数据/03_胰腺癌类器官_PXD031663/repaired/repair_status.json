@@ -1,0 +1,227 @@
+{
+  "utc": "2026-12-22T11:31:02.021648+00:00",
+  "total_files": 61,
+  "files": {
+    "Chen_PDAC_f17.raw": {
+      "status": "range_validated",
+      "downloaded": 317357174,
+      "expected": 317357174,
+      "last_error": "HTTPSConnectionPool(host='ftp.pride.ebi.ac.uk', port=443): Max retries exceeded with url: /pride/data/archive/2024/05/PXD031663/Chen_PDAC_f17.raw (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))",
+      "attempt": 1,
+      "sha256": "a1a599f461b2109f55dbc3c935dda071e498a1b3486501e9ae86e051fb3b17c1",
+      "output": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\LCMS_\u86cb\u767d\u7ec4\u6570\u636e\\03_\u80f0\u817a\u764c\u7c7b\u5668\u5b98_PXD031663\\repaired\\Chen_PDAC_f17.raw"
+    },
+    "Chen_PDAC_f15.raw": {
+      "status": "range_validated",
+      "downloaded": 312164494,
+      "expected": 312164494,
+      "last_error": "HTTPSConnectionPool(host='ftp.pride.ebi.ac.uk', port=443): Max retries exceeded with url: /pride/data/archive/2024/05/PXD031663/Chen_PDAC_f15.raw (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))",
+      "attempt": 1,
+      "sha256": "668cfae77d386944ae6918e57b1e0cd9e25c12f59407d3b5fcfb0ef61a782141",
+      "output": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\LCMS_\u86cb\u767d\u7ec4\u6570\u636e\\03_\u80f0\u817a\u764c\u7c7b\u5668\u5b98_PXD031663\\repaired\\Chen_PDAC_f15.raw"
+    },
+    "Chen_PDAC_f40.raw": {
+      "status": "failed",
+      "downloaded": 301989888,
+      "expected": 324574078,
+      "last_error": "('Connection aborted.', ConnectionAbortedError(10053, '\u4f60\u7684\u4e3b\u673a\u4e2d\u7684\u8f6f\u4ef6\u4e2d\u6b62\u4e86\u4e00\u4e2a\u5df2\u5efa\u7acb\u7684\u8fde\u63a5\u3002', None, 10053, None))",
+      "attempt": 8,
+      "error": "('Connection aborted.', ConnectionAbortedError(10053, '\u4f60\u7684\u4e3b\u673a\u4e2d\u7684\u8f6f\u4ef6\u4e2d\u6b62\u4e86\u4e00\u4e2a\u5df2\u5efa\u7acb\u7684\u8fde\u63a5\u3002', None, 10053, None))"
+    },
+    "pdac_b2_f27.raw": {
+      "status": "failed",
+      "downloaded": 163577856,
+      "expected": 288286972,
+      "last_error": "('Connection aborted.', ConnectionAbortedError(10053, '\u4f60\u7684\u4e3b\u673a\u4e2d\u7684\u8f6f\u4ef6\u4e2d\u6b62\u4e86\u4e00\u4e2a\u5df2\u5efa\u7acb\u7684\u8fde\u63a5\u3002', None, 10053, None))",
+      "attempt": 8,
+      "error": "('Connection aborted.', ConnectionAbortedError(10053, '\u4f60\u7684\u4e3b\u673a\u4e2d\u7684\u8f6f\u4ef6\u4e2d\u6b62\u4e86\u4e00\u4e2a\u5df2\u5efa\u7acb\u7684\u8fde\u63a5\u3002', None, 10053, None))"
+    },
+    "Chen_PDAC_f14.raw": {
+      "status": "range_validated",
+      "downloaded": 314638540,
+      "expected": 314638540,
+      "last_error": "HTTPSConnectionPool(host='ftp.pride.ebi.ac.uk', port=443): Max retries exceeded with url: /pride/data/archive/2024/05/PXD031663/Chen_PDAC_f14.raw (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))",
+      "attempt": 2,
+      "sha256": "a4be5d67dfeb95bafd864518bcc8c1404d9fb57f01851c1036f66c21dc91a475",
+      "output": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\LCMS_\u86cb\u767d\u7ec4\u6570\u636e\\03_\u80f0\u817a\u764c\u7c7b\u5668\u5b98_PXD031663\\repaired\\Chen_PDAC_f14.raw"
+    },
+    "pdac_b2_f28.1.pepXML": {
+      "status": "range_validated",
+      "downloaded": 123173851,
+      "expected": 123173851,
+      "last_error": "('Connection aborted.', ConnectionAbortedError(10053, '\u4f60\u7684\u4e3b\u673a\u4e2d\u7684\u8f6f\u4ef6\u4e2d\u6b62\u4e86\u4e00\u4e2a\u5df2\u5efa\u7acb\u7684\u8fde\u63a5\u3002', None, 10053, None))",
+      "attempt": 2,
+      "sha256": "d64b93b6e817aa221bb28dbf02f86278a8fc94b08eb5a28887ad655a6138c276",
+      "output": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\LCMS_\u86cb\u767d\u7ec4\u6570\u636e\\03_\u80f0\u817a\u764c\u7c7b\u5668\u5b98_PXD031663\\repaired\\pdac_b2_f28.1.pepXML"
+    },
+    "Chen_PDAC_f19.raw": {
+      "status": "range_validated",
+      "downloaded": 318663142,
+      "expected": 318663142,
+      "last_error": "HTTPSConnectionPool(host='ftp.pride.ebi.ac.uk', port=443): Max retries exceeded with url: /pride/data/archive/2024/05/PXD031663/Chen_PDAC_f19.raw (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))",
+      "attempt": 1,
+      "sha256": "48f548fee632851d5f4ece4c1ee36e9157261963e65824580e2a652604e44e0e",
+      "output": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\LCMS_\u86cb\u767d\u7ec4\u6570\u636e\\03_\u80f0\u817a\u764c\u7c7b\u5668\u5b98_PXD031663\\repaired\\Chen_PDAC_f19.raw"
+    },
+    "pdac_b2_f18.raw": {
+      "status": "failed",
+      "downloaded": 37748736,
+      "expected": 254922485,
+      "last_error": "HTTPSConnectionPool(host='ftp.pride.ebi.ac.uk', port=443): Max retries exceeded with url: /pride/data/archive/2024/05/PXD031663/pdac_b2_f18.raw (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))",
+      "attempt": 8,
+      "error": "HTTPSConnectionPool(host='ftp.pride.ebi.ac.uk', port=443): Max retries exceeded with url: /pride/data/archive/2024/05/PXD031663/pdac_b2_f18.raw (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))"
+    },
+    "pdac_b2_f47.raw": {
+      "status": "failed",
+      "downloaded": 176160768,
+      "expected": 284336867,
+      "last_error": "HTTPSConnectionPool(host='ftp.pride.ebi.ac.uk', port=443): Max retries exceeded with url: /pride/data/archive/2024/05/PXD031663/pdac_b2_f47.raw (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))",
+      "attempt": 8,
+      "error": "HTTPSConnectionPool(host='ftp.pride.ebi.ac.uk', port=443): Max retries exceeded with url: /pride/data/archive/2024/05/PXD031663/pdac_b2_f47.raw (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))"
+    },
+    "pdac_b2_f35.1.pepXML": {
+      "status": "range_validated",
+      "downloaded": 124698320,
+      "expected": 124698320,
+      "sha256": "00c842fe59fc9d26b76185e8d92f2eb9475a772270f2ab970f857f701e69085c",
+      "output": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\LCMS_\u86cb\u767d\u7ec4\u6570\u636e\\03_\u80f0\u817a\u764c\u7c7b\u5668\u5b98_PXD031663\\repaired\\pdac_b2_f35.1.pepXML"
+    },
+    "Chen_PDAC_f20.1.pepXML": {
+      "status": "range_validated",
+      "downloaded": 124055103,
+      "expected": 124055103,
+      "last_error": "HTTPSConnectionPool(host='ftp.pride.ebi.ac.uk', port=443): Max retries exceeded with url: /pride/data/archive/2024/05/PXD031663/Chen_PDAC_f20.1.pepXML (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))",
+      "attempt": 1,
+      "sha256": "882aede9ce5cd8e3698e61d955240e222c696f7198eb8f87fd54bd44195c0d31",
+      "output": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\LCMS_\u86cb\u767d\u7ec4\u6570\u636e\\03_\u80f0\u817a\u764c\u7c7b\u5668\u5b98_PXD031663\\repaired\\Chen_PDAC_f20.1.pepXML"
+    },
+    "Chen_PDAC_f35.1.pepXML": {
+      "status": "failed",
+      "downloaded": 71303168,
+      "expected": 125438664,
+      "last_error": "HTTPSConnectionPool(host='ftp.pride.ebi.ac.uk', port=443): Max retries exceeded with url: /pride/data/archive/2024/05/PXD031663/Chen_PDAC_f35.1.pepXML (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))",
+      "attempt": 8,
+      "error": "HTTPSConnectionPool(host='ftp.pride.ebi.ac.uk', port=443): Max retries exceeded with url: /pride/data/archive/2024/05/PXD031663/Chen_PDAC_f35.1.pepXML (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))"
+    },
+    "pdac_b2_f33.raw": {
+      "status": "range_validated",
+      "downloaded": 279549687,
+      "expected": 279549687,
+      "last_error": "HTTPSConnectionPool(host='ftp.pride.ebi.ac.uk', port=443): Max retries exceeded with url: /pride/data/archive/2024/05/PXD031663/pdac_b2_f33.raw (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))",
+      "attempt": 1,
+      "sha256": "1a580a6c0600414445cdd0da0bdd96edd67696dee68afd6db6fcc3f9e5102f03",
+      "output": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\LCMS_\u86cb\u767d\u7ec4\u6570\u636e\\03_\u80f0\u817a\u764c\u7c7b\u5668\u5b98_PXD031663\\repaired\\pdac_b2_f33.raw"
+    },
+    "pdac_b2_f05.raw": {
+      "status": "range_validated",
+      "downloaded": 263355521,
+      "expected": 263355521,
+      "last_error": "HTTPSConnectionPool(host='ftp.pride.ebi.ac.uk', port=443): Max retries exceeded with url: /pride/data/archive/2024/05/PXD031663/pdac_b2_f05.raw (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))",
+      "attempt": 1,
+      "sha256": "310a50540c36a37680619e9eb8a2ed906e99a2a81ec48976e82e64660b7d4e04",
+      "output": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\LCMS_\u86cb\u767d\u7ec4\u6570\u636e\\03_\u80f0\u817a\u764c\u7c7b\u5668\u5b98_PXD031663\\repaired\\pdac_b2_f05.raw"
+    },
+    "Chen_PDAC_f43.raw": {
+      "status": "range_validated",
+      "downloaded": 312943742,
+      "expected": 312943742,
+      "last_error": "HTTPSConnectionPool(host='ftp.pride.ebi.ac.uk', port=443): Max retries exceeded with url: /pride/data/archive/2024/05/PXD031663/Chen_PDAC_f43.raw (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))",
+      "attempt": 1,
+      "sha256": "7493045a3c62fe01fa186d6aca5cb3f6d4ecf84dad1dcd57463c635c8786516b",
+      "output": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\LCMS_\u86cb\u767d\u7ec4\u6570\u636e\\03_\u80f0\u817a\u764c\u7c7b\u5668\u5b98_PXD031663\\repaired\\Chen_PDAC_f43.raw"
+    },
+    "Chen_PDAC_f12.raw": {
+      "status": "failed",
+      "downloaded": 293601280,
+      "expected": 324595929,
+      "last_error": "HTTPSConnectionPool(host='ftp.pride.ebi.ac.uk', port=443): Max retries exceeded with url: /pride/data/archive/2024/05/PXD031663/Chen_PDAC_f12.raw (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))",
+      "attempt": 8,
+      "error": "HTTPSConnectionPool(host='ftp.pride.ebi.ac.uk', port=443): Max retries exceeded with url: /pride/data/archive/2024/05/PXD031663/Chen_PDAC_f12.raw (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))"
+    },
+    "pdac_b2_f08.1.pepXML": {
+      "status": "failed",
+      "downloaded": 37748736,
+      "expected": 121269366,
+      "last_error": "('Connection aborted.', ConnectionAbortedError(10053, '\u4f60\u7684\u4e3b\u673a\u4e2d\u7684\u8f6f\u4ef6\u4e2d\u6b62\u4e86\u4e00\u4e2a\u5df2\u5efa\u7acb\u7684\u8fde\u63a5\u3002', None, 10053, None))",
+      "attempt": 8,
+      "error": "('Connection aborted.', ConnectionAbortedError(10053, '\u4f60\u7684\u4e3b\u673a\u4e2d\u7684\u8f6f\u4ef6\u4e2d\u6b62\u4e86\u4e00\u4e2a\u5df2\u5efa\u7acb\u7684\u8fde\u63a5\u3002', None, 10053, None))"
+    },
+    "pdac_b2_f44.1.pepXML": {
+      "status": "failed",
+      "downloaded": 4194304,
+      "expected": 122358970,
+      "last_error": "('Connection aborted.', ConnectionAbortedError(10053, '\u4f60\u7684\u4e3b\u673a\u4e2d\u7684\u8f6f\u4ef6\u4e2d\u6b62\u4e86\u4e00\u4e2a\u5df2\u5efa\u7acb\u7684\u8fde\u63a5\u3002', None, 10053, None))",
+      "attempt": 8,
+      "error": "('Connection aborted.', ConnectionAbortedError(10053, '\u4f60\u7684\u4e3b\u673a\u4e2d\u7684\u8f6f\u4ef6\u4e2d\u6b62\u4e86\u4e00\u4e2a\u5df2\u5efa\u7acb\u7684\u8fde\u63a5\u3002', None, 10053, None))"
+    },
+    "pdac_b2_f25.raw": {
+      "status": "failed",
+      "downloaded": 188743680,
+      "expected": 314701244,
+      "last_error": "HTTPSConnectionPool(host='ftp.pride.ebi.ac.uk', port=443): Max retries exceeded with url: /pride/data/archive/2024/05/PXD031663/pdac_b2_f25.raw (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))",
+      "attempt": 8,
+      "error": "HTTPSConnectionPool(host='ftp.pride.ebi.ac.uk', port=443): Max retries exceeded with url: /pride/data/archive/2024/05/PXD031663/pdac_b2_f25.raw (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))"
+    },
+    "Chen_PDAC_f37.raw": {
+      "status": "failed",
+      "downloaded": 134217728,
+      "expected": 333568738,
+      "last_error": "HTTPSConnectionPool(host='ftp.pride.ebi.ac.uk', port=443): Max retries exceeded with url: /pride/data/archive/2024/05/PXD031663/Chen_PDAC_f37.raw (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))",
+      "attempt": 8,
+      "error": "HTTPSConnectionPool(host='ftp.pride.ebi.ac.uk', port=443): Max retries exceeded with url: /pride/data/archive/2024/05/PXD031663/Chen_PDAC_f37.raw (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))"
+    },
+    "pdac_b2_f20.raw": {
+      "status": "failed",
+      "downloaded": 0,
+      "expected": 254893056,
+      "last_error": "HTTPSConnectionPool(host='ftp.pride.ebi.ac.uk', port=443): Max retries exceeded with url: /pride/data/archive/2024/05/PXD031663/pdac_b2_f20.raw (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))",
+      "attempt": 8,
+      "error": "HTTPSConnectionPool(host='ftp.pride.ebi.ac.uk', port=443): Max retries exceeded with url: /pride/data/archive/2024/05/PXD031663/pdac_b2_f20.raw (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))"
+    },
+    "pdac_b2_f12.raw": {
+      "status": "failed",
+      "downloaded": 0,
+      "expected": 254045543,
+      "last_error": "HTTPSConnectionPool(host='ftp.pride.ebi.ac.uk', port=443): Max retries exceeded with url: /pride/data/archive/2024/05/PXD031663/pdac_b2_f12.raw (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))",
+      "attempt": 8,
+      "error": "HTTPSConnectionPool(host='ftp.pride.ebi.ac.uk', port=443): Max retries exceeded with url: /pride/data/archive/2024/05/PXD031663/pdac_b2_f12.raw (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))"
+    },
+    "pdac_b2_f02.1.pepXML": {
+      "status": "failed",
+      "downloaded": 0,
+      "expected": 124198228,
+      "last_error": "HTTPSConnectionPool(host='ftp.pride.ebi.ac.uk', port=443): Max retries exceeded with url: /pride/data/archive/2024/05/PXD031663/pdac_b2_f02.1.pepXML (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))",
+      "attempt": 8,
+      "error": "HTTPSConnectionPool(host='ftp.pride.ebi.ac.uk', port=443): Max retries exceeded with url: /pride/data/archive/2024/05/PXD031663/pdac_b2_f02.1.pepXML (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))"
+    },
+    "pdac_b2_f45.raw": {
+      "status": "failed",
+      "downloaded": 0,
+      "expected": 284648139,
+      "last_error": "HTTPSConnectionPool(host='ftp.pride.ebi.ac.uk', port=443): Max retries exceeded with url: /pride/data/archive/2024/05/PXD031663/pdac_b2_f45.raw (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))",
+      "attempt": 8,
+      "error": "HTTPSConnectionPool(host='ftp.pride.ebi.ac.uk', port=443): Max retries exceeded with url: /pride/data/archive/2024/05/PXD031663/pdac_b2_f45.raw (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))"
+    },
+    "pdac_b2_f10.raw": {
+      "status": "downloading",
+      "downloaded": 8388608,
+      "expected": 258771200,
+      "last_error": "HTTPSConnectionPool(host='ftp.pride.ebi.ac.uk', port=443): Max retries exceeded with url: /pride/data/archive/2024/05/PXD031663/pdac_b2_f10.raw (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))",
+      "attempt": 2
+    },
+    "Chen_PDAC_f24.raw": {
+      "status": "downloading",
+      "downloaded": 25165824,
+      "expected": 317818324,
+      "last_error": "('Connection aborted.', ConnectionAbortedError(10053, '\u4f60\u7684\u4e3b\u673a\u4e2d\u7684\u8f6f\u4ef6\u4e2d\u6b62\u4e86\u4e00\u4e2a\u5df2\u5efa\u7acb\u7684\u8fde\u63a5\u3002', None, 10053, None))",
+      "attempt": 3
+    },
+    "pdac_b2_f24.raw": {
+      "status": "downloading",
+      "downloaded": 4194304,
+      "expected": 257966759,
+      "last_error": "HTTPSConnectionPool(host='ftp.pride.ebi.ac.uk', port=443): Max retries exceeded with url: /pride/data/archive/2024/05/PXD031663/pdac_b2_f24.raw (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))",
+      "attempt": 1
+    }
+  }
+}

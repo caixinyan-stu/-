@@ -1,0 +1,302 @@
+{
+  "file": "Chen_PDAC_f01.1.pepXML",
+  "original_declaration": "<?xml version=\"1.0\" encoding=\"Accoding to Out2XML(TPP v2.9 GALE rev.3, Build 200611091255)\"?>\n",
+  "reader_note": "Skipped malformed XML encoding declaration in read stream only",
+  "elements": [
+    {
+      "tag": "msms_pipeline_analysis",
+      "attributes": {
+        "date": "2021-11-23 16:51:36",
+        "summary_xml": "/research/rgs01/home/clusterHome/kyang2/Chen_PDM/b1/Chen_PDAC_f01/Chen_PDAC_f01.1.pepXML"
+      }
+    },
+    {
+      "tag": "msms_run_summary",
+      "attributes": {
+        "base_name": "/research/rgs01/home/clusterHome/kyang2/Chen_PDM/b1/Chen_PDAC_f01/Chen_PDAC_f01.1",
+        "raw_data_type": "raw",
+        "raw_data": ""
+      }
+    },
+    {
+      "tag": "search_summary",
+      "attributes": {
+        "base_name": "/research/rgs01/home/clusterHome/kyang2/Chen_PDM/b1/Chen_PDAC_f01/Chen_PDAC_f01.1",
+        "search_engine": "JUMP version 2.01 (c) 2012",
+        "precursor_mass_type": "monoisotopic",
+        "fragment_mass_type": "monoisotopic",
+        "out_data_type": "spout",
+        "out_data": ".spout",
+        "search_id": ""
+      }
+    },
+    {
+      "tag": "search_database",
+      "attributes": {
+        "local_path": "/hpcf/authorized_apps/proteomics_apps/database/20200422/HUMAN/human_ft_mc2_c57_TMTpro.fasta.mdx",
+        "type": "AA"
+      }
+    },
+    {
+      "tag": "search_hit",
+      "attributes": {
+        "hit_rank": "1",
+        "peptide": "TTSSMDPGDMMR",
+        "peptide_prev_aa": "K",
+        "peptide_next_aa": "E",
+        "protein": "tr|A2SY06|A2SY06_HUMAN",
+        "num_tot_proteins": "11",
+        "num_matched_ions": "0",
+        "tot_num_ions": "0",
+        "calc_neutral_pep_mass": "1631.727174968",
+        "massdiff": "-1.02487999999994",
+        "num_tol_term": "1",
+        "num_missed_cleavages": "0",
+        "is_rejected": "0"
+      }
+    },
+    {
+      "tag": "search_score",
+      "attributes": {
+        "name": "deltacn",
+        "value": "1"
+      }
+    },
+    {
+      "tag": "search_score",
+      "attributes": {
+        "name": "lSideMass",
+        "value": "0.0000"
+      }
+    },
+    {
+      "tag": "search_score",
+      "attributes": {
+        "name": "rSideMass",
+        "value": "0.0000"
+      }
+    },
+    {
+      "tag": "search_score",
+      "attributes": {
+        "name": "PeptideEvalue",
+        "value": "4.15"
+      }
+    },
+    {
+      "tag": "search_score",
+      "attributes": {
+        "name": "TagSeq",
+        "value": "N/A"
+      }
+    },
+    {
+      "tag": "search_score",
+      "attributes": {
+        "name": "WeightedEvalue",
+        "value": "4.15"
+      }
+    },
+    {
+      "tag": "search_score",
+      "attributes": {
+        "name": "TagsNum",
+        "value": "0"
+      }
+    },
+    {
+      "tag": "search_hit",
+      "attributes": {
+        "hit_rank": "1",
+        "peptide": "HQMLHHQR",
+        "peptide_prev_aa": "K",
+        "peptide_next_aa": "D",
+        "protein": "tr|F8VU51|F8VU51_HUMAN",
+        "num_tot_proteins": "4",
+        "num_matched_ions": "0",
+        "tot_num_ions": "0",
+        "calc_neutral_pep_mass": "1405.730174968",
+        "massdiff": "-0.00315000000000509",
+        "num_tol_term": "1",
+        "num_missed_cleavages": "0",
+        "is_rejected": "0"
+      }
+    },
+    {
+      "tag": "search_score",
+      "attributes": {
+        "name": "deltacn",
+        "value": "0.449850126815771"
+      }
+    },
+    {
+      "tag": "search_score",
+      "attributes": {
+        "name": "lSideMass",
+        "value": "717.3673"
+      }
+    },
+    {
+      "tag": "search_score",
+      "attributes": {
+        "name": "rSideMass",
+        "value": "690.3794"
+      }
+    },
+    {
+      "tag": "search_score",
+      "attributes": {
+        "name": "PeptideEvalue",
+        "value": "21.29"
+      }
+    },
+    {
+      "tag": "search_score",
+      "attributes": {
+        "name": "TagSeq",
+        "value": "IHHQR"
+      }
+    },
+    {
+      "tag": "search_score",
+      "attributes": {
+        "name": "WeightedEvalue",
+        "value": "43.37"
+      }
+    },
+    {
+      "tag": "search_score",
+      "attributes": {
+        "name": "TagsNum",
+        "value": "12"
+      }
+    },
+    {
+      "tag": "search_hit",
+      "attributes": {
+        "hit_rank": "2",
+        "peptide": "NSYLQGHQR",
+        "peptide_prev_aa": "R",
+        "peptide_next_aa": "V",
+        "protein": "tr|B4DZK2|B4DZK2_HUMAN",
+        "num_tot_proteins": "3",
+        "num_matched_ions": "0",
+        "tot_num_ions": "0",
+        "calc_neutral_pep_mass": "1405.737174968",
+        "massdiff": "-0.0101499999998396",
+        "num_tol_term": "1",
+        "num_missed_cleavages": "0",
+        "is_rejected": "0"
+      }
+    },
+    {
+      "tag": "search_score",
+      "attributes": {
+        "name": "deltacn",
+        "value": "0.0779547359597653"
+      }
+    },
+    {
+      "tag": "search_score",
+      "attributes": {
+        "name": "lSideMass",
+        "value": "967.5168"
+      }
+    },
+    {
+      "tag": "search_score",
+      "attributes": {
+        "name": "rSideMass",
+        "value": "440.2364"
+      }
+    },
+    {
+      "tag": "search_score",
+      "attributes": {
+        "name": "PeptideEvalue",
+        "value": "7.76"
+      }
+    },
+    {
+      "tag": "search_score",
+      "attributes": {
+        "name": "TagSeq",
+        "value": "HQR"
+      }
+    },
+    {
+      "tag": "search_score",
+      "attributes": {
+        "name": "WeightedEvalue",
+        "value": "23.86"
+      }
+    },
+    {
+      "tag": "search_score",
+      "attributes": {
+        "name": "TagsNum",
+        "value": "6"
+      }
+    },
+    {
+      "tag": "search_hit",
+      "attributes": {
+        "hit_rank": "3",
+        "peptide": "GLAYVCHQR",
+        "peptide_prev_aa": "R",
+        "peptide_next_aa": "G",
+        "protein": "tr|A0A0U1RQT0|A0A0U1RQT0_HUMAN",
+        "num_tot_proteins": "3",
+        "num_matched_ions": "0",
+        "tot_num_ions": "0",
+        "calc_neutral_pep_mass": "1406.740174968",
+        "massdiff": "-1.01315",
+        "num_tol_term": "1",
+        "num_missed_cleavages": "0",
+        "is_rejected": "0"
+      }
+    },
+    {
+      "tag": "search_score",
+      "attributes": {
+        "name": "deltacn",
+        "value": "0"
+      }
+    },
+    {
+      "tag": "search_score",
+      "attributes": {
+        "name": "lSideMass",
+        "value": "968.5195"
+      }
+    },
+    {
+      "tag": "search_score",
+      "attributes": {
+        "name": "rSideMass",
+        "value": "440.2364"
+      }
+    },
+    {
+      "tag": "search_score",
+      "attributes": {
+        "name": "PeptideEvalue",
+        "value": "5.90"
+      }
+    },
+    {
+      "tag": "search_score",
+      "attributes": {
+        "name": "TagSeq",
+        "value": "HQR"
+      }
+    },
+    {
+      "tag": "search_score",
+      "attributes": {
+        "name": "WeightedEvalue",
+        "value": "22.00"
+      }
+    }
+  ]
+}

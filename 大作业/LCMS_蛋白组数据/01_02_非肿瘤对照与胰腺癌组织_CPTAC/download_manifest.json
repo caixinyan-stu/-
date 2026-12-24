@@ -1,0 +1,26 @@
+[
+  {
+    "filename": "proteomics_gene_level_MD_abundance_tumor.cct",
+    "url": "https://linkedomics.org/data_download/CPTAC-PDAC/proteomics_gene_level_MD_abundance_tumor.cct",
+    "bytes": 22062573,
+    "sha256": "41c6b96da709b76d92142f0590d25005ae6d79d52242449410801250a6ff0d88",
+    "rows_including_header": 11663,
+    "columns": 141
+  },
+  {
+    "filename": "proteomics_gene_level_MD_abundance_normal.cct",
+    "url": "https://linkedomics.org/data_download/CPTAC-PDAC/proteomics_gene_level_MD_abundance_normal.cct",
+    "bytes": 11830447,
+    "sha256": "6f3d8408ff4b0e025d070394f8c038568ff35f46430cb8758e30dcba339b9bc5",
+    "rows_including_header": 11663,
+    "columns": 76
+  },
+  {
+    "filename": "clinical_table_140.tsv",
+    "url": "https://linkedomics.org/data_download/CPTAC-PDAC/clinical_table_140.tsv",
+    "bytes": 65283,
+    "sha256": "f313d026b50d55adefb327e4f953a8e32c43e7a7f99b0e3575a7464878276223",
+    "rows_including_header": 141,
+    "columns": 39
+  }
+]

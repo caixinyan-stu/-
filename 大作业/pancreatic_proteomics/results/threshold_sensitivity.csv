@@ -1,0 +1,10 @@
+analysis,absolute_log2FC_threshold,tested_proteins,up,down
+primary,0.585,7997,767,749
+coverage80,0.585,7465,737,700
+high_cellularity,0.585,8109,760,748
+primary,1.0,7997,143,273
+coverage80,1.0,7465,136,251
+high_cellularity,1.0,8109,221,368
+primary,1.5,7997,11,96
+coverage80,1.5,7465,9,87
+high_cellularity,1.5,8109,45,129

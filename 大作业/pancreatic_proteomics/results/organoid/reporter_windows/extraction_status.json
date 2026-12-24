@@ -1,0 +1,430 @@
+{
+  "utc": "2026-12-22T13:13:03.556857+00:00",
+  "files": {
+    "Chen_PDAC_f01.raw": {
+      "status": "complete",
+      "batch": 1,
+      "fraction": 1,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\Chen_PDAC_f01.npz",
+      "ms2": 34777,
+      "window_centroids": 907182,
+      "empty_window_scans": 420,
+      "bytes": 5759703
+    },
+    "Chen_PDAC_f03.raw": {
+      "status": "complete",
+      "batch": 1,
+      "fraction": 3,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\Chen_PDAC_f03.npz",
+      "ms2": 34536,
+      "window_centroids": 886756,
+      "empty_window_scans": 385,
+      "bytes": 5625240
+    },
+    "Chen_PDAC_f04.raw": {
+      "status": "complete",
+      "batch": 1,
+      "fraction": 4,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\Chen_PDAC_f04.npz",
+      "ms2": 34562,
+      "window_centroids": 898758,
+      "empty_window_scans": 373,
+      "bytes": 5715545
+    },
+    "Chen_PDAC_f06.raw": {
+      "status": "complete",
+      "batch": 1,
+      "fraction": 6,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\Chen_PDAC_f06.npz",
+      "ms2": 34594,
+      "window_centroids": 926695,
+      "empty_window_scans": 430,
+      "bytes": 5917135
+    },
+    "Chen_PDAC_f08.raw": {
+      "status": "complete",
+      "batch": 1,
+      "fraction": 8,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\Chen_PDAC_f08.npz",
+      "ms2": 34705,
+      "window_centroids": 950477,
+      "empty_window_scans": 399,
+      "bytes": 6088194
+    },
+    "Chen_PDAC_f09.raw": {
+      "status": "complete",
+      "batch": 1,
+      "fraction": 9,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\Chen_PDAC_f09.npz",
+      "ms2": 34800,
+      "window_centroids": 932442,
+      "empty_window_scans": 407,
+      "bytes": 5953468
+    },
+    "Chen_PDAC_f10.raw": {
+      "status": "complete",
+      "batch": 1,
+      "fraction": 10,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\Chen_PDAC_f10.npz",
+      "ms2": 34609,
+      "window_centroids": 926328,
+      "empty_window_scans": 355,
+      "bytes": 5913165
+    },
+    "Chen_PDAC_f13.raw": {
+      "status": "complete",
+      "batch": 1,
+      "fraction": 13,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\Chen_PDAC_f13.npz",
+      "ms2": 34870,
+      "window_centroids": 925931,
+      "empty_window_scans": 409,
+      "bytes": 5900019
+    },
+    "Chen_PDAC_f18.raw": {
+      "status": "complete",
+      "batch": 1,
+      "fraction": 18,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\Chen_PDAC_f18.npz",
+      "ms2": 34530,
+      "window_centroids": 893619,
+      "empty_window_scans": 377,
+      "bytes": 5673156
+    },
+    "Chen_PDAC_f25.raw": {
+      "status": "complete",
+      "batch": 1,
+      "fraction": 25,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\Chen_PDAC_f25.npz",
+      "ms2": 34425,
+      "window_centroids": 913986,
+      "empty_window_scans": 353,
+      "bytes": 5821724
+    },
+    "Chen_PDAC_f28.raw": {
+      "status": "complete",
+      "batch": 1,
+      "fraction": 28,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\Chen_PDAC_f28.npz",
+      "ms2": 34688,
+      "window_centroids": 932820,
+      "empty_window_scans": 349,
+      "bytes": 5959152
+    },
+    "Chen_PDAC_f32.raw": {
+      "status": "complete",
+      "batch": 1,
+      "fraction": 32,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\Chen_PDAC_f32.npz",
+      "ms2": 34863,
+      "window_centroids": 948129,
+      "empty_window_scans": 377,
+      "bytes": 6052769
+    },
+    "Chen_PDAC_f33.raw": {
+      "status": "complete",
+      "batch": 1,
+      "fraction": 33,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\Chen_PDAC_f33.npz",
+      "ms2": 34509,
+      "window_centroids": 948520,
+      "empty_window_scans": 334,
+      "bytes": 6060197
+    },
+    "Chen_PDAC_f34.raw": {
+      "status": "complete",
+      "batch": 1,
+      "fraction": 34,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\Chen_PDAC_f34.npz",
+      "ms2": 34976,
+      "window_centroids": 946547,
+      "empty_window_scans": 386,
+      "bytes": 6039938
+    },
+    "Chen_PDAC_f38.raw": {
+      "status": "complete",
+      "batch": 1,
+      "fraction": 38,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\Chen_PDAC_f38.npz",
+      "ms2": 34858,
+      "window_centroids": 960661,
+      "empty_window_scans": 439,
+      "bytes": 6143864
+    },
+    "Chen_PDAC_f39.raw": {
+      "status": "complete",
+      "batch": 1,
+      "fraction": 39,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\Chen_PDAC_f39.npz",
+      "ms2": 34937,
+      "window_centroids": 939595,
+      "empty_window_scans": 405,
+      "bytes": 5993289
+    },
+    "Chen_PDAC_f41.raw": {
+      "status": "complete",
+      "batch": 1,
+      "fraction": 41,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\Chen_PDAC_f41.npz",
+      "ms2": 34652,
+      "window_centroids": 952760,
+      "empty_window_scans": 335,
+      "bytes": 6089143
+    },
+    "Chen_PDAC_f42.raw": {
+      "status": "complete",
+      "batch": 1,
+      "fraction": 42,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\Chen_PDAC_f42.npz",
+      "ms2": 34622,
+      "window_centroids": 957223,
+      "empty_window_scans": 332,
+      "bytes": 6119012
+    },
+    "Chen_PDAC_f45.raw": {
+      "status": "complete",
+      "batch": 1,
+      "fraction": 45,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\Chen_PDAC_f45.npz",
+      "ms2": 34496,
+      "window_centroids": 919455,
+      "empty_window_scans": 393,
+      "bytes": 5849067
+    },
+    "Chen_PDAC_f46.raw": {
+      "status": "complete",
+      "batch": 1,
+      "fraction": 46,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\Chen_PDAC_f46.npz",
+      "ms2": 34515,
+      "window_centroids": 917524,
+      "empty_window_scans": 395,
+      "bytes": 5838122
+    },
+    "Chen_PDAC_f47.raw": {
+      "status": "complete",
+      "batch": 1,
+      "fraction": 47,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\Chen_PDAC_f47.npz",
+      "ms2": 34717,
+      "window_centroids": 927119,
+      "empty_window_scans": 415,
+      "bytes": 5909974
+    },
+    "Chen_PDAC_f48.raw": {
+      "status": "complete",
+      "batch": 1,
+      "fraction": 48,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\Chen_PDAC_f48.npz",
+      "ms2": 34851,
+      "window_centroids": 918991,
+      "empty_window_scans": 425,
+      "bytes": 5841490
+    },
+    "pdac_b2_f03.raw": {
+      "status": "complete",
+      "batch": 2,
+      "fraction": 3,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\pdac_b2_f03.npz",
+      "ms2": 35078,
+      "window_centroids": 813783,
+      "empty_window_scans": 564,
+      "bytes": 5108782
+    },
+    "pdac_b2_f06.raw": {
+      "status": "complete",
+      "batch": 2,
+      "fraction": 6,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\pdac_b2_f06.npz",
+      "ms2": 34870,
+      "window_centroids": 773601,
+      "empty_window_scans": 572,
+      "bytes": 4855706
+    },
+    "pdac_b2_f09.raw": {
+      "status": "complete",
+      "batch": 2,
+      "fraction": 9,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\pdac_b2_f09.npz",
+      "ms2": 34924,
+      "window_centroids": 772597,
+      "empty_window_scans": 560,
+      "bytes": 4850359
+    },
+    "pdac_b2_f11.raw": {
+      "status": "complete",
+      "batch": 2,
+      "fraction": 11,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\pdac_b2_f11.npz",
+      "ms2": 34701,
+      "window_centroids": 756683,
+      "empty_window_scans": 525,
+      "bytes": 4730200
+    },
+    "pdac_b2_f15.raw": {
+      "status": "complete",
+      "batch": 2,
+      "fraction": 15,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\pdac_b2_f15.npz",
+      "ms2": 34672,
+      "window_centroids": 794315,
+      "empty_window_scans": 520,
+      "bytes": 4980829
+    },
+    "pdac_b2_f16.raw": {
+      "status": "complete",
+      "batch": 2,
+      "fraction": 16,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\pdac_b2_f16.npz",
+      "ms2": 34749,
+      "window_centroids": 748591,
+      "empty_window_scans": 503,
+      "bytes": 4665107
+    },
+    "pdac_b2_f17.raw": {
+      "status": "complete",
+      "batch": 2,
+      "fraction": 17,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\pdac_b2_f17.npz",
+      "ms2": 34716,
+      "window_centroids": 745367,
+      "empty_window_scans": 535,
+      "bytes": 4645041
+    },
+    "pdac_b2_f21.raw": {
+      "status": "complete",
+      "batch": 2,
+      "fraction": 21,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\pdac_b2_f21.npz",
+      "ms2": 34680,
+      "window_centroids": 774209,
+      "empty_window_scans": 463,
+      "bytes": 4837379
+    },
+    "pdac_b2_f22.raw": {
+      "status": "complete",
+      "batch": 2,
+      "fraction": 22,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\pdac_b2_f22.npz",
+      "ms2": 34699,
+      "window_centroids": 775340,
+      "empty_window_scans": 510,
+      "bytes": 4840412
+    },
+    "pdac_b2_f23.raw": {
+      "status": "complete",
+      "batch": 2,
+      "fraction": 23,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\pdac_b2_f23.npz",
+      "ms2": 34848,
+      "window_centroids": 771817,
+      "empty_window_scans": 477,
+      "bytes": 4815652
+    },
+    "pdac_b2_f30.raw": {
+      "status": "complete",
+      "batch": 2,
+      "fraction": 30,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\pdac_b2_f30.npz",
+      "ms2": 35096,
+      "window_centroids": 829015,
+      "empty_window_scans": 516,
+      "bytes": 5208930
+    },
+    "pdac_b2_f31.raw": {
+      "status": "complete",
+      "batch": 2,
+      "fraction": 31,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\pdac_b2_f31.npz",
+      "ms2": 35184,
+      "window_centroids": 825462,
+      "empty_window_scans": 578,
+      "bytes": 5185045
+    },
+    "pdac_b2_f37.raw": {
+      "status": "complete",
+      "batch": 2,
+      "fraction": 37,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\pdac_b2_f37.npz",
+      "ms2": 35295,
+      "window_centroids": 869293,
+      "empty_window_scans": 515,
+      "bytes": 5475352
+    },
+    "pdac_b2_f38.raw": {
+      "status": "complete",
+      "batch": 2,
+      "fraction": 38,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\pdac_b2_f38.npz",
+      "ms2": 35183,
+      "window_centroids": 864538,
+      "empty_window_scans": 539,
+      "bytes": 5441629
+    },
+    "pdac_b2_f39.raw": {
+      "status": "complete",
+      "batch": 2,
+      "fraction": 39,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\pdac_b2_f39.npz",
+      "ms2": 35179,
+      "window_centroids": 887404,
+      "empty_window_scans": 529,
+      "bytes": 5593402
+    },
+    "pdac_b2_f40.raw": {
+      "status": "complete",
+      "batch": 2,
+      "fraction": 40,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\pdac_b2_f40.npz",
+      "ms2": 35073,
+      "window_centroids": 878088,
+      "empty_window_scans": 481,
+      "bytes": 5529819
+    },
+    "pdac_b2_f41.raw": {
+      "status": "complete",
+      "batch": 2,
+      "fraction": 41,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\pdac_b2_f41.npz",
+      "ms2": 35069,
+      "window_centroids": 867824,
+      "empty_window_scans": 537,
+      "bytes": 5467309
+    },
+    "pdac_b2_f43.raw": {
+      "status": "complete",
+      "batch": 2,
+      "fraction": 43,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\pdac_b2_f43.npz",
+      "ms2": 35230,
+      "window_centroids": 852283,
+      "empty_window_scans": 514,
+      "bytes": 5353971
+    },
+    "pdac_b2_f46.raw": {
+      "status": "complete",
+      "batch": 2,
+      "fraction": 46,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\pdac_b2_f46.npz",
+      "ms2": 34982,
+      "window_centroids": 860461,
+      "empty_window_scans": 514,
+      "bytes": 5415211
+    },
+    "pdac_b2_f48.raw": {
+      "status": "complete",
+      "batch": 2,
+      "fraction": 48,
+      "path": "D:\\\u6d4f\u89c8\u5668\u4e0b\u8f7d\\\u4eba\u5de5\u8bfe\u5802\u5b66\u4e60\\\u5927\u4f5c\u4e1a\\pancreatic_proteomics\\results\\organoid\\reporter_windows\\pdac_b2_f48.npz",
+      "ms2": 35229,
+      "window_centroids": 843863,
+      "empty_window_scans": 552,
+      "bytes": 5295482
+    }
+  },
+  "window_mz": [
+    120,
+    136
+  ],
+  "purpose": "Raw MS2 centroid cache only; no validated protein quantities."
+}

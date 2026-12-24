@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>LinkedOmics :: Data Download</title>
+<!--CSS-->
+	<link rel="stylesheet" href="https://linkedomics.org/css/w3.css">
+<!-- MetisMenu CSS -->
+	<link href="https://linkedomics.org/bower_components/metisMenu/dist/metisMenu.min.css" rel="stylesheet">
+<!-- Custom CSS -->
+	<link href="https://linkedomics.org/dist/css/sb-admin-2.css" rel="stylesheet">
+<!-- Custom Fonts -->
+	<link href="https://linkedomics.org/bower_components/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+	<link rel="stylesheet" type="text/css" href="https://linkedomics.org/css/jquery.dataTables.min.css">
+	<link rel="stylesheet" href="https://linkedomics.org/css/jq.css" type="text/css" media="print, projection, screen" />
+	<link rel="stylesheet" href="https://linkedomics.org/css/blue/style.css" type="text/css" media="print, projection, screen" />
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
+<!--JS-->
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.0/jquery.min.js">
+	</script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa" crossorigin="anonymous"></script>
+	<script type="text/javascript" src="https://linkedomics.org/js/jquery.tablesorter.js">
+	</script>
+	<script type="text/javascript">
+		$(function() {
+		    $("#omics-datasets").tablesorter({sortList:[[0,0]], widgets: ['zebra']});
+		});
+	</script>
+	<style type="text/css">
+		hr {
+		  border: 0;
+		  border-top: 1px solid #8c8c8c;
+		  border-bottom: 1px solid #fff;
+		}
+	</style>
+</head>
+<body>
+<div>
+	<div style="margin-bottom:0; background-color:black;">
+		<div style="font-family: Arial; font-size: 24px; color: white;">
+			&nbsp;<a href="https://linkedomics.org/" style="text-decoration: none; background-color: transparent; color: white;">LinkedOmics</a>
+		</div>
+		<div style="font-family: Arial; font-size: 12px; color: white;" style="margin-top: 5px;">
+			&nbsp;&nbsp;&nbsp;&nbsp;Analyzing multi-omics data within and across 32 cancer types
+		</div>
+		<br>
+	</div>
+</div>
+	<div id="loading">
+		<img src="https://upload.wikimedia.org/wikipedia/commons/6/66/Loadingsome.gif" width="200px">
+	</div>
+	<div id="main" style="display:none">
+		<h1>
+			Data Download Portal
+		</h1>
+		<div style="text-align:right">
+			<a href="https://linkedomics.org/">&lt;- Explore LinkedOmics</a>
+		</div>
+        <ul class="nav nav-tabs">
+                <li class="active"><a data-toggle="tab" href="#Dataset">Datasets</a></li>
+        </ul>
+        <div class="tab-content">
+        <div id="Dataset" class="tab-pane fade in active">
+		<h4>
+			Datasets for Pancreatic Ductal Adenocarcinoma (CPTAC-PDAC)
+		</h4>
+		<table id="omics-datasets" class="tablesorter" border="0" cellpadding="0" cellspacing="1">
+			<thead>
+				<tr>
+					<th>OMICS Dataset</th>
+					<th>Link</th>
+					<th>Description</th>
+					<th>Level</th>
+					<th>Unit</th>
+					<th>Samples</th>
+					<th>Atrributes</th>
+					<th>File type</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td>RNAseq (HiSeq, Gene level, Tumor)</td>
+					<td><a href="https://linkedomics.org/data_download/CPTAC-PDAC/mRNA_RSEM_UQ_log2_Tumor.cct" download>Download</a></td>
+					<td>RNAseq data RSEM upper-quartile normalized (Illumina HiSeq platform, Gene-level)</td>
+					<td>gene</td>
+					<td>Expression (RSEM-UQ, Log2(Val+1))</td>
+					<td>140</td>
+					<td>28057</td>
+					<td>cct</td>
+				</tr>
+				<tr>
+					<td>RNAseq (HiSeq, Gene level, Normal)</td>
+					<td><a href="https://linkedomics.org/data_download/CPTAC-PDAC/mRNA_RSEM_UQ_log2_Normal.cct" download>Download</a></td>
+					<td>RNAseq data RSEM upper-quartile normalized (Illumina HiSeq platform, Gene-level)</td>
+					<td>gene</td>
+					<td>Expression (RSEM-UQ, Log2(Val+1))</td>
+					<td>21</td>
+					<td>28057</td>
+					<td>cct</td>
+				</tr>
+				<tr>
+					<td>RNAseq (HiSeq, Gene level, Duct)</td>
+					<td><a href="https://linkedomics.org/data_download/CPTAC-PDAC/mRNA_RSEM_UQ_log2_Duct.cct" download>Download</a></td>
+					<td>RNAseq data RSEM upper-quartile normalized (Illumina HiSeq platform, Gene-level)</td>
+					<td>gene</td>
+					<td>Expression (RSEM-UQ, Log2(Val+1))</td>
+					<td>7</td>
+					<td>28057</td>
+					<td>cct</td>
+				</tr>
+				<tr>
+					<td>Proteome (Gene level, median-normalized intensity, Tumor)</td>
+					<td><a href="https://linkedomics.org/data_download/CPTAC-PDAC/proteomics_gene_level_MD_abundance_tumor.cct" download>Download</a></td>
+					<td>Proteomics data, median-normalized intensity</td>
+					<td>gene</td>
+					<td>Expression (Intensity)</td>
+					<td>140</td>
+					<td>11662</td>
+					<td>cct</td>
+				</tr>
+				<tr>
+					<td>Proteome (Gene level, median-normalized intensity, Normal)</td>
+					<td><a href="https://linkedomics.org/data_download/CPTAC-PDAC/proteomics_gene_level_MD_abundance_normal.cct" download>Download</a></td>
+					<td>Proteomics data, median-normalized intensity</td>
+					<td>gene</td>
+					<td>Expression (Intensity)</td>
+					<td>75</td>
+					<td>11662</td>
+					<td>cct</td>
+				</tr>
+				<tr>
+					<td>Phosphoproteome (Gene level, Tumor)</td>
+					<td><a href="https://linkedomics.org/data_download/CPTAC-PDAC/phosphoproteomics_gene_level_MD_abundance_tumor.cct" download>Download</a></td>
+					<td>Phosphoproteomics gene level data, median-normalized intensity</td>
+					<td>gene</td>
+					<td>Expression (Intensity)</td>
+					<td>140</td>
+					<td>8004</td>
+					<td>cct</td>
+				</tr>
+				<tr>
+					<td>Phosphoproteome (Gene level, Normal)</td>
+					<td><a href="https://linkedomics.org/data_download/CPTAC-PDAC/phosphoproteomics_gene_level_MD_abundance_normal.cct" download>Download</a></td>
+					<td>Phosphoproteomics gene level data, median-normalized intensity</td>
+					<td>gene</td>
+					<td>Expression (Intensity)</td>
+					<td>75</td>
+					<td>8004</td>
+					<td>cct</td>
+				</tr>
+				<tr>
+					<td>Phosphoproteome (Site level, Tumor)</td>
+					<td><a href="https://linkedomics.org/data_download/CPTAC-PDAC/phosphoproteomics_site_level_MD_abundance_tumor.cct" download>Download</a></td>
+					<td>Phosphoproteomics site level data, median-normalized intensity</td>
+					<td>site</td>
+					<td>Expression (Intensity)</td>
+					<td>140</td>
+					<td>51469</td>
+					<td>cct</td>
+				</tr>
+				<tr>
+					<td>Phosphoproteome (Site level, Normal)</td>
+					<td><a href="https://linkedomics.org/data_download/CPTAC-PDAC/phosphoproteomics_site_level_MD_abundance_normal.cct" download>Download</a></td>
+					<td>Phosphoproteomics site level data, median-normalized intensity</td>
+					<td>site</td>
+					<td>Expression (Intensity)</td>
+					<td>75</td>
+					<td>51469</td>
+					<td>cct</td>
+				</tr>
+				<tr>
+					<td>Phosphoproteome (MultiSite level, Tumor)</td>
+					<td><a href="https://linkedomics.org/data_download/CPTAC-PDAC/phosphoproteomics_MultiSite_level_MD_abundance_tumor.cct" download>Download</a></td>
+					<td>Phosphoproteomics site level data, median-normalized intensity</td>
+					<td>site</td>
+					<td>Expression (Intensity)</td>
+					<td>140</td>
+					<td>84746</td>
+					<td>cct</td>
+				</tr>
+				<tr>
+					<td>Phosphoproteome (MultiSite level, Normal)</td>
+					<td><a href="https://linkedomics.org/data_download/CPTAC-PDAC/phosphoproteomics_MultiSite_level_MD_abundance_normal.cct" download>Download</a></td>
+					<td>Phosphoproteomics site level data, median-normalized intensity</td>
+					<td>site</td>
+					<td>Expression (Intensity)</td>
+					<td>75</td>
+					<td>84746</td>
+					<td>cct</td>
+				</tr>
+				<tr>
+					<td>N-glycoproteome (Peptide level, Tumor)</td>
+					<td><a href="https://linkedomics.org/data_download/CPTAC-PDAC/N-glycoproteomics_peptide_level_ratio_tumor.cct" download>Download</a></td>
+					<td>N-glycoproteomics peptide level data</td>
+					<td>peptide</td>
+					<td>Expression (TMT, Log2ratio)</td>
+					<td>140</td>
+					<td>30660</td>
+					<td>cct</td>
+				</tr>
+				<tr>
+					<td>N-glycoproteome (Peptide level, Normal)</td>
+					<td><a href="https://linkedomics.org/data_download/CPTAC-PDAC/N-glycoproteomics_peptide_level_ratio_normal.cct" download>Download</a></td>
+					<td>N-glycoproteomics peptide level data</td>
+					<td>peptide</td>
+					<td>Expression (TMT, Log2ratio)</td>
+					<td>75</td>
+					<td>30660</td>
+					<td>cct</td>
+				</tr>
+				<tr>
+					<td>N-glycoproteome (Site level, Tumor)</td>
+					<td><a href="https://linkedomics.org/data_download/CPTAC-PDAC/N-glycoproteomics_Site_level_ratio_tumor.cct" download>Download</a></td>
+					<td>N-glycoproteomics site level data</td>
+					<td>site</td>
+					<td>Expression (TMT, Log2ratio)</td>
+					<td>140</td>
+					<td>33000</td>
+					<td>cct</td>
+				</tr>
+				<tr>
+					<td>N-glycoproteome (Site level, Normal)</td>
+					<td><a href="https://linkedomics.org/data_download/CPTAC-PDAC/N-glycoproteomics_Site_level_ratio_normal.cct" download>Download</a></td>
+					<td>N-glycoproteomics site level data</td>
+					<td>site</td>
+					<td>Expression (TMT, Log2ratio)</td>
+					<td>75</td>
+					<td>33000</td>
+					<td>cct</td>
+				</tr>
+				<tr>
+					<td>O-glycoproteome</td>
+					<td><a href="https://linkedomics.org/data_download/CPTAC-PDAC/O-linked glycopeptide IDs.xlsx" download>Download</a></td>
+					<td>O-linked glycopeptides and IDs</td>
+					<td>site</td>
+					<td>NA</td>
+					<td>NA</td>
+					<td>NA</td>
+					<td>xlsx</td>
+				</tr>
+				<tr>
+					<td>Methylation (Gene level, Tumor)</td>
+					<td><a href="https://linkedomics.org/data_download/CPTAC-PDAC/methylation_betaValue_Tumor.cct" download>Download</a></td>
+					<td>Gene level methylation data, medain of probe beta values of each gene is used as gene beta value</td>
+					<td>gene</td>
+					<td>Expression (beta value)</td>
+					<td>100</td>
+					<td>13180</td>
+					<td>cct</td>
+				</tr>
+				<tr>
+					<td>Methylation (Gene level, Normal)</td>
+					<td><a href="https://linkedomics.org/data_download/CPTAC-PDAC/methylation_betaValue_Normal.cct" download>Download</a></td>
+					<td>Gene level methylation data, medain of probe beta values of each gene is used as gene beta value</td>
+					<td>gene</td>
+					<td>Expression (beta value)</td>
+					<td>45</td>
+					<td>13180</td>
+					<td>cct</td>
+				</tr>
+				<tr>
+					<td>SCNV (Gene level, Tumor)</td>
+					<td><a href="https://linkedomics.org/data_download/CPTAC-PDAC/SCNA_log2_gene_level.cct" download>Download</a></td>
+					<td>Gene level copy number data, ratio</td>
+					<td>gene</td>
+					<td>Copy Number Change (GISTIC2, Log2ratio)</td>
+					<td>140</td>
+					<td>19906</td>
+					<td>cct</td>
+				</tr>
+				<tr>
+					<td>SCNV (Segment level, Tumor)</td>
+					<td><a href="https://linkedomics.org/data_download/CPTAC-PDAC/SCNA_log2_segment_level.cct" download>Download</a></td>
+					<td>Segment level copy number data, ratio</td>
+					<td>segment</td>
+					<td>Copy Number Change (GISTIC2, Log2ratio)</td>
+					<td>140</td>
+					<td>NA</td>
+					<td>cct</td>
+				</tr>
+				<tr>
+					<td>MicroRNA (Gene level, Tumor)</td>
+					<td><a href="https://linkedomics.org/data_download/CPTAC-PDAC/microRNA_TPM_log2_Tumor.cct" download>Download</a></td>
+					<td>miRNA expression TPM, log2(+1) transformed</td>
+					<td>miRgene</td>
+					<td>Expression (log2 transformed TPM)</td>
+					<td>137</td>
+					<td>2416</td>
+					<td>cct</td>
+				</tr>
+				<tr>
+					<td>MicroRNA (Gene level, Normal)</td>
+					<td><a href="https://linkedomics.org/data_download/CPTAC-PDAC/microRNA_TPM_log2_Normal.cct" download>Download</a></td>
+					<td>miRNA expression TPM, log2(+1) transformed</td>
+					<td>miRgene</td>
+					<td>Expression (log2 transformed TPM)</td>
+					<td>21</td>
+					<td>2416</td>
+					<td>cct</td>
+				</tr>
+				<tr>
+					<td>circRNA (Tumor)</td>
+					<td><a href="https://linkedomics.org/data_download/CPTAC-PDAC/circRNA_RSEM_UQ_log2_Tumor.cct" download>Download</a></td>
+					<td>circRNA expression RSEM, log2(+1) transformed</td>
+					<td>circRNA</td>
+					<td>Expression (log2 transformed TPM)</td>
+					<td>140</td>
+					<td>3979</td>
+					<td>cct</td>
+				</tr>
+				<tr>
+					<td>circRNA (Normal)</td>
+					<td><a href="https://linkedomics.org/data_download/CPTAC-PDAC/circRNA_RSEM_UQ_log2_Normal.cct" download>Download</a></td>
+					<td>circRNA expression RSEM, log2(+1) transformed</td>
+					<td>circRNA</td>
+					<td>Expression (log2 transformed TPM)</td>
+					<td>21</td>
+					<td>3979</td>
+					<td>cct</td>
+				</tr>
+				<tr>
+					<td>Mutation (Gene level, Tumor)</td>
+					<td><a href="https://linkedomics.org/data_download/CPTAC-PDAC/Mutation_gene_level.cgt" download>Download</a></td>
+					<td>Gene level somatic mutation</td>
+					<td>gene</td>
+					<td>Mutation Status</td>
+					<td>140</td>
+					<td>4424</td>
+					<td>cgt</td>
+				</tr>
+				<tr>
+					<td>Mutation (Site level, Tumor)</td>
+					<td><a href="https://linkedomics.org/data_download/CPTAC-PDAC/Mutation_site_level.cgt" download>Download</a></td>
+					<td>Site level somatic mutation</td>
+					<td>site</td>
+					<td>Mutation Status</td>
+					<td>140</td>
+					<td>6149</td>
+					<td>cgt</td>
+				</tr>
+				<tr>
+					<td>Mutation (MAF)</td>
+					<td><a href="https://linkedomics.org/data_download/CPTAC-PDAC/Mutation_results.maf" download>Download</a></td>
+					<td>somatic mutation</td>
+					<td>-</td>
+					<td>Mutation Status</td>
+					<td>140</td>
+					<td>-</td>
+					<td>maf</td>
+				</tr>
+				<tr>
+                                        <td>Clinical table</td>
+                                        <td><a href="https://linkedomics.org/data_download/CPTAC-PDAC/clinical_table_140.tsv" download>Download</a></td>
+                                        <td>Sample clinical information</td>
+                                        <td>Clinical</td>
+                                        <td>Phenotype</td>
+                                        <td>140</td>
+                                        <td>NA</td>
+                                        <td>tsv</td>
+                                </tr>
+
+			</tbody>
+		</table>
+		<br>
+		<ul>
+			<li>*tsi - Mixed data matrix file</li>
+			<li>*cct - continuous data matrix file</li>
+			<li>*cbt - binary data matrix file</li>
+			<li>*cgt - categorical data matrix file</li>
+		</ul>
+		<hr>
+	</div>
+	</div>
+	</div>
+</div>
+<footer class="w3-container w3-white">
+	<center>
+		<img src="https://linkedomics.org/images/linkedomics_funding.jpg" style="width:500px;height:auto;"></img><br>
+		<font size="2">
+		<div style="text-align:center;">
+			<br>
+			<i>LinkedOmics</i> was developed by Suhas Vasaikar and is currently maintained by Yuxing Liao and Bing Zhang at the <a href="http://www.zhang-lab.org/">Zhang Lab</a>. <br>
+			Others who have made significant contribution to the project include Ram Srinivasan and Peter Straub.<br>
+			<br>
+			<i>Funding credit: This work was supported by the National Cancer Institute (NCI) CPTAC award U24 CA210954, by contract 17X058 from Leidos Biomedical Research, Inc.,<br>
+			and by funding from the Cancer Prevention & Research Institutes of Texas (CPRIT RR160027) and the McNair Medical Institute at The Robert and Janice McNair Foundation.</i>
+		</div>
+		</font>
+		</center>
+</footer>
+</body>
+<script type="text/javascript">
+	let stateCheck = setInterval(() => {
+	if (document.readyState === "complete") {
+		clearInterval(stateCheck);
+		$("#loading").hide();
+		$("#main").show();
+		}
+	}, 100);
+</script>
+</html>

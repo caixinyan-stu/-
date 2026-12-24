@@ -1,0 +1,9 @@
+curl: (56) Recv failure: Connection was reset
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (28) Connection timed out after 30012 milliseconds
+curl: (28) Failed to connect to ftp.pride.ebi.ac.uk:443 after 21062 ms: Could not connect to server
+curl: (28) Failed to connect to ftp.pride.ebi.ac.uk:443 after 16167 ms: Could not connect to server
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (56) Recv failure: Connection was reset

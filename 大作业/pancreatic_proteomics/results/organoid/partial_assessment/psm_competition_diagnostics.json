@@ -1,0 +1,391 @@
+{
+  "method": "Per-scan maximum WeightedEvalue across charge assignments; decoys win ties; ambiguous peptide/charge ties excluded; length>=7 and uncorrected absolute mass error<=3ppm; within-batch/charge tied-score blocks; q=min over weaker thresholds of (D+1)/T; exploratory PSM q only.",
+  "limitations": [
+    "Not original JUMP filtering; no calibrated mass-error or isotope-error correction applied.",
+    "Assumes balanced target/decoy search space; original FASTA composition needs verification.",
+    "Protein assignment remains ambiguous, including alternatives in original XML. No protein-level FDR claim.",
+    "Passing PSM q does not establish any protein expression change."
+  ],
+  "total_competing_scans": 1222106,
+  "eligible_scans": 542848,
+  "q01_target_psms": 485929,
+  "q01_target_distinct_sequences": 118168,
+  "strata": [
+    {
+      "batch": "1",
+      "charge": 1,
+      "eligible_psms": 7,
+      "targets": 7,
+      "decoys": 0,
+      "score_cutoff_q01": null
+    },
+    {
+      "batch": "1",
+      "charge": 2,
+      "eligible_psms": 170300,
+      "targets": 165512,
+      "decoys": 4788,
+      "score_cutoff_q01": 23.39
+    },
+    {
+      "batch": "1",
+      "charge": 3,
+      "eligible_psms": 95612,
+      "targets": 91928,
+      "decoys": 3684,
+      "score_cutoff_q01": 16.91
+    },
+    {
+      "batch": "1",
+      "charge": 4,
+      "eligible_psms": 21119,
+      "targets": 18141,
+      "decoys": 2978,
+      "score_cutoff_q01": 19.52
+    },
+    {
+      "batch": "1",
+      "charge": 5,
+      "eligible_psms": 54,
+      "targets": 36,
+      "decoys": 18,
+      "score_cutoff_q01": null
+    },
+    {
+      "batch": "2",
+      "charge": 1,
+      "eligible_psms": 2,
+      "targets": 1,
+      "decoys": 1,
+      "score_cutoff_q01": null
+    },
+    {
+      "batch": "2",
+      "charge": 2,
+      "eligible_psms": 157176,
+      "targets": 152230,
+      "decoys": 4946,
+      "score_cutoff_q01": 25.24
+    },
+    {
+      "batch": "2",
+      "charge": 3,
+      "eligible_psms": 82132,
+      "targets": 79225,
+      "decoys": 2907,
+      "score_cutoff_q01": 16.92
+    },
+    {
+      "batch": "2",
+      "charge": 4,
+      "eligible_psms": 16398,
+      "targets": 14105,
+      "decoys": 2293,
+      "score_cutoff_q01": 19.87
+    },
+    {
+      "batch": "2",
+      "charge": 5,
+      "eligible_psms": 48,
+      "targets": 35,
+      "decoys": 13,
+      "score_cutoff_q01": null
+    }
+  ],
+  "files": [
+    {
+      "file": "Chen_PDAC_f01.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 29589,
+      "eligible_scans": 13130,
+      "ambiguous_sequence_or_charge": 2295,
+      "protein_ties": 2296
+    },
+    {
+      "file": "Chen_PDAC_f03.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 29395,
+      "eligible_scans": 13094,
+      "ambiguous_sequence_or_charge": 2349,
+      "protein_ties": 2352
+    },
+    {
+      "file": "Chen_PDAC_f04.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 29421,
+      "eligible_scans": 13132,
+      "ambiguous_sequence_or_charge": 2314,
+      "protein_ties": 2311
+    },
+    {
+      "file": "Chen_PDAC_f06.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 29518,
+      "eligible_scans": 13291,
+      "ambiguous_sequence_or_charge": 2263,
+      "protein_ties": 2262
+    },
+    {
+      "file": "Chen_PDAC_f08.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 29583,
+      "eligible_scans": 13107,
+      "ambiguous_sequence_or_charge": 2223,
+      "protein_ties": 2216
+    },
+    {
+      "file": "Chen_PDAC_f09.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 29532,
+      "eligible_scans": 13202,
+      "ambiguous_sequence_or_charge": 2248,
+      "protein_ties": 2242
+    },
+    {
+      "file": "Chen_PDAC_f10.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 29582,
+      "eligible_scans": 13327,
+      "ambiguous_sequence_or_charge": 2233,
+      "protein_ties": 2227
+    },
+    {
+      "file": "Chen_PDAC_f13.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 29466,
+      "eligible_scans": 13351,
+      "ambiguous_sequence_or_charge": 2182,
+      "protein_ties": 2176
+    },
+    {
+      "file": "Chen_PDAC_f18.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 29254,
+      "eligible_scans": 13388,
+      "ambiguous_sequence_or_charge": 2192,
+      "protein_ties": 2191
+    },
+    {
+      "file": "Chen_PDAC_f25.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 29097,
+      "eligible_scans": 12906,
+      "ambiguous_sequence_or_charge": 2143,
+      "protein_ties": 2139
+    },
+    {
+      "file": "Chen_PDAC_f28.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 29321,
+      "eligible_scans": 13116,
+      "ambiguous_sequence_or_charge": 2164,
+      "protein_ties": 2165
+    },
+    {
+      "file": "Chen_PDAC_f32.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 29443,
+      "eligible_scans": 12988,
+      "ambiguous_sequence_or_charge": 2295,
+      "protein_ties": 2292
+    },
+    {
+      "file": "Chen_PDAC_f33.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 29372,
+      "eligible_scans": 13041,
+      "ambiguous_sequence_or_charge": 2190,
+      "protein_ties": 2189
+    },
+    {
+      "file": "Chen_PDAC_f34.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 29296,
+      "eligible_scans": 12789,
+      "ambiguous_sequence_or_charge": 2106,
+      "protein_ties": 2102
+    },
+    {
+      "file": "Chen_PDAC_f38.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 29161,
+      "eligible_scans": 12821,
+      "ambiguous_sequence_or_charge": 2164,
+      "protein_ties": 2164
+    },
+    {
+      "file": "Chen_PDAC_f39.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 29205,
+      "eligible_scans": 12949,
+      "ambiguous_sequence_or_charge": 2154,
+      "protein_ties": 2154
+    },
+    {
+      "file": "Chen_PDAC_f41.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 29188,
+      "eligible_scans": 12914,
+      "ambiguous_sequence_or_charge": 2205,
+      "protein_ties": 2204
+    },
+    {
+      "file": "Chen_PDAC_f42.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 29238,
+      "eligible_scans": 12992,
+      "ambiguous_sequence_or_charge": 2307,
+      "protein_ties": 2307
+    },
+    {
+      "file": "Chen_PDAC_f45.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 29014,
+      "eligible_scans": 12803,
+      "ambiguous_sequence_or_charge": 2172,
+      "protein_ties": 2178
+    },
+    {
+      "file": "Chen_PDAC_f46.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 29085,
+      "eligible_scans": 12793,
+      "ambiguous_sequence_or_charge": 2167,
+      "protein_ties": 2171
+    },
+    {
+      "file": "Chen_PDAC_f47.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 29483,
+      "eligible_scans": 12982,
+      "ambiguous_sequence_or_charge": 2290,
+      "protein_ties": 2292
+    },
+    {
+      "file": "Chen_PDAC_f48.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 29434,
+      "eligible_scans": 12976,
+      "ambiguous_sequence_or_charge": 2321,
+      "protein_ties": 2323
+    },
+    {
+      "file": "pdac_b2_f03.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 29113,
+      "eligible_scans": 12943,
+      "ambiguous_sequence_or_charge": 2603,
+      "protein_ties": 2603
+    },
+    {
+      "file": "pdac_b2_f06.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 28008,
+      "eligible_scans": 12317,
+      "ambiguous_sequence_or_charge": 2668,
+      "protein_ties": 2666
+    },
+    {
+      "file": "pdac_b2_f09.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 28277,
+      "eligible_scans": 12665,
+      "ambiguous_sequence_or_charge": 2661,
+      "protein_ties": 2662
+    },
+    {
+      "file": "pdac_b2_f11.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 28581,
+      "eligible_scans": 12928,
+      "ambiguous_sequence_or_charge": 2745,
+      "protein_ties": 2746
+    },
+    {
+      "file": "pdac_b2_f15.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 28699,
+      "eligible_scans": 13011,
+      "ambiguous_sequence_or_charge": 2710,
+      "protein_ties": 2708
+    },
+    {
+      "file": "pdac_b2_f16.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 28284,
+      "eligible_scans": 12569,
+      "ambiguous_sequence_or_charge": 2495,
+      "protein_ties": 2492
+    },
+    {
+      "file": "pdac_b2_f17.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 28223,
+      "eligible_scans": 12841,
+      "ambiguous_sequence_or_charge": 2735,
+      "protein_ties": 2727
+    },
+    {
+      "file": "pdac_b2_f21.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 28629,
+      "eligible_scans": 13049,
+      "ambiguous_sequence_or_charge": 2633,
+      "protein_ties": 2624
+    },
+    {
+      "file": "pdac_b2_f22.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 28817,
+      "eligible_scans": 13266,
+      "ambiguous_sequence_or_charge": 2569,
+      "protein_ties": 2561
+    },
+    {
+      "file": "pdac_b2_f23.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 28717,
+      "eligible_scans": 13018,
+      "ambiguous_sequence_or_charge": 2664,
+      "protein_ties": 2656
+    },
+    {
+      "file": "pdac_b2_f30.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 29112,
+      "eligible_scans": 12742,
+      "ambiguous_sequence_or_charge": 2699,
+      "protein_ties": 2696
+    },
+    {
+      "file": "pdac_b2_f31.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 29088,
+      "eligible_scans": 12746,
+      "ambiguous_sequence_or_charge": 2595,
+      "protein_ties": 2593
+    },
+    {
+      "file": "pdac_b2_f37.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 29269,
+      "eligible_scans": 12746,
+      "ambiguous_sequence_or_charge": 2470,
+      "protein_ties": 2469
+    },
+    {
+      "file": "pdac_b2_f38.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 29218,
+      "eligible_scans": 12778,
+      "ambiguous_sequence_or_charge": 2511,
+      "protein_ties": 2508
+    },
+    {
+      "file": "pdac_b2_f39.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 29271,
+      "eligible_scans": 12806,
+      "ambiguous_sequence_or_charge": 2471,
+      "protein_ties": 2469
+    },
+    {
+      "file": "pdac_b2_f40.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 29184,
+      "eligible_scans": 12732,
+      "ambiguous_sequence_or_charge": 2394,
+      "protein_ties": 2389
+    },
+    {
+      "file": "pdac_b2_f41.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 28886,
+      "eligible_scans": 12537,
+      "ambiguous_sequence_or_charge": 2420,
+      "protein_ties": 2422
+    },
+    {
+      "file": "pdac_b2_f43.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 28822,
+      "eligible_scans": 12688,
+      "ambiguous_sequence_or_charge": 2393,
+      "protein_ties": 2398
+    },
+    {
+      "file": "pdac_b2_f46.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 28920,
+      "eligible_scans": 12632,
+      "ambiguous_sequence_or_charge": 2493,
+      "protein_ties": 2495
+    },
+    {
+      "file": "pdac_b2_f48.1.pepXML.unfiltered.csv.gz",
+      "competing_scans": 29311,
+      "eligible_scans": 12742,
+      "ambiguous_sequence_or_charge": 2481,
+      "protein_ties": 2480
+    }
+  ]
+}

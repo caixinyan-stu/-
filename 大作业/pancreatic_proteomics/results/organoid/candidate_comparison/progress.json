@@ -1,0 +1,212 @@
+[
+  {
+    "file": "Chen_PDAC_f01.raw",
+    "psms": 11970,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "Chen_PDAC_f03.raw",
+    "psms": 11824,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "Chen_PDAC_f04.raw",
+    "psms": 11961,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "Chen_PDAC_f06.raw",
+    "psms": 12092,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "Chen_PDAC_f08.raw",
+    "psms": 11916,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "Chen_PDAC_f09.raw",
+    "psms": 12036,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "Chen_PDAC_f10.raw",
+    "psms": 12156,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "Chen_PDAC_f13.raw",
+    "psms": 12210,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "Chen_PDAC_f18.raw",
+    "psms": 12143,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "Chen_PDAC_f25.raw",
+    "psms": 11791,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "Chen_PDAC_f28.raw",
+    "psms": 11903,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "Chen_PDAC_f32.raw",
+    "psms": 11856,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "Chen_PDAC_f33.raw",
+    "psms": 11859,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "Chen_PDAC_f34.raw",
+    "psms": 11612,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "Chen_PDAC_f38.raw",
+    "psms": 11653,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "Chen_PDAC_f39.raw",
+    "psms": 11760,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "Chen_PDAC_f41.raw",
+    "psms": 11723,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "Chen_PDAC_f42.raw",
+    "psms": 11812,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "Chen_PDAC_f45.raw",
+    "psms": 11575,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "Chen_PDAC_f46.raw",
+    "psms": 11605,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "Chen_PDAC_f47.raw",
+    "psms": 11758,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "Chen_PDAC_f48.raw",
+    "psms": 11821,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "pdac_b2_f03.raw",
+    "psms": 11387,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "pdac_b2_f06.raw",
+    "psms": 10653,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "pdac_b2_f09.raw",
+    "psms": 10966,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "pdac_b2_f11.raw",
+    "psms": 11089,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "pdac_b2_f15.raw",
+    "psms": 11366,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "pdac_b2_f16.raw",
+    "psms": 10847,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "pdac_b2_f17.raw",
+    "psms": 10902,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "pdac_b2_f21.raw",
+    "psms": 11261,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "pdac_b2_f22.raw",
+    "psms": 11462,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "pdac_b2_f23.raw",
+    "psms": 11275,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "pdac_b2_f30.raw",
+    "psms": 11242,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "pdac_b2_f31.raw",
+    "psms": 11338,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "pdac_b2_f37.raw",
+    "psms": 11366,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "pdac_b2_f38.raw",
+    "psms": 11364,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "pdac_b2_f39.raw",
+    "psms": 11488,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "pdac_b2_f40.raw",
+    "psms": 11428,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "pdac_b2_f41.raw",
+    "psms": 11201,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "pdac_b2_f43.raw",
+    "psms": 11286,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "pdac_b2_f46.raw",
+    "psms": 11312,
+    "unmatched_scans": 0
+  },
+  {
+    "file": "pdac_b2_f48.raw",
+    "psms": 11364,
+    "unmatched_scans": 0
+  }
+]

@@ -1,0 +1,89 @@
+{
+  "mixed_sequences_excluded": 133,
+  "eligible_before": 542848,
+  "eligible_after": 542444,
+  "excluded_eligible_psms": 404,
+  "q01_target_psms": 485633,
+  "q01_target_sequences": 118070,
+  "observed_evidence_groups": 53080,
+  "target_groups": 39966,
+  "decoy_groups": 13114,
+  "groups_with_two_group_unique_sequences": 6664,
+  "strata": [
+    {
+      "batch": "1",
+      "charge": 1,
+      "eligible": 6,
+      "targets": 6,
+      "decoys": 0
+    },
+    {
+      "batch": "1",
+      "charge": 2,
+      "eligible": 170114,
+      "targets": 165336,
+      "decoys": 4778
+    },
+    {
+      "batch": "1",
+      "charge": 3,
+      "eligible": 95580,
+      "targets": 91899,
+      "decoys": 3681
+    },
+    {
+      "batch": "1",
+      "charge": 4,
+      "eligible": 21119,
+      "targets": 18141,
+      "decoys": 2978
+    },
+    {
+      "batch": "1",
+      "charge": 5,
+      "eligible": 54,
+      "targets": 36,
+      "decoys": 18
+    },
+    {
+      "batch": "2",
+      "charge": 1,
+      "eligible": 2,
+      "targets": 1,
+      "decoys": 1
+    },
+    {
+      "batch": "2",
+      "charge": 2,
+      "eligible": 157015,
+      "targets": 152079,
+      "decoys": 4936
+    },
+    {
+      "batch": "2",
+      "charge": 3,
+      "eligible": 82111,
+      "targets": 79206,
+      "decoys": 2905
+    },
+    {
+      "batch": "2",
+      "charge": 4,
+      "eligible": 16395,
+      "targets": 14104,
+      "decoys": 2291
+    },
+    {
+      "batch": "2",
+      "charge": 5,
+      "eligible": 48,
+      "targets": 35,
+      "decoys": 13
+    }
+  ],
+  "limitations": [
+    "PSM q remains exploratory; original database balance unverified.",
+    "Evidence groups reflect observed sequences, not full FASTA uniqueness or validated protein FDR.",
+    "No expression changes inferred from these identification diagnostics."
+  ]
+}

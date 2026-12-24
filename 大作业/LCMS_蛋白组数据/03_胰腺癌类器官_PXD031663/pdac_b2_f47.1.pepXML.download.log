@@ -1,0 +1,2 @@
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (18) end of response with 105322671 bytes missing

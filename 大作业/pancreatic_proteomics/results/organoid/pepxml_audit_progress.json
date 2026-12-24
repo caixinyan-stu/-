@@ -1,0 +1,98 @@
+[
+  {
+    "file": "Chen_PDAC_f01.1.pepXML",
+    "counts": {
+      "spectrum_query": 33735,
+      "hits": 126178,
+      "decoy_label_hits": 52192
+    },
+    "scores": {
+      "deltacn": 126178,
+      "lSideMass": 126178,
+      "rSideMass": 126178,
+      "PeptideEvalue": 126178,
+      "TagSeq": 126178,
+      "WeightedEvalue": 126178,
+      "TagsNum": 126178
+    },
+    "analyses": {},
+    "decoy_examples": [
+      "##Decoy__sp|Q8N878|FRMD1_HUMAN",
+      "##Decoy__sp|Q6NSJ2|PHLB3_HUMAN",
+      "##Decoy__sp|P55010|IF5_HUMAN",
+      "##Decoy__sp|Q8NC06-3|ACBD4_HUMAN"
+    ]
+  },
+  {
+    "file": "Chen_PDAC_f02.1.pepXML",
+    "counts": {
+      "spectrum_query": 33605,
+      "hits": 126497,
+      "decoy_label_hits": 52265
+    },
+    "scores": {
+      "deltacn": 126497,
+      "lSideMass": 126497,
+      "rSideMass": 126497,
+      "PeptideEvalue": 126497,
+      "TagSeq": 126497,
+      "WeightedEvalue": 126497,
+      "TagsNum": 126497
+    },
+    "analyses": {},
+    "decoy_examples": [
+      "##Decoy__sp|Q7LFX5-2|CHSTF_HUMAN",
+      "##Decoy__sp|Q9H0J4|QRIC2_HUMAN",
+      "##Decoy__sp|A6NGE4|DC8L1_HUMAN",
+      "##Decoy__cu|RBMX_G76R|snp"
+    ]
+  },
+  {
+    "file": "Chen_PDAC_f03.1.pepXML",
+    "counts": {
+      "spectrum_query": 33547,
+      "hits": 125661,
+      "decoy_label_hits": 51640
+    },
+    "scores": {
+      "deltacn": 125661,
+      "lSideMass": 125661,
+      "rSideMass": 125661,
+      "PeptideEvalue": 125661,
+      "TagSeq": 125661,
+      "WeightedEvalue": 125661,
+      "TagsNum": 125661
+    },
+    "analyses": {},
+    "decoy_examples": [
+      "##Decoy__sp|P34910-2|EVI2B_HUMAN",
+      "##Decoy__cu|RBMX_G76R|snp",
+      "##Decoy__cu|RBMX_G76R|snp",
+      "##Decoy__sp|A6NF01|P121B_HUMAN"
+    ]
+  },
+  {
+    "file": "Chen_PDAC_f04.1.pepXML",
+    "counts": {
+      "spectrum_query": 33714,
+      "hits": 125110,
+      "decoy_label_hits": 51307
+    },
+    "scores": {
+      "deltacn": 125110,
+      "lSideMass": 125110,
+      "rSideMass": 125110,
+      "PeptideEvalue": 125110,
+      "TagSeq": 125110,
+      "WeightedEvalue": 125110,
+      "TagsNum": 125110
+    },
+    "analyses": {},
+    "decoy_examples": [
+      "##Decoy__cu|UBXN11_L279R|snp",
+      "##Decoy__sp|Q53H54|TYW2_HUMAN",
+      "##Decoy__sp|O14544|SOCS6_HUMAN",
+      "##Decoy__sp|O76080|ZFAN5_HUMAN"
+    ]
+  }
+]

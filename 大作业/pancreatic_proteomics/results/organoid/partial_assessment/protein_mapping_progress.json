@@ -1,0 +1,212 @@
+[
+  {
+    "file": "Chen_PDAC_f01.1.pepXML",
+    "matched_search_hits": 23757,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "Chen_PDAC_f03.1.pepXML",
+    "matched_search_hits": 23600,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "Chen_PDAC_f04.1.pepXML",
+    "matched_search_hits": 23587,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "Chen_PDAC_f06.1.pepXML",
+    "matched_search_hits": 23507,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "Chen_PDAC_f08.1.pepXML",
+    "matched_search_hits": 23555,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "Chen_PDAC_f09.1.pepXML",
+    "matched_search_hits": 23750,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "Chen_PDAC_f10.1.pepXML",
+    "matched_search_hits": 23562,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "Chen_PDAC_f13.1.pepXML",
+    "matched_search_hits": 23430,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "Chen_PDAC_f18.1.pepXML",
+    "matched_search_hits": 22999,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "Chen_PDAC_f25.1.pepXML",
+    "matched_search_hits": 22489,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "Chen_PDAC_f28.1.pepXML",
+    "matched_search_hits": 22951,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "Chen_PDAC_f32.1.pepXML",
+    "matched_search_hits": 23214,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "Chen_PDAC_f33.1.pepXML",
+    "matched_search_hits": 23396,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "Chen_PDAC_f34.1.pepXML",
+    "matched_search_hits": 23521,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "Chen_PDAC_f38.1.pepXML",
+    "matched_search_hits": 22880,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "Chen_PDAC_f39.1.pepXML",
+    "matched_search_hits": 22991,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "Chen_PDAC_f41.1.pepXML",
+    "matched_search_hits": 23138,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "Chen_PDAC_f42.1.pepXML",
+    "matched_search_hits": 22912,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "Chen_PDAC_f45.1.pepXML",
+    "matched_search_hits": 23319,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "Chen_PDAC_f46.1.pepXML",
+    "matched_search_hits": 23338,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "Chen_PDAC_f47.1.pepXML",
+    "matched_search_hits": 23571,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "Chen_PDAC_f48.1.pepXML",
+    "matched_search_hits": 23456,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "pdac_b2_f03.1.pepXML",
+    "matched_search_hits": 23825,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "pdac_b2_f06.1.pepXML",
+    "matched_search_hits": 22821,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "pdac_b2_f09.1.pepXML",
+    "matched_search_hits": 23121,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "pdac_b2_f11.1.pepXML",
+    "matched_search_hits": 23515,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "pdac_b2_f15.1.pepXML",
+    "matched_search_hits": 23759,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "pdac_b2_f16.1.pepXML",
+    "matched_search_hits": 23309,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "pdac_b2_f17.1.pepXML",
+    "matched_search_hits": 23156,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "pdac_b2_f21.1.pepXML",
+    "matched_search_hits": 23406,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "pdac_b2_f22.1.pepXML",
+    "matched_search_hits": 23725,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "pdac_b2_f23.1.pepXML",
+    "matched_search_hits": 23421,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "pdac_b2_f30.1.pepXML",
+    "matched_search_hits": 22736,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "pdac_b2_f31.1.pepXML",
+    "matched_search_hits": 22909,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "pdac_b2_f37.1.pepXML",
+    "matched_search_hits": 23305,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "pdac_b2_f38.1.pepXML",
+    "matched_search_hits": 23760,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "pdac_b2_f39.1.pepXML",
+    "matched_search_hits": 23510,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "pdac_b2_f40.1.pepXML",
+    "matched_search_hits": 23714,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "pdac_b2_f41.1.pepXML",
+    "matched_search_hits": 23422,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "pdac_b2_f43.1.pepXML",
+    "matched_search_hits": 23595,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "pdac_b2_f46.1.pepXML",
+    "matched_search_hits": 23242,
+    "declared_protein_count_mismatches": 0
+  },
+  {
+    "file": "pdac_b2_f48.1.pepXML",
+    "matched_search_hits": 23323,
+    "declared_protein_count_mismatches": 0
+  }
+]
